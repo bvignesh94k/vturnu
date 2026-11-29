@@ -187,3 +187,9 @@
 - Re-checks (logged out): Pick an Agency live; Hubstaff Talent live (links nofollow); Top Interactive Agencies search "No results"; Behance and TechImply still block automated checks (403). No replies to any pitch, enquiry or submission.
 - New articles and listings: none. New candidate hosts (MarTech Series, Clutch, GoodFirms) are still blocked for this session, so nothing could be verified. Not padded with unverified sites.
 - Final report is due on 30 Nov.
+
+## Sunday 29 November 2026 (day 16)
+
+- Re-checks (logged out): Pick an Agency live (no nofollow on the website link); Hubstaff Talent live (links nofollow); Top Interactive Agencies search "No results"; Behance and TechImply block automated checks (403). No replies to any campaign pitch, enquiry or submission.
+- New articles and listings: none. New candidate hosts are still blocked for this session; nothing could be verified, so nothing was added.
+- The final report is built and sent on 30 Nov.
