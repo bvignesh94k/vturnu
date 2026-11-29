@@ -193,3 +193,10 @@
 - Re-checks (logged out): Pick an Agency live (no nofollow on the website link); Hubstaff Talent live (links nofollow); Top Interactive Agencies search "No results"; Behance and TechImply block automated checks (403). No replies to any campaign pitch, enquiry or submission.
 - New articles and listings: none. New candidate hosts are still blocked for this session; nothing could be verified, so nothing was added.
 - The final report is built and sent on 30 Nov.
+
+## 2026-11-29 (owner reply: start new sites)
+
+- Owner confirmed TechImply (https://www.techimply.com/profile/vturnu) and Behance (https://www.behance.net/vturnudigital) are working. Both recorded as live (owner-confirmed); neither can be loaded by this session, so link attributes stay unverified.
+- The web-fetch helper cannot reach new hosts either (DNS fails for hosts outside the allowed list), so new sites are researched with web search and the packs say so.
+- Listings (4 new packs): GoodFirms, Clutch, Sortlist, Crunchbase. Free tiers confirmed from each site's own pages as quoted in search results. Paid tiers (Clutch Verified, GoodFirms Pro, Sortlist+, Crunchbase Pro) are not to be bought. Owner submits; I record URL and link attribute afterwards.
+- Article (1 pitch): SeeResponse, three headlines drafted in Gmail for the owner's approval.
