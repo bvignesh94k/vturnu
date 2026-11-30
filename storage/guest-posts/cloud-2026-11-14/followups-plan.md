@@ -105,6 +105,7 @@ DONE 27 Nov 2026 (ran together with the delayed Thu 26 Nov check above; same rep
 - Reply check only.
 
 ## Mon 30 Nov (due 29 and 30 Nov)
+DONE 30 Nov 2026. All three follow-ups sent, each in its own thread; no replies on any. Next check 7 Dec.
 - Africa.com: editorial@africa.com (full article; two-week review)
 - Donorbox: raj@donorbox.org (subject must keep "Red Zebra Fridge"; full article)
 - Customer Experience Magazine (CXM): Sandra@cxm.world (pitch)

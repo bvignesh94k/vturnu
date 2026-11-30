@@ -1,3 +1,12 @@
+# Update: 30 Nov 2026, 04:30 UTC scheduled check (Monday, 10 am India time)
+
+- Replies since 28 Nov: none on this campaign's own threads (only a reply on the other session's PrintWeek India thread, left untouched). No bounces.
+- Live check: ran across all 29 pages; Martechvibe timed out once (no other issue). Nothing new live; GrowthFolks remains the only new placement.
+- Follow-ups sent (3, each in its own thread): Africa.com and Donorbox (both full articles, publish date asked; Donorbox's subject kept "Red Zebra Fridge" as required), and CXM (pitch). Next check for all three: 7 Dec.
+- New approvals: none since GrowthFolks.
+
+---
+
 # Update: 28 Nov 2026, 04:30 UTC scheduled check (Saturday, 10 am India time)
 
 - Replies since 27 Nov: only an automatic out-of-office from Recycling Today (DeAnne Toto, triggered again by the 26 Nov follow-up) and automatic acknowledgements on threads that belong to the other session (PrintWeek India, NZ Marketing, theHRDIRECTOR, an ISE insights pitch). No human replies and no bounces on this campaign's own threads.
