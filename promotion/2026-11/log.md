@@ -205,3 +205,9 @@
 - New research this time starts from that sheet. Four listings not in it, each with a free tier per search evidence: Kompass, Web Design Awards directory, Puddding, Creativepool. Rejected after checking: SE Ranking agency catalog (needs a paid add-on), Expertise.com (paid), SoftwareSuggest (software vendors only), Upwork agency profile (needs an hourly rate), Awwwards (paid). Reserve: D&B D-U-N-S number (free to request, up to 30 business days).
 - 29 Nov (owner): Kompass registration finds no VTurnU record, so a Contact us message is ready in its pack; Creativepool profile values are ready in its pack.
 - Second research set for the owner (29 Nov): platform partner directories (Hostinger, Automattic for Agencies, Brevo, Klaviyo, Kinsta, InstaWP). The open agency directories are used up; these need real client work on each platform. Pack: `listings/2026-11-29-platform-partner-directories.md`.
+
+## Monday 30 November 2026 (day 17, final)
+
+- Re-checks (logged out): Pick an Agency live (followed link); Hubstaff Talent live (nofollow); Top Interactive Agencies "No results". No replies from any publisher or directory.
+- The SeeResponse pitch draft was sent from the mailbox (not by this session).
+- Final report emailed from connect@vturnu.com to connect@vturnu.com with the owner's prior approval; a copy is in `reports/final-report.md`. The scheduled task is deleted after this entry.
