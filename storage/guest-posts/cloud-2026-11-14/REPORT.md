@@ -1,3 +1,13 @@
+# Update: 1 Dec 2026, 04:30 UTC scheduled check (Tuesday, 10 am India time)
+
+- Replies since 30 Nov: none on this campaign's own threads. Two unrelated items seen and correctly left alone: a ContactCenterWorld password-reset notice (not a reply), and an automated decline from The Workhorse Studio plus a Creativepool bounce, both belonging to the other session's work, not this tracker.
+- Live check: ran cleanly across all 29 pages plus HackerNoon and the GrowthFolks blog listing. Nothing new live; GrowthFolks (25 Nov) remains the only new placement. A few search pages matched the name "Vignesh" coincidentally (CommPRO, CXM, Frontier Enterprise) with no connection to our articles; HackerNoon's own profile still shows no published story there.
+- Follow-ups sent (3, each in its own thread, no prior reply on any): Today's Hotelier (full article, publish date asked), Construction Executive (pitch), Elite Agent (pitch). Next check for all three: 8 Dec.
+- New approvals: none since GrowthFolks.
+- Still waiting: the 14 sites given a second-and-final follow-up on 23 Nov close out on 4 Dec if still silent; Africa.com, Donorbox and CXM are due 7 Dec; Management-Issues and several 26 Nov first-follow-ups (Label & Narrow Web, Panorama Consulting, Call Centre Helper, SCMR, Packaging Strategies, Recycling Today) are due 3 Dec; Bizcommunity's exclusivity window ends 6 Dec; Sales & Marketing Management's two accepted articles are queued for mid-January.
+
+---
+
 # Update: 30 Nov 2026, 04:30 UTC scheduled check (Monday, 10 am India time)
 
 - Replies since 28 Nov: none on this campaign's own threads (only a reply on the other session's PrintWeek India thread, left untouched). No bounces.

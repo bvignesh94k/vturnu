@@ -111,6 +111,7 @@ DONE 30 Nov 2026. All three follow-ups sent, each in its own thread; no replies 
 - Customer Experience Magazine (CXM): Sandra@cxm.world (pitch)
 
 ## Tue 1 Dec
+DONE 1 Dec 2026. All three follow-ups sent, each in its own thread; no replies on any. Next check 8 Dec.
 - Today's Hotelier: todayshotelier@thewymancompany.com (cc cdraper@thewymancompany.com; full article)
 - Construction Executive: editor@constructionexec.com (pitch)
 - Elite Agent: editor@eliteagent.com (pitch)
