@@ -912,8 +912,8 @@ function crm_proof(array $intent): array
 function crm_setting_defaults(): array
 {
     return [
-        'sender_name' => defined('FOUNDER_NAME') ? FOUNDER_NAME : 'VTurnU',
-        'sender_title' => defined('FOUNDER_TITLE') ? FOUNDER_TITLE : 'Strategist',
+        'sender_name' => defined('CRM_SENDER_NAME') ? CRM_SENDER_NAME : 'VTurnU',
+        'sender_title' => defined('CRM_SENDER_TITLE') ? CRM_SENDER_TITLE : 'Strategist',
         'sender_phone' => defined('CONTACT_PHONE') ? CONTACT_PHONE : '',
         'auto_ack' => true,
         'digest' => true,

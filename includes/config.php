@@ -154,8 +154,13 @@ define('TARGET_MARKETS', [
 define('GSTIN', '33ABAFV8139L2ZS');
 define('LEGAL_NAME', 'VTurnU Digital Solutions LLP');
 define('FOUNDING_YEAR', '2025');
-define('FOUNDER_NAME', 'Kalpana V');
-define('FOUNDER_TITLE', 'Founder');
+define('FOUNDER_NAME', 'B. Vignesh');
+define('FOUNDER_TITLE', 'Founder & CEO');
+/* Who the CRM signs proposals and acknowledgements as, until the admin
+   Settings page saves another name. Kept apart from the founder named above:
+   the owner's choice (4 Nov 2026) is that proposals come from Kalpana V. */
+define('CRM_SENDER_NAME', 'Kalpana V');
+define('CRM_SENDER_TITLE', 'Founder');
 
 /* ------------------------------------------------------------------ */
 /* Security: CSRF signing key + reCAPTCHA v3 credentials              */
