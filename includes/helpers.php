@@ -48,7 +48,7 @@ function org_entity_facts(): array
         'legalName' => LEGAL_NAME,
         'alternateName' => 'VTurnU Digital Solutions',
         'foundingDate' => FOUNDING_YEAR,
-        'founder' => ['@type' => 'Person', 'name' => FOUNDER_NAME, 'jobTitle' => FOUNDER_TITLE],
+        'founder' => ['@type' => 'Person', '@id' => 'https://vignesh.vturnu.com/#person', 'name' => 'B. Vignesh', 'jobTitle' => 'Founder & CEO', 'url' => 'https://vignesh.vturnu.com/'],
         'numberOfEmployees' => ['@type' => 'QuantitativeValue', 'minValue' => 10, 'maxValue' => 49],
         'knowsAbout' => ['Search Engine Optimization', 'Answer Engine Optimization', 'Generative Engine Optimization', 'Google Ads', 'Meta Ads', 'Content Marketing', 'Social Media Marketing', 'Web Development'],
         'sameAs' => array_values(array_unique(array_merge(array_values(SOCIAL_LINKS), ENTITY_PROFILES))),

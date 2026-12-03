@@ -61,6 +61,7 @@
                 <div><dt>Company</dt><dd>VTurnU</dd></div>
                 <div><dt>Headquarters</dt><dd>Chennai, Tamil Nadu, India</dd></div>
                 <div><dt>Founded</dt><dd><?= e(FOUNDING_YEAR) ?></dd></div>
+                <div><dt>Founder</dt><dd><a href="https://vignesh.vturnu.com/">B. Vignesh, Founder &amp; CEO</a></dd></div>
                 <div><dt>Email</dt><dd><a href="mailto:<?= e(CONTACT_EMAIL) ?>"><?= e(CONTACT_EMAIL) ?></a></dd></div>
                 <div><dt>Phone</dt><dd><a href="<?= e(CONTACT_PHONE_HREF) ?>"><?= e(CONTACT_PHONE) ?></a></dd></div>
                 <?php if (gst_visible()): ?>
