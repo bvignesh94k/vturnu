@@ -1,3 +1,14 @@
+# Update: 3 Dec 2026, 04:30 UTC scheduled check (Thursday, 10 am India time)
+
+- **Africa.com declined** (2 Dec): Debra Winter, COO and Managing Editor, passed on the article because it was a general website/SEO guide without an African angle and too close to our own services. A gracious closing reply (accepting the decision, asking whether a future Africa-focused pitch would be welcome) had already gone out from this mailbox before this check ran. Tracker closed.
+- **MSDynamicsWorld**: the editor sent back an edited draft on 2 Dec; a reply approving his edits, flagging one small wording catch, and asking for a publish date had already gone out from this mailbox before this check ran. Per the tracker's own note, this thread's draft and all replies after the editor's first response are handled by the other session sharing this mailbox, not this campaign session, so no action was taken here beyond recording the outcome.
+- Other inbox activity, left untouched because it belongs to the other session or is not a reply (a Creativepool submission bounce, a Wonkhe pitch, an ISE insights pitch, routine notices and invoices): none relevant to this campaign.
+- Live check: ran cleanly across all 29 pages. Nothing new live; GrowthFolks (25 Nov) remains the only new placement. Same coincidental name matches as before (CommPRO, CXM, Frontier Enterprise), none connected to our work.
+- Follow-ups: none sent today. The 26 Nov entry in followups-plan.md had promised a 3 Dec check for six first-follow-up sites (Label & Narrow Web, Panorama Consulting, Call Centre Helper, SCMR, Packaging Strategies, Recycling Today), but no "Thu 3 Dec" section was ever added to the plan, so per the standing rule (send only what that day's section lists, otherwise none) nothing went out. Fixed now: those six sites are moved into the Mon 7 Dec section of followups-plan.md so they go out on schedule next week, alongside Donorbox and CXM.
+- New approvals: none since GrowthFolks.
+
+---
+
 # Update: 1 Dec 2026, 04:30 UTC scheduled check (Tuesday, 10 am India time)
 
 - Replies since 30 Nov: none on this campaign's own threads. Two unrelated items seen and correctly left alone: a ContactCenterWorld password-reset notice (not a reply), and an automated decline from The Workhorse Studio plus a Creativepool bounce, both belonging to the other session's work, not this tracker.

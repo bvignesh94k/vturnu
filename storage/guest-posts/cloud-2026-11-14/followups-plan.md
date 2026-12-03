@@ -116,6 +116,21 @@ DONE 1 Dec 2026. All three follow-ups sent, each in its own thread; no replies o
 - Construction Executive: editor@constructionexec.com (pitch)
 - Elite Agent: editor@eliteagent.com (pitch)
 
+## Thu 3 Dec
+DONE 3 Dec 2026. No "Thu 3 Dec" section existed when the 26 Nov entry promised a 3 Dec check for six first-follow-up sites, so per the trigger's own rule (send only what this section lists; otherwise send none) no follow-ups went out today. Moved to Mon 7 Dec below so they are not missed again.
+- Reply check only.
+
+## Mon 7 Dec (due 7 Dec, plus six sites moved here from the missing 3 Dec section)
+- Africa.com: closed 2 Dec (declined); no follow-up needed.
+- Donorbox: raj@donorbox.org (subject must keep "Red Zebra Fridge"; full article)
+- Customer Experience Magazine (CXM): Sandra@cxm.world (pitch)
+- Label & Narrow Web: ghrinya@rodmanmedia.com (outline sent 19 Nov; first follow-up was 26 Nov)
+- Panorama Consulting: marketing@panorama-consulting.com (pitch sent 19 Nov; first follow-up was 26 Nov)
+- Call Centre Helper: newsdesk@callcentrehelper.com (full article sent 19 Nov; first follow-up was 26 Nov)
+- Supply Chain Management Review: bstraight@peerlessmedia.com (pitch sent 19 Nov; first follow-up was 26 Nov)
+- Packaging Strategies: addingtonb@bnpmedia.com (pitch sent 19 Nov; first follow-up was 26 Nov)
+- Recycling Today: dtoto@gie.net (synopsis sent 19 Nov; first follow-up was 26 Nov)
+
 ## Mon 18 Jan 2027
 - Sales & Marketing Management: paul@salesandmarketing.com. Both articles are queued (about 60 days out). Ask only if no scheduling email has arrived.
 
