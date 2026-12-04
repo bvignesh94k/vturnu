@@ -1,3 +1,22 @@
+# Update: 4 Dec 2026, 04:30 UTC scheduled check (Friday, 10 am India time)
+
+## A second new article is live
+**MSDynamicsWorld published our piece on 3 Dec 2026:** https://msdynamicsworld.com/story/first-thing-i-look-microsoft-dynamics-365-case-study ("The First Thing I Look for in a Microsoft Dynamics 365 Case Study"). The editor, Jason Gumpert, emailed the link directly. This campaign sent only the original 19 Nov pitch; per the tracker's existing note, the draft and every reply after the editor's first response were handled by the other session sharing this mailbox, so that correspondence is not this session's work. I could not independently verify the vturnu.com link and its rel attribute because msdynamicsworld.com is not on this session's allowed network list; the owner may want to check the published page directly. This is the second confirmed new placement of the campaign, after GrowthFolks.
+
+## 14-site close-out (23 Nov second-and-final follow-ups)
+Of the 14 sites given a final follow-up on 23 Nov with a 4 December deadline, 13 stayed completely silent (no reply, nothing published, no bounce) and are now closed: Inc42, exchange4media, YourStory, CXL, ClickZ, Express Computer, MarketingProfs, SmartBrief, destinationCRM, Social Samosa, Security Boulevard, DevOps.com, SC Media. SME Today is the exception: its editor actively asked for a resend on 23 Nov after saying the original article never arrived, we resent the Word file and corrected cover image on 25-26 Nov, and there has been no reply since. Since that is recent genuine engagement rather than silence, I gave it until 11 Dec instead of closing it today.
+
+## Other replies
+No other relevant replies since 3 Dec. Everything else in the inbox (Simpler Media Group auto-replies, a freelance writer application, press-release service notices, Clutch and website leads, Google Search Console and Analytics notices) is routine or belongs to the other session, and was left untouched.
+
+## Live check
+Ran cleanly across all 29 pages. Nothing else new is live beyond GrowthFolks and MSDynamicsWorld. Same coincidental name matches as the last two checks (CommPRO, CXM, Frontier Enterprise), none connected to our work.
+
+## Follow-ups
+None due today; followups-plan.md has no "Fri 4 Dec" section.
+
+---
+
 # Update: 3 Dec 2026, 04:30 UTC scheduled check (Thursday, 10 am India time)
 
 - **Africa.com declined** (2 Dec): Debra Winter, COO and Managing Editor, passed on the article because it was a general website/SEO guide without an African angle and too close to our own services. A gracious closing reply (accepting the decision, asking whether a future Africa-focused pitch would be welcome) had already gone out from this mailbox before this check ran. Tracker closed.
