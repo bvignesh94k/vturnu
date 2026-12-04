@@ -1,3 +1,21 @@
+# Update: 4 Dec 2026, new batch: 17 free pitches to B2B sites (owner's request)
+
+## What was asked and what was done
+The owner asked for a new pitch to at least 20 high-quality B2B websites, aimed at getting at least half published, and every pitch had to say we are not interested in paid guest posts. **17 pitches went out on 4 Dec** (not 20). Every email says: "we are not interested in paid guest posts or paid placements. This is a free contribution, and I am not asking for anything beyond a byline."
+
+Sent to: Heimdal Security, Cybersecurity Insiders, KDnuggets, Sales Enablement PRO, SalesCaptain, Magestore, Fyle, Patriot Software, PaymentsJournal, Payments NEXT, Refrens, ProfitBooks, Franchising.com, Inman, ProductLed, TDWI Upside and Canadian Healthcare Technology. Each pitch has its own title and outline for that site's readers, discloses that the author runs a digital marketing company, and links LinkedIn, vturnu.com and one writing sample.
+
+## Two bounced at once
+Sales Enablement PRO (info@salesenablement.pro) and Patriot Software (contributor@patriotsoftware.com) both returned "address does not exist" within a minute. Their guideline pages could not be read from the cloud and the addresses came from search results, so these were stale. No other route was found, so both are closed, and **15 pitches are actually in editors' inboxes.**
+
+## Why 17 and not 20
+About 25 sites were screened and 8 more were rejected after the first draft list because their own rules ban or restrict AI-assisted text, charge fees, accept form submissions only, or (myBillBook) say they refuse guest posts from digital marketing agencies. Sending pitches to those would break the standing rules or waste an editor's time, so the batch was not padded. The full list with reasons is in pitches-2026-12-04.md and _do-not-contact.md (section 4g).
+
+## What to expect
+Nobody can promise that half will be published: that is each editor's decision. What was done to raise the odds: topic and outline built for each readership, no promotion, sources promised for every claim, two sites that take topic ideas only (Heimdal, TDWI) got ideas only, and one that wants pitches (Cybersecurity Insiders) got a pitch in its own format. For 14 of the 17 sites the guideline pages could not be read directly, so the address and rules come from search results; a bounce or a "wrong route" reply will tell us. Follow-up for all 17 is on Fri 11 Dec; silent sites close on 18 Dec.
+
+---
+
 # Update: 4 Dec 2026, 04:30 UTC scheduled check (Friday, 10 am India time)
 
 ## A second new article is live

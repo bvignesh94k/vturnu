@@ -131,6 +131,26 @@ DONE 3 Dec 2026. No "Thu 3 Dec" section existed when the 26 Nov entry promised a
 - Packaging Strategies: addingtonb@bnpmedia.com (pitch sent 19 Nov; first follow-up was 26 Nov)
 - Recycling Today: dtoto@gie.net (synopsis sent 19 Nov; first follow-up was 26 Nov)
 
+## Fri 11 Dec (7 days after the 4 Dec batch of 17 pitches, plus SME Today)
+- SME Today: editorial@smetoday.co.uk (check the tracker note for the thread; follow up only if still silent)
+- Batch of 4 Dec (15 delivered; Sales Enablement PRO and Patriot Software bounced and are closed), each a first follow-up in its own original thread (search Gmail for the address, reply in that thread, one short polite message offering the full article or a different angle; skip any site that has replied or bounced). Restate in one line that this is a free contribution, not a paid placement:
+  - Heimdal Security: guestauthors@heimdalsecurity.com (two topic ideas; they ignore finished articles)
+  - Cybersecurity Insiders: info@cybersecurity-insiders.com (replies in about 3 business days; follow up after 5)
+  - KDnuggets: submissions@kdnuggets.com
+  - SalesCaptain: peter@salescaptain.io
+  - Magestore: luke@magestore.com
+  - Fyle: editorial@fylehq.com
+  - PaymentsJournal: info@paymentsjournal.com
+  - Payments NEXT: jeff@paymentsnext.com
+  - Refrens: editor@refrens.com
+  - ProfitBooks: content@profitbooks.net
+  - Franchising.com: editorial@franchising.com
+  - Inman: contributors@inman.com
+  - ProductLed: wes@productled.com
+  - TDWI Upside: editorial@tdwi.org
+  - Canadian Healthcare Technology: jerryz@canhealth.com
+- After this follow-up, a site that is still silent on Fri 18 Dec is closed (note it in tracker-rows.csv and _do-not-contact.md).
+
 ## Mon 18 Jan 2027
 - Sales & Marketing Management: paul@salesandmarketing.com. Both articles are queued (about 60 days out). Ask only if no scheduling email has arrived.
 
