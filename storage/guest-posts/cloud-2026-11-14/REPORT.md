@@ -1,3 +1,19 @@
+# Update: 7 Dec 2026, new request: pitch 20 more B2B sites, 10 live this month
+
+## What was asked and what was done
+The owner asked for 20 more B2B pitches and at least 10 articles live on other sites by the end of December, counting existing follow-ups. **Five pitches went out, not 20.** The network allow-list had shrunk to sites already contacted, so four research agents could only return search snippets with hidden addresses. Two approved swaps of allow-list hosts let me read 22 guideline pages in full. Only five passed the standing rules; the rest banned AI, charged, wanted Google Docs, offered no usable link, or were invite-only. Details are in pitches-2026-12-07.md.
+
+## Sent on 7 Dec (all say we are not interested in paid guest posts)
+- ContactPigeon: a full article, "Where Your Holiday Campaign Clicks Land: Seven Page Checks Before You Press Send", with a vturnu.com link and a feature image. Their rule: silence for 14 days means no.
+- Hotel Technology News, Modern Contractor Solutions, NZ Marketing: pitches.
+- E-Commerce Nation: title for approval. The first address bounced (address not found), so it was resent the same day to the editor address printed in their terms of use. A new standing rule now says to do this on every bounce.
+- NZ Marketing: Penny Murray's auto-reply (on leave until Fri 11 Dec) gave editor@stoppress.co.nz, so the owner asked me to send the same pitch there. Done.
+
+## Honest outlook on the 10-live target
+Since 16 Nov only two articles from this campaign are live (GrowthFolks and MSDynamicsWorld). Cybersecurity Insiders is accepted and waiting. Reaching 10 by 31 Dec depends on editors answering; I cannot promise it. The allow-list is the main blocker for finding more sites.
+
+---
+
 # Update: 7 Dec 2026, 04:30 UTC scheduled check (Monday, 10 am India time)
 
 ## First approval from the 4 Dec batch: Cybersecurity Insiders

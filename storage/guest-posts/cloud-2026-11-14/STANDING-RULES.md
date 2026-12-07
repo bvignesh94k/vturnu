@@ -43,3 +43,6 @@ The owner wrote: "if they allow - Kindly try to add my client websites - saiimpr
 ## Reporting (added 17 Nov)
 - The owner asked to stop mentioning Compare the Cloud and SIIT in updates ("Leave these"). Do not list them, link them or use them in a live count. Report only new placements: new approvals and new live articles, counted from 16 Nov onward.
 
+
+## Bounces (added 7 Dec)
+The owner wrote: "if any mail went wrong with address not found, then immediately try to get alternative real email and send the pitch." On every address-not-found bounce, the same day: re-read the site's own pages (contact, about, terms, masthead) for another real printed address, decode protected addresses, and resend the pitch there. Never guess an address pattern. If no printed alternative exists, record that and close the site.

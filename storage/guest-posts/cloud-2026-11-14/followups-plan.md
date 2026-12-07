@@ -150,6 +150,9 @@ DONE 7 Dec 2026, about 04:35 to 05:00 UTC. All eight second-and-final follow-ups
   - Canadian Healthcare Technology: jerryz@canhealth.com
 - After this follow-up, a site that is still silent on Fri 18 Dec is closed (note it in tracker-rows.csv and _do-not-contact.md).
 
+## Mon 14 Dec 2026 (from the 7 Dec sends)
+One short follow-up in each original thread, only if there is no reply: Hotel Technology News (debbie@hoteltechnologynews.com), Modern Contractor Solutions (matt@mcsmag.com), E-Commerce Nation (hello@ecommerce-nation.com; if they approve the title, write the Word article at once), NZ Marketing (penny.murray@scg.net.nz). ContactPigeon (full article): no follow-up until Mon 21 Dec, because their rule is that silence for 14 days means no.
+
 ## Fri 18 Dec (close-out)
 - Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-not-contact.md, every site still silent from: Donorbox, CXM, Label & Narrow Web, Panorama Consulting, Call Centre Helper, SCMR, Packaging Strategies, Recycling Today (second and final follow-ups sent 7 Dec), SME Today (if silent after the 11 Dec follow-up) and the 4 Dec batch sites still silent after the 11 Dec follow-up (Heimdal Security, KDnuggets, SalesCaptain, Magestore, Fyle, PaymentsJournal, Payments NEXT, ProfitBooks, Franchising.com, Inman, ProductLed, TDWI Upside, Canadian Healthcare Technology). Send nothing else unless a site has replied.
 - Cybersecurity Insiders: check whether the subscription bombing article is live (accepted 4 Dec; submitted 5 Dec); if not, one short polite note to Grazielle Sadia in the submission thread asking for a date.
