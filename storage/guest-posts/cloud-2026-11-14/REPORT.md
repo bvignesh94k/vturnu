@@ -1,3 +1,24 @@
+# Update: 7 Dec 2026, 04:30 UTC scheduled check (Monday, 10 am India time)
+
+## First approval from the 4 Dec batch: Cybersecurity Insiders
+**Cybersecurity Insiders accepted the article on 4 Dec.** Editor Holger Schulze replied three hours after the pitch ("Yes to a bylined article on this topic"; no deadline; draft to Grazielle Sadia, who handles review and publication). The full article ("Subscription Bombing: The Sign-Up Form Attack Security Teams Leave to Marketing") was already written and sent to Grazielle on 5 Dec from this mailbox, with a corrected version 9 minutes later (bio link on the company name plus one more in-text link; still within their limit of two company links and one bio link). Those two sends were made outside this session, so this check only recorded them and did not send anything in that thread. It is not live yet (site search shows no results). Next: check on 18 Dec and ask Grazielle for a date if it is still not up.
+
+## Other replies to the 4 Dec batch
+- **Refrens declined** on 5 Dec ("we do not accept free guest articles"). A thank-you went from this mailbox the same day. Closed.
+- Sales Enablement PRO: its only reply was an out-of-office auto-reply from a Seismic employee (the address itself had bounced). Closed.
+- No replies from the other 12 delivered sites yet. Their follow-up is Fri 11 Dec.
+
+## Follow-ups sent today
+All eight second-and-final follow-ups went out, each in its own thread, none had replied: Donorbox, Customer Experience Magazine, Label & Narrow Web, Panorama Consulting, Call Centre Helper, Supply Chain Management Review, Packaging Strategies and Recycling Today. Each says that no reply by Fri 18 Dec is taken as a no. Recycling Today's two earlier replies were only out-of-office auto-replies.
+
+## Live check
+Ran cleanly across all 29 pages. Nothing new live. Only the known coincidental name matches (CommPRO, Passionate in Marketing, Martechvibe, CXM, Frontier Enterprise, HackerNoon profile) and GrowthFolks, which has been live since 25 Nov.
+
+## Scheduling fix
+The Mon 7 Dec and Fri 11 Dec checks had no scheduled trigger, so both were created on 4 Dec; a Fri 18 Dec close-out check was created today. Every follow-up date in followups-plan.md now has a trigger.
+
+---
+
 # Update: 4 Dec 2026, new batch: 17 free pitches to B2B sites (owner's request)
 
 ## What was asked and what was done

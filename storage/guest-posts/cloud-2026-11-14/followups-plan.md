@@ -121,6 +121,7 @@ DONE 3 Dec 2026. No "Thu 3 Dec" section existed when the 26 Nov entry promised a
 - Reply check only.
 
 ## Mon 7 Dec (due 7 Dec, plus six sites moved here from the missing 3 Dec section)
+DONE 7 Dec 2026, about 04:35 to 05:00 UTC. All eight second-and-final follow-ups sent, each in its own thread (Donorbox, CXM, Label & Narrow Web, Panorama, Call Centre Helper, SCMR, Packaging Strategies, Recycling Today); none had replied. Each says no reply by Fri 18 Dec is taken as a no. Africa.com was closed 2 Dec and not contacted.
 - Africa.com: closed 2 Dec (declined); no follow-up needed.
 - Donorbox: raj@donorbox.org (subject must keep "Red Zebra Fridge"; full article)
 - Customer Experience Magazine (CXM): Sandra@cxm.world (pitch)
@@ -135,14 +136,12 @@ DONE 3 Dec 2026. No "Thu 3 Dec" section existed when the 26 Nov entry promised a
 - SME Today: editorial@smetoday.co.uk (check the tracker note for the thread; follow up only if still silent)
 - Batch of 4 Dec (15 delivered; Sales Enablement PRO and Patriot Software bounced and are closed), each a first follow-up in its own original thread (search Gmail for the address, reply in that thread, one short polite message offering the full article or a different angle; skip any site that has replied or bounced). Restate in one line that this is a free contribution, not a paid placement:
   - Heimdal Security: guestauthors@heimdalsecurity.com (two topic ideas; they ignore finished articles)
-  - Cybersecurity Insiders: info@cybersecurity-insiders.com (replies in about 3 business days; follow up after 5)
   - KDnuggets: submissions@kdnuggets.com
   - SalesCaptain: peter@salescaptain.io
   - Magestore: luke@magestore.com
   - Fyle: editorial@fylehq.com
   - PaymentsJournal: info@paymentsjournal.com
   - Payments NEXT: jeff@paymentsnext.com
-  - Refrens: editor@refrens.com
   - ProfitBooks: content@profitbooks.net
   - Franchising.com: editorial@franchising.com
   - Inman: contributors@inman.com
@@ -150,6 +149,10 @@ DONE 3 Dec 2026. No "Thu 3 Dec" section existed when the 26 Nov entry promised a
   - TDWI Upside: editorial@tdwi.org
   - Canadian Healthcare Technology: jerryz@canhealth.com
 - After this follow-up, a site that is still silent on Fri 18 Dec is closed (note it in tracker-rows.csv and _do-not-contact.md).
+
+## Fri 18 Dec (close-out)
+- Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-not-contact.md, every site still silent from: Donorbox, CXM, Label & Narrow Web, Panorama Consulting, Call Centre Helper, SCMR, Packaging Strategies, Recycling Today (second and final follow-ups sent 7 Dec), SME Today (if silent after the 11 Dec follow-up) and the 4 Dec batch sites still silent after the 11 Dec follow-up (Heimdal Security, KDnuggets, SalesCaptain, Magestore, Fyle, PaymentsJournal, Payments NEXT, ProfitBooks, Franchising.com, Inman, ProductLed, TDWI Upside, Canadian Healthcare Technology). Send nothing else unless a site has replied.
+- Cybersecurity Insiders: check whether the subscription bombing article is live (accepted 4 Dec; submitted 5 Dec); if not, one short polite note to Grazielle Sadia in the submission thread asking for a date.
 
 ## Mon 18 Jan 2027
 - Sales & Marketing Management: paul@salesandmarketing.com. Both articles are queued (about 60 days out). Ask only if no scheduling email has arrived.
