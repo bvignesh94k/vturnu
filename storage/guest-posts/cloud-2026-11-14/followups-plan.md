@@ -133,7 +133,7 @@ DONE 7 Dec 2026, about 04:35 to 05:00 UTC. All eight second-and-final follow-ups
 - Recycling Today: dtoto@gie.net (synopsis sent 19 Nov; first follow-up was 26 Nov)
 
 ## Fri 11 Dec (7 days after the 4 Dec batch of 17 pitches, plus SME Today)
-- SME Today: editorial@smetoday.co.uk (check the tracker note for the thread; follow up only if still silent)
+- SME Today: NO FOLLOW-UP. Editor confirmed on 7 Dec that the article publishes Mon 14 Dec 2026 at https://www.smetoday.co.uk/marketing/five-free-checks-that-tell-a-uk-small-business-whether-ai-assistants-can-find-it/ (does not work until then). Check it is live on 14 Dec and confirm the vturnu.com link and its rel.
 - Batch of 4 Dec (15 delivered; Sales Enablement PRO and Patriot Software bounced and are closed), each a first follow-up in its own original thread (search Gmail for the address, reply in that thread, one short polite message offering the full article or a different angle; skip any site that has replied or bounced). Restate in one line that this is a free contribution, not a paid placement:
   - Heimdal Security: guestauthors@heimdalsecurity.com (two topic ideas; they ignore finished articles)
   - KDnuggets: submissions@kdnuggets.com
@@ -151,6 +151,7 @@ DONE 7 Dec 2026, about 04:35 to 05:00 UTC. All eight second-and-final follow-ups
 - After this follow-up, a site that is still silent on Fri 18 Dec is closed (note it in tracker-rows.csv and _do-not-contact.md).
 
 ## Mon 14 Dec 2026 (from the 7 Dec sends)
+First: check that SME Today is live (see the Fri 11 Dec note) and record the link and rel.
 One short follow-up in each original thread, only if there is no reply: Hotel Technology News (debbie@hoteltechnologynews.com), Modern Contractor Solutions (matt@mcsmag.com), E-Commerce Nation (hello@ecommerce-nation.com; if they approve the title, write the Word article at once), NZ Marketing (penny.murray@scg.net.nz). ContactPigeon (full article): no follow-up until Mon 21 Dec, because their rule is that silence for 14 days means no.
 
 ## Fri 18 Dec (close-out)

@@ -1,3 +1,19 @@
+# Update: 8 Dec 2026, owner upset that nothing is live: where things really stand
+
+## New approval (arrived 7 Dec at 11:53 UTC, after the morning check)
+**SME Today confirmed its article will publish on Mon 14 Dec 2026.** Their editor sent the exact link: smetoday.co.uk/marketing/five-free-checks-that-tell-a-uk-small-business-whether-ai-assistants-can-find-it/ (it will not work until the date). The mailbox already thanked them and declined their paid newsletter promotion.
+
+## Live now, counted from 16 Nov (this campaign only)
+- GrowthFolks, live 25 Nov. MSDynamicsWorld, live 3 Dec.
+- MarketScale press release (live 7 Dec, from the other session's route; it is a press release, not a guest article).
+- Cybersecurity Insiders: accepted, article submitted 5 Dec, not live yet.
+- SME Today: confirmed for 14 Dec.
+
+## Live check 8 Dec
+Ran cleanly (29 pages, exit 0). Nothing new beyond the known false positives.
+
+---
+
 # Update: 7 Dec 2026, new request: pitch 20 more B2B sites, 10 live this month
 
 ## What was asked and what was done
