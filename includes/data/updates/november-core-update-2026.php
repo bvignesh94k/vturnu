@@ -219,7 +219,7 @@ return [
     ?>
 <h2 id="final-thoughts">Final Thoughts</h2>
 <p>A core update is Google checking again which pages answer each search best. You cannot opt out of it, and you do not need to fear it. Wait for the rollout to finish, measure the right weeks, and spend your effort on the pages that matter most to your business.</p>
-<p><?= ($u['status'] ?? '') === 'complete' ? 'This page was updated when Google confirmed the rollout was complete.' : 'We will update this page when Google confirms the rollout is complete.' ?> New updates appear on our <a href="/updates/">search updates page</a> as soon as Google announces them.</p>
+<p><?= ($u['status'] ?? '') === 'complete' ? 'This page was updated when Google confirmed the rollout was complete.' : 'We will update this page when Google confirms the rollout is complete.' ?> Next up: Google pre-announced a <a href="/updates/december-core-update-2026/">December 2026 core update</a> and has started a <a href="/updates/december-spam-update-2026/">December 2026 spam update</a>. New updates appear on our <a href="/updates/">search updates page</a> as soon as Google announces them.</p>
 
 <aside class="bx-cta bx-cta--main" aria-label="Start a conversation with VTurnU">
     <p class="bx-cta-h">Not Sure What the Update Did to Your Site?</p>
