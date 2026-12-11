@@ -1,3 +1,14 @@
+# Update: 11 Dec 2026 check: destinationCRM accepted, 13 follow-ups sent
+
+## New approval
+**destinationCRM (Viewpoints) accepted our column on 9 Dec.** Editor Leonard Klie replied from a new address (lklie@itiworkspace.com), asking for an original, vendor-neutral column of 800 to 1,000 words with a headline, one-sentence summary, bio and headshot. The Word file and headshot were sent in that thread on 10 Dec. No reply yet, no date promised. We had closed this site on 4 Dec after silence; it is reopened.
+
+## Done today
+- Replies and bounces checked: no other editor replies, no new bounces. Auto-replies only (NZ Marketing back Fri 11 Dec, Edinburgh Inform.ed). Dynamic Business approved a story from the other session's thread (not ours to answer).
+- Live check: 29 sections, clean. Nothing new live. Cybersecurity Insiders still not live (search shows no results).
+- 13 first follow-ups sent in the original threads, each with a different angle and the free-contribution line: Heimdal Security, KDnuggets, SalesCaptain, Magestore, Fyle, PaymentsJournal, Payments NEXT, ProfitBooks, Franchising.com, Inman, ProductLed, TDWI Upside, Canadian Healthcare Technology. Any still silent close on Fri 18 Dec.
+- Live now (this campaign): GrowthFolks (25 Nov), MSDynamicsWorld (3 Dec). Due next: SME Today on Mon 14 Dec.
+
 # Update: 8 Dec 2026, owner upset that nothing is live: where things really stand
 
 ## New approval (arrived 7 Dec at 11:53 UTC, after the morning check)
