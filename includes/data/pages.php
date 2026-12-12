@@ -144,6 +144,26 @@ $PAGES = [
         ],
     ],
 
+    /* Open roles, from includes/data/jobs.php. Each job's page is added below. */
+    'careers' => [
+        'template' => 'career-list',
+        'title' => 'Remote SEO and Graphic Design Jobs | Careers at VTurnU',
+        'meta'  => 'Remote jobs at VTurnU.',
+        'h1'    => 'Careers at VTurnU',
+        'hero'  => 'Your No. 1 company for remote roles',
+        'lede'  => 'Every role on this page is remote. Pick one, fill in five fields and apply on the page.',
+        'crumb' => 'Careers',
+    ],
+    'careers/application-received' => [
+        'template' => 'career-done',
+        'title' => 'Application Received | VTurnU Careers',
+        'meta'  => 'Your application to VTurnU has been received.',
+        'h1'    => 'Application sent',
+        'lede'  => 'Your application is with our team.',
+        'parent' => 'careers',
+        'noindex' => true,
+    ],
+
     'privacy-policy' => [
         'template' => 'legal',
         'title' => 'Privacy Policy | How We Collect, Use & Protect Your Data',
@@ -1019,6 +1039,16 @@ foreach ($CASES as $cslug => $c) {
     ];
 }
 
+require_once __DIR__ . '/../careers.php';
+foreach (career_jobs() as $jslug => $j) {
+    $PAGES['careers/' . $jslug] = [
+        'template' => 'career-job',
+        'title' => $SEO_META['careers/' . $jslug][0] ?? 'Remote ' . $j['title'] . ' Job, ' . $j['experience'] . ' of Experience',
+        'meta' => $SEO_META['careers/' . $jslug][1] ?? $j['line'], 'h1' => $j['title'], 'lede' => $j['lede'],
+        'parent' => 'careers', 'job' => $jslug, 'date' => $j['posted'],
+    ];
+}
+
 foreach ($RESOURCES as $rslug => $r) {
     $hub = $r['type'] === 'guide' ? 'guides' : 'ebooks';
     $PAGES[$hub . '/' . $rslug] = [
@@ -1042,20 +1072,4 @@ foreach ($UPDATES as $uslug => $u) {
 }
 if ($UPDATES) {
     $PAGES['updates']['date'] = max((string) ($PAGES['updates']['date'] ?? ''), (string) max(array_map(static fn ($u) => (string) ($u['modified'] ?? $u['date']), $UPDATES)));
-}
-
-/* The Updates menu lists the newest updates, so a new one added in the admin
-   panel appears in the header without a code change. */
-if (isset($NAV) && is_array($NAV)) {
-    foreach ($NAV as &$nav_item) {
-        if (($nav_item['url'] ?? '') === '/updates/' && !empty($nav_item['columns'])) {
-            /* The column heading already links to /updates/, so the list holds updates only. */
-            $nav_item['columns'][0]['items'] = array_map(
-                static fn (string $s, array $u): array => [update_short($u), '/updates/' . $s . '/', update_line($u)],
-                array_keys(array_slice($UPDATES, 0, 4, true)),
-                array_values(array_slice($UPDATES, 0, 4, true))
-            );
-        }
-    }
-    unset($nav_item);
 }

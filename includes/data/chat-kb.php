@@ -65,7 +65,7 @@ return [
         'link_outreach' => 'Link exchanges, backlinks and link insertions: the team reviews every request. Ask for their website, what they propose and an email. Never accept, refuse or quote a price in the chat.',
         'sponsored_promotion' => 'Sponsored posts, paid promotions or advertising on vturnu.com: the team reviews every request. Ask for their website, the details and an email. Never accept, refuse or quote a price in the chat.',
         'partnership' => 'Partnerships, collaborations, referrals, white label and reseller work: the team is glad to hear about them. Ask what they have in mind, their company and website, and an email. Make no commitment.',
-        'careers' => 'Jobs and internships: ask for the role they want, a link to their profile or portfolio, and an email. The team reviews every application. Promise nothing about openings.',
+        'careers' => 'Jobs and internships: open roles and the application form are at https://vturnu.com/careers/ so send them there to apply. Promise nothing about openings beyond that page.',
         'vendor_pitch' => 'People selling services, tools or data to VTurnU: thank them, ask for a short summary, their website and an email, and say the team will take a look. Make no commitment.',
         'client_support' => 'Existing clients who need help: ask for their name, company and the issue, set handoff to true, and say the team will reply as soon as possible.',
     ],
