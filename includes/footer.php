@@ -1,7 +1,10 @@
 <?php /** Shared footer. Expects: $FOOTER (label => [[label, url], …]) */ ?>
 </main>
 
-<?php if ($slug !== ''): /* home has its own #quote conversion section */ ?>
+<?php /* Candidates are not buyers: the careers pages drop the sales band, the quote
+         buttons and pop-up, and the chat. */
+$on_career = str_starts_with((string) ($page['template'] ?? ''), 'career-'); ?>
+<?php if ($slug !== '' && !$on_career): /* home has its own #quote conversion section */ ?>
 <section class="cta-band">
     <div class="container cta-band-inner">
         <div>
@@ -103,6 +106,7 @@
 $on_article = (($page['template'] ?? '') === 'blog-post');
 $quote_href = $on_article ? '#post-enquiry' : '/contact-us/';
 ?>
+<?php if (!$on_career): ?>
 <a class="float-cta" id="float-cta" href="<?= $quote_href ?>">
     <span class="float-dot" aria-hidden="true"></span>
     Get a Free Quote
@@ -132,7 +136,11 @@ $quote_href = $on_article ? '#post-enquiry' : '/contact-us/';
     </a>
 </div>
 
-<?php if (!$on_article): ?>
+<?php elseif ($page['template'] === 'career-job'): ?>
+<a class="cr-bar" href="#apply">Apply now</a>
+<?php endif; ?>
+
+<?php if (!$on_article && !$on_career): ?>
 <dialog class="quote-modal" id="quote-modal" aria-labelledby="qm-title">
     <button class="qm-close" type="button" aria-label="Close dialog">×</button>
     <div class="qm-body">
@@ -148,6 +156,9 @@ $quote_href = $on_article ? '#post-enquiry' : '/contact-us/';
 
 <script src="/assets/js/main.js?v=<?= asset_v('/assets/js/main.js') ?>" defer></script>
 <script src="/assets/js/lead-form.js?v=<?= asset_v('/assets/js/lead-form.js') ?>" defer></script>
+<?php if ($on_career): ?>
+<script src="/assets/js/careers.js?v=<?= asset_v('/assets/js/careers.js') ?>" defer></script>
+<?php endif; ?>
 <?php if ($slug === ""): $home_js_v = asset_v('/assets/js/home.js'); ?>
 <script src="/assets/js/home.js?v=<?= $home_js_v ?>" defer></script>
 <?php endif; ?>
@@ -157,7 +168,7 @@ $quote_href = $on_article ? '#post-enquiry' : '/contact-us/';
          widget from it, so a slow or blocked script just means no widget, not
          a broken page. Skipped on noindex utility pages and the admin's own
          views, which never include this file. */
-if (empty($page['noindex']) && function_exists('chat_widget_config')): ?>
+if (empty($page['noindex']) && !$on_career && function_exists('chat_widget_config')): ?>
 <script>window.VEE_CONFIG = <?= json_encode(chat_widget_config($slug ?? '', $page ?? []), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?>;</script>
 <script src="/assets/js/chat.js?v=<?= asset_v('/assets/js/chat.js') ?>" defer></script>
 <?php endif; ?>
