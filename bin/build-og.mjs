@@ -551,6 +551,7 @@ const BLOG_ART = {
     'introducing-vee-ai-chat-assistant': 'answer',
 };
 const SLUG_ART = [
+    [/^careers\/graphic/, 'brand'], [/^careers\/seo/, 'rank'], [/^careers/, 'globe'],
     [/^updates(\/|$)/, 'pulse'],
     [/sap-cpq/, 'quote'], [/salesforce/, 'orbit'], [/odoo|erpnext/, 'modules'], [/staffing/, 'people'], [/enterprise-it/, 'orbit'], [/branding|brand-identity/, 'brand'],
     [/pricing/, 'price'], [/local|franchise|multi-location|restaurant/, 'map'], [/ecommerce|shopify|woocommerce|magento|bigcommerce|jewelry|fashion|beauty|firstchoice/, 'cart'],
