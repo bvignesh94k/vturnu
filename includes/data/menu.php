@@ -3,7 +3,7 @@
  * Navigation and footer structure.
  *
  * Order: Digital Marketing | AI Search | Web Development | Enterprise & IT |
- * Case Studies | Resources | Updates | Company.
+ * Case Studies | Company.
  *
  * Digital marketing and branding are the core business, so they lead. Enterprise
  * & IT is a separate practice for a different buyer, and stays in its own menu.
@@ -11,7 +11,7 @@
  * One rule keeps the menu honest: a page appears in one menu only. A link listed
  * twice makes a visitor wonder whether the two are different things.
  *
- * Each item may have: label, url, desc (tagline), columns [heading, url?,
+ * Each item may have: label, url, desc (tagline), columns [heading?, url?,
  * items[[label, url, desc?]]], promo [eyebrow, title, text, button, url].
  */
 
@@ -187,84 +187,22 @@ $NAV = [
         'promo' => ['Your turn', 'Want your name on this list?', 'Every engagement starts with an honest audit and a conversation about fit.', 'Start the Conversation', '/contact-us/'],
     ],
 
-    [
-        'label' => 'Resources',
-        'url'   => '/blog/',
-        'desc'  => 'Free playbooks and guides from our strategists, readable right here with no form to fill.',
-        'columns' => [
-            [
-                'heading' => 'Learn',
-                'items'   => [
-                    ['Blog', '/blog/', 'New insight every month'],
-                    ['Guides', '/guides/', 'Complete, evergreen references'],
-                    ['E-books', '/ebooks/', 'Deep dives, free to read'],
-                ],
-            ],
-            [
-                'heading' => 'Popular Reads',
-                'items'   => [
-                    ['How to choose an agency', '/blog/how-to-choose-a-digital-marketing-agency/', 'The buyer\'s checklist'],
-                    ['SEO vs PPC', '/blog/seo-vs-ppc-which-drives-better-roi/', 'The honest comparison'],
-                    ['Traffic but no leads?', '/blog/why-your-website-gets-traffic-but-no-leads/', 'The five-cause diagnosis'],
-                ],
-            ],
-            [
-                'heading' => 'Free Tool',
-                'items'   => [
-                    ['Free SEO Audit', '/free-seo-audit/', 'Results in seconds'],
-                ],
-            ],
-        ],
-    ],
-
-    /* Google search updates. The first column lists the newest updates and is
-       filled from $UPDATES in includes/data/pages.php, so an update added in the
-       admin panel appears here on its own. */
-    [
-        'label' => 'Updates',
-        'url'   => '/updates/',
-        'desc'  => 'Google search updates explained in plain words: what changed, what Google said and what to check on your site.',
-        'columns' => [
-            [
-                'heading' => 'Latest Updates',
-                'url'     => '/updates/',
-                'items'   => [],
-            ],
-            [
-                'heading' => 'After an Update',
-                'items'   => [
-                    ['Content refresh checklist', '/blog/content-refresh-checklist/', 'Refresh, rewrite, merge or retire'],
-                    ['Does Google penalise AI content?', '/blog/does-google-penalise-ai-content/', 'What the rules really say'],
-                    ['Measure AI search visibility', '/blog/how-to-measure-ai-search-visibility/', 'Track citations month to month'],
-                ],
-            ],
-        ],
-        'promo' => ['Hit by an update?', 'Get a second opinion', 'Send us your site and the dates your traffic changed. A senior strategist replies within one working day.', 'Ask a Strategist', '/contact-us/'],
-    ],
-
+    /* Four links only, at the owner's request (12 Dec 2026). Guides, e-books,
+       search updates, how we work and the policies are reached from the footer,
+       the blog and the site map. */
     [
         'label' => 'Company',
         'url'   => '/about-us/',
-        'desc'  => 'A Chennai team working with growing businesses in India and around the world.',
         'columns' => [
             [
-                'heading' => 'Who We Are',
                 'items'   => [
-                    ['About VTurnU', '/about-us/', 'Our story and what we believe'],
-                    ['How We Work', '/how-we-work/', 'From first call to reporting'],
-                    ['Our Clients', '/our-clients/', 'Brands that turned with us'],
-                ],
-            ],
-            [
-                'heading' => 'Trust & Policies',
-                'items'   => [
-                    ['Our AI Policy', '/ai-policy/', 'How we use AI, honestly'],
-                    ['Privacy Policy', '/privacy-policy/', 'What we collect and why'],
-                    ['Terms & Conditions', '/terms-and-conditions/', 'Engagement terms'],
+                    ['About', '/about-us/', 'Our story and what we believe'],
+                    ['Careers', '/careers/', 'Open remote roles'],
+                    ['Contact', '/contact-us/', 'Talk to our team'],
+                    ['Blog', '/blog/', 'Practical marketing advice'],
                 ],
             ],
         ],
-        'promo' => ['Talk to us', 'We reply within one working day', 'Tell us where you want to be in twelve months and we will bring the map.', 'Contact Us', '/contact-us/'],
     ],
 ];
 

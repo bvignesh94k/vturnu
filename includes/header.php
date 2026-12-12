@@ -118,6 +118,9 @@ $noindex = $slug === '__404__' || !empty($page['noindex']); ?>
 $css_v = asset_v('/assets/css/style.css'); ?>
 <link rel="stylesheet" href="/assets/css/style.css?v=<?= $css_v ?>">
 <link rel="stylesheet" href="/assets/css/chat.css?v=<?= asset_v('/assets/css/chat.css') ?>">
+<?php if (str_starts_with((string) ($page['template'] ?? ''), 'career-')): ?>
+<link rel="stylesheet" href="/assets/css/careers.css?v=<?= asset_v('/assets/css/careers.css') ?>">
+<?php endif; ?>
 <?php /* Homepage-only sheet. Every rule inside is scoped under .hp, so it
          cannot reach any other template. */
 if ($slug === ""):
@@ -184,7 +187,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Tag Manager">
             <ul class="nav-list">
                 <?php foreach ($NAV as $item): ?>
                     <?php $hasMenu = !empty($item['columns']); $hasPromo = !empty($item['promo']); ?>
-                    <li class="nav-item<?= $hasMenu ? ' has-mega' : '' ?><?= $item['label'] === 'Enterprise & IT' ? ' nav-enterprise' : '' ?>">
+                    <li class="nav-item<?= $hasMenu ? ' has-mega' : '' ?><?= $item['label'] === 'Enterprise & IT' ? ' nav-enterprise' : '' ?><?= $hasMenu && count($item['columns']) === 1 && !$hasPromo ? ' nav-small' : '' ?>">
                         <a class="nav-link" href="<?= e($item['url']) ?>"><?= e($item['label']) ?><?php if ($hasMenu): ?><span class="caret" aria-hidden="true"></span><?php endif; ?></a>
                         <?php if ($hasMenu): ?>
                         <button class="submenu-toggle" type="button" aria-expanded="false" aria-label="Open <?= e($item['label']) ?> menu"><span aria-hidden="true">▾</span></button>
@@ -197,7 +200,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Tag Manager">
                                 <div class="mega-col">
                                     <?php if (!empty($col['url'])): ?>
                                         <a class="mega-heading" href="<?= e($col['url']) ?>"><?= e($col['heading']) ?> <span aria-hidden="true">→</span></a>
-                                    <?php else: ?>
+                                    <?php elseif (!empty($col['heading'])): ?>
                                         <span class="mega-heading"><?= e($col['heading']) ?></span>
                                     <?php endif; ?>
                                     <ul>

@@ -16,6 +16,9 @@ return [
 
 /* ---------- Core ---------- */
 '' => ['B2B Digital Marketing Agency: SEO, AI Search & Leads | VTurnU', 'B2B digital marketing agency for companies that need qualified leads: SEO, AI search visibility, paid ads and websites. Get a growth plan in one working day.'],
+'careers' => ['Remote SEO and Graphic Design Jobs, 1 to 2 Years Experience', 'See open remote roles at VTurnU: SEO/AEO/GEO Specialist and Graphic Designer, 1 to 2 years of experience. Apply on the page with your resume in minutes.'],
+'careers/seo-aeo-geo-specialist' => ['Remote SEO/AEO/GEO Specialist Job, 1 to 2 Years Experience', 'Remote SEO/AEO/GEO Specialist job at VTurnU for 1 to 2 years of experience. See the junior-level responsibilities and skills, then apply with your resume.'],
+'careers/graphic-designer' => ['Remote Graphic Designer Job, 1 to 2 Years of Experience', 'Remote Graphic Designer job at VTurnU for 1 to 2 years of experience: custom PPTs, videos, social posters, brochures and flyers. Apply with your Behance link.'],
 'about-us' => ['About Our B2B Digital Marketing & Branding Agency in Chennai', 'Meet the senior B2B marketing team behind VTurnU in Chennai: SEO, AI search, paid media, branding and websites tied to qualified leads, not vanity metrics.'],
 'how-we-work' => ['How Our B2B Marketing Agency Works: Audit to Qualified Leads', 'See how a B2B marketing engagement runs: senior reply in one working day, honest audit, 90-day plan, tracked execution and reporting on leads and revenue.'],
 'our-clients' => ['B2B Marketing Clients: Manufacturing, SaaS, ERP & Auto Parts', 'See the B2B brands working with VTurnU across manufacturing, software, ERP and auto parts, with live websites and measured search and AI visibility results.'],

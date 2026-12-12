@@ -35,10 +35,15 @@ foreach ($PAGES as $s => $p) {
             'content-landing' => 'Content services',
             'update-post' => 'Google ' . strtolower((string) ($UPDATES[$p['update']]['type'] ?? 'search update')),
             'update-list' => 'Search updates',
+            'career-list' => 'Careers',
+            'career-job' => 'Remote role',
             default => '',
         };
         /* These pages keep a short name for breadcrumbs and cards; the banner
            carries the headline a visitor sees. */
+        if ($tpl === 'career-list') {
+            $row['title'] = $p['hero'];
+        }
         if ($tpl === 'content-landing') {
             $row['title'] = $CONTENT_LANDINGS[$s]['hero'];
         }

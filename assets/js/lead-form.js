@@ -68,6 +68,28 @@
             if (v.length > 2000) { return 'That message is a little long. Please keep it under 2,000 characters.'; }
             return '';
         },
+        /* Job applications (includes/careers.php): the link the role asks for, and the resume. */
+        profile: function (v, form) {
+            var host = form.dataset.host, want = host
+                ? 'Please enter your ' + form.dataset.profile + ', for example ' + form.dataset.example + '.'
+                : 'Please enter a working link, for example ' + form.dataset.example + '.';
+            if (!v || /\s/.test(v)) { return want; }
+            if (host && /^@?[^\s.\/:?#]{3,100}$/.test(v)) { return ''; }
+            var m = v.match(/^(?:https?:\/\/)?((?:[a-z0-9-]+\.)+[a-z]{2,})(?:\/(\S*))?$/i);
+            if (!m) { return want; }
+            if (host) {
+                var h = m[1].toLowerCase();
+                if ((h !== host && h.slice(-host.length - 1) !== '.' + host) || !m[2] || (host === 'linkedin.com' && !/^(in|pub)\/./i.test(m[2]))) { return want; }
+            }
+            return '';
+        },
+        resume: function (v, form) {
+            var f = form.elements.resume.files[0];
+            if (!f) { return 'Please attach your resume.'; }
+            if (!/\.(pdf|docx?)$/i.test(f.name)) { return 'Please attach your resume as a PDF, DOC or DOCX file.'; }
+            if (f.size > 4 * 1024 * 1024) { return 'That file is over 4 MB. Please attach a smaller one.'; }
+            return '';
+        },
         company_website: function (v) {
             if (!v) { return ''; }
             return /^(https?:\/\/)?([a-z0-9-]+\.)+[a-z]{2,}(\/\S*)?$/i.test(v) ? '' : 'Please enter a website address like company.com.';
@@ -258,22 +280,25 @@
         form.noValidate = true;
         var started = false;
         var touched = {};
+        /* Another form can share this script with its own address and its own event name. */
+        var action = form.dataset.lfAction || '/enquiry/';
+        var ev = form.dataset.lfEvent || 'lead_form';
 
         buildPicker(form);
 
         Object.keys(RULES).forEach(function (name) {
             var el = form.elements[name];
             if (!el) { return; }
-            el.addEventListener('blur', function () { touched[name] = true; if (el.value.trim() || name !== 'company_website') { check(form, name); } });
+            el.addEventListener('blur', function () { touched[name] = true; if (el.value.trim() || (name !== 'company_website' && name !== 'resume')) { check(form, name); } });
             el.addEventListener('input', function () {
                 if (touched[name] || fieldBox(form, name).classList.contains('has-error')) { check(form, name); }
             });
         });
-        ['service', 'budget'].forEach(function (name) {
-            form.elements[name].addEventListener('change', function () { check(form, name); });
+        ['service', 'budget', 'resume'].forEach(function (name) {
+            if (form.elements[name]) { form.elements[name].addEventListener('change', function () { check(form, name); }); }
         });
         form.addEventListener('focusin', function () {
-            if (!started) { started = true; track('lead_form_start', { form_source: form.elements.lead_source.value }); }
+            if (!started) { started = true; track(ev + '_start', { form_source: form.elements.lead_source.value }); }
         });
 
         form.addEventListener('submit', function (e) {
@@ -286,7 +311,7 @@
                 showAlert(form, bad === 1 ? 'One field needs your attention.' : bad + ' fields need your attention.');
                 var f = firstInvalid(form);
                 if (f) { f.focus({ preventScroll: false }); }
-                track('lead_form_error', { form_source: form.elements.lead_source.value, fields: bad });
+                track(ev + '_error', { form_source: form.elements.lead_source.value, fields: bad });
                 return;
             }
             var btn = form.querySelector('.lf-submit');
@@ -309,7 +334,7 @@
                 var body = new FormData(form);
                 /* How the visitor found us, kept by main.js, so the lead arrives with its source. */
                 try { body.set('attribution', localStorage.getItem('vt_src') || ''); } catch (err) { /* storage blocked */ }
-                fetch('/enquiry/', { method: 'POST', body: body, headers: { 'X-Requested-With': 'fetch' } })
+                fetch(action, { method: 'POST', body: body, headers: { 'X-Requested-With': 'fetch' } })
                     .then(function (r) { return r.text(); })
                     .then(function (body) {
                         var data;
@@ -318,7 +343,7 @@
                             try { data = m ? JSON.parse(m[0]) : { ok: false }; } catch (e2) { data = { ok: false }; }
                         }
                         if (data.ok) {
-                            track('lead_form_success', { form_source: form.elements.lead_source.value });
+                            track(ev + '_success', { form_source: form.elements.lead_source.value });
                             window.location.href = data.redirect || '/thank-you/';
                             return;
                         }

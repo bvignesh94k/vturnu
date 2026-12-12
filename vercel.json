@@ -92,6 +92,11 @@
       "continue": true
     },
     {
+      "src": "^/api/php\\.ini$",
+      "status": 404,
+      "dest": "/assets/blocked.txt"
+    },
+    {
       "src": "^/(storage|includes|templates|bin|db|new|docs)(/.*)?$",
       "status": 404,
       "dest": "/api/index.php"

@@ -30,6 +30,7 @@ require dirname(__DIR__) . '/includes/chat-kb.php';
 require dirname(__DIR__) . '/includes/chat.php';
 require dirname(__DIR__) . '/includes/page-kit.php';
 require dirname(__DIR__) . '/includes/lead-form.php';
+require_once dirname(__DIR__) . '/includes/careers.php';
 require dirname(__DIR__) . '/includes/hero-kit.php';
 require dirname(__DIR__) . '/includes/money-kit.php';
 require dirname(__DIR__) . '/includes/trust-kit.php';
@@ -222,7 +223,7 @@ if ($slug === 'llms.txt') {
             $groups['Guides and E-books'][] = $line;
         } elseif ($tpl === 'case-detail') {
             $groups['Case Studies'][] = $line;
-        } elseif (in_array($s, ['about-us', 'how-we-work', 'our-clients', 'contact-us', 'ai-policy'], true)) {
+        } elseif (in_array($s, ['about-us', 'how-we-work', 'our-clients', 'contact-us', 'ai-policy', 'careers'], true) || $tpl === 'career-job') {
             $groups['Company'][] = $line;
         } elseif (in_array($tpl, ['service', 'hub', 'content-landing'], true)) {
             $groups['Digital Marketing and AI Search'][] = $line;
@@ -331,6 +332,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && in_array($slug, ['contact-us', ''],
     $form_status = 'error';
     $form_error = 'Please use the form below.';
     $form_errors = [];
+}
+
+/* Job applications: /careers/<job>/ posts to itself. */
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && str_starts_with($slug, 'careers/') && isset(career_jobs()[substr($slug, 8)])) {
+    career_handle_post(substr($slug, 8), career_jobs()[substr($slug, 8)]);
 }
 
 /* Free SEO audit: fetch the visitor's site, score it, show it and email a copy. */

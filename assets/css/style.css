@@ -497,7 +497,7 @@ a.card:hover, .card:hover {
     content: "+"; position: absolute; right: 2px; top: 50%; transform: translateY(-50%);
     font-size: 1.4rem; font-weight: 400; color: var(--brand-dark);
 }
-.faq[open] summary::after { content: "–"; }
+.faq[open] summary::after { content: "\2212"; }
 .faq p { padding: 0 0 18px; color: var(--ink-soft); font-size: .95rem; }
 
 /* ---------- Pricing ---------- */
@@ -3304,27 +3304,40 @@ html:not(.lx-on) .lx-js { display: none !important; }
     .lx-calc, .post-rich ul.lx-calc-out { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* Eight top-level menu items since Updates joined (November 2026). The compact
-   rules higher up are overridden by the single .nav-link rule near the end, so
-   these tighten the row in steps, desktop only (the phone drawer keeps its own).
-   Boundaries overlap by a fraction of a pixel so a zoomed screen whose width
-   falls between two whole pixels still gets a rule. */
+/* A menu of one short column opens as a small list under its own label. */
 @media (min-width: 920.01px) {
-    .nav-link { padding: 9px 7px; }
-    .nav-link::after { left: 7px; right: 7px; }
+    .nav-item.nav-small { position: relative; }
+    .nav-small > .mega { top: calc(100% + 12px); left: 50%; min-width: 0; width: max-content; padding: 16px; }
+    .nav-small .mega-grid.cols-1 { grid-template-columns: minmax(210px, 1fr); }
+    .nav-small .mega-col li a { padding: 9px 12px; margin: 0; }
 }
-@media (min-width: 1280.01px) and (max-width: 1800px) {
-    .nav-link { padding: 9px 6px; font-size: .8rem; }
-    .nav-link::after { left: 6px; right: 6px; }
+
+@media (min-width: 920.01px) and (max-width: 1100.99px) {
+    .nav-small > .mega { left: calc(50% - 40px); }
+}
+
+/* Six top-level menu items since December 2026, so the row has room to breathe.
+   These override the single .nav-link rule higher up, in steps, desktop only
+   (the phone drawer keeps its own). Boundaries overlap by a fraction of a pixel
+   so a zoomed screen whose width falls between two whole pixels still gets a rule. */
+@media (min-width: 920.01px) {
+    .nav-link { padding: 10px 14px; font-size: .92rem; }
+    .nav-link::after { left: 14px; right: 14px; }
+    .nav-cta { padding: 11px 20px; font-size: .88rem; }
+}
+@media (min-width: 1280.01px) and (max-width: 1480.99px) {
+    .nav-link { padding: 10px 10px; font-size: .88rem; }
+    .nav-link::after { left: 10px; right: 10px; }
 }
 @media (min-width: 920.01px) and (max-width: 1280.99px) {
-    .nav-link { padding: 8px 5px; font-size: .76rem; }
-    .nav-link::after { left: 5px; right: 5px; }
-    .nav-cta { padding: 9px 13px; font-size: .76rem; }
+    .nav-link { padding: 9px 9px; font-size: .84rem; }
+    .nav-link::after { left: 9px; right: 9px; }
+    .nav-cta { padding: 10px 15px; font-size: .82rem; }
 }
 @media (min-width: 920.01px) and (max-width: 1100.99px) {
-    .nav-link { padding: 8px 4px; font-size: .72rem; gap: 2px; }
-    .nav-link::after { left: 4px; right: 4px; }
+    .nav-link { padding: 8px 6px; font-size: .77rem; gap: 2px; }
+    .nav-link::after { left: 6px; right: 6px; }
+    .nav-cta { padding: 9px 12px; font-size: .77rem; }
     .header-inner { gap: 10px; }
 }
 

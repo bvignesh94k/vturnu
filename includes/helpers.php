@@ -175,7 +175,7 @@ function jsonld_page(array $page, string $slug, string $canonical, string $templ
         'contact'    => 'ContactPage',
         'about'      => 'AboutPage',
         'case-detail' => 'Article',
-        'blog-list', 'case-list', 'resource-list', 'hub', 'update-list' => 'CollectionPage',
+        'blog-list', 'case-list', 'resource-list', 'hub', 'update-list', 'career-list' => 'CollectionPage',
         default      => 'WebPage',
     };
 
