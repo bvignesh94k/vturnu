@@ -49,6 +49,11 @@ const chat = await php.run({ code: `<?php require '/t/chat-test.php';` });
 process.stdout.write(chat.text);
 if (!/ 0 failed/.test(chat.text)) { failed++; if (chat.errors) console.log(String(chat.errors).slice(0, 1500)); }
 
+/* Careers: the job data, the required fields, the resume check and the email with its attachment. */
+const careers = await php.run({ code: `<?php require '/t/careers-test.php';` });
+process.stdout.write(careers.text);
+if (careers.errors || !/ 0 failed/.test(careers.text)) { failed++; if (careers.errors) console.log(String(careers.errors).slice(0, 1500)); }
+
 /* Every admin view must render without a single PHP warning. */
 const views = ['view=dashboard', 'view=leads', 'view=leads&channel=Organic+search&grade=A&proposal=none', 'view=lead&id=42', 'view=lead&id=43', 'view=proposal&id=42',
   'view=proposal&id=43&kind=followup', 'view=meeting&id=42', 'view=meeting&id=43', 'view=meetings', 'view=pipeline', 'view=reports', 'view=settings', 'view=junk', 'view=deleted', 'view=audits', 'view=downloads', 'view=subscribers',
