@@ -82,6 +82,7 @@ $tree = [
         'url' => null,
         'groups' => [
             'About' => $links(['about-us', 'how-we-work', 'our-clients', 'pricing', 'contact-us']),
+            'Careers' => array_merge($links(['careers']), $by(static fn($s, $p) => ($p['template'] ?? '') === 'career-job')),
             'Free Tool' => $links(['free-seo-audit']),
             'Policies' => $links(['ai-policy', 'privacy-policy', 'terms-and-conditions']),
         ],
