@@ -1,3 +1,14 @@
+# Update: 14 and 15 Dec 2026: SME Today is LIVE
+
+## New live article
+**SME Today published our article on 14 Dec 2026:** https://www.smetoday.co.uk/marketing/five-free-checks-that-tell-a-uk-small-business-whether-ai-assistants-can-find-it/ . Checked 15 Dec: byline B. Vignesh, Founder & CEO, VTurnU; three vturnu.com links, none with a rel attribute (followed), including one to vturnu.com/blog/how-to-measure-ai-search-visibility/. This is the third guest article live from this campaign (GrowthFolks 25 Nov, MSDynamicsWorld 3 Dec, SME Today 14 Dec).
+
+## Done
+- Inbox: no replies from any editor since 11 Dec, no bounces. Cybersecurity Insiders still not live. destinationCRM column (sent 10 Dec) still unanswered.
+- 5 follow-ups sent on 15 Dec (the 14 Dec session restarted mid-task): Hotel Technology News, Modern Contractor Solutions, E-Commerce Nation, NZ Marketing and its StopPress copy. Each offers a new angle and repeats that it is a free contribution.
+- The network allow-list now includes smetoday.co.uk (swapped in for the two closed sites comparethecloud.net and siit.co), so SME Today can be checked from here.
+- The earlier live-check tool folder was lost with the container; live4.cjs is not in the repo, so the full 29-site sweep could not be repeated on 15 Dec. The 14 Dec sweep was clean. Rebuild if needed.
+
 # Update: 11 Dec 2026 check: destinationCRM accepted, 13 follow-ups sent
 
 ## New approval
