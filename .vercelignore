@@ -26,3 +26,7 @@ promo-video/
 
 # Working notes for content projects. Not part of the website.
 docs/
+
+# Promotion and growth records (trackers, logs, strategy). Working notes,
+# not website content; never deployed.
+promotion/

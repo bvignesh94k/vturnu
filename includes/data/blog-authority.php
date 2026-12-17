@@ -15,6 +15,29 @@
 
 return [
 
+/* December 2026: first original-data study. Every figure is from our own
+   submission records (promotion tracker, 7 Nov to 17 Dec 2026). */
+'business-directory-test-98-sites' => [
+    'rich'  => 'business-directory-test-98-sites',
+    'title' => 'We Tested 98 Business Directories: What a B2B Brand Gets',
+    'meta'  => 'Original data from 98 directory submissions: a 74% approval rate, mostly nofollow links, hidden fees on 1 in 5, and what listings are really worth in 2026.',
+    'h1'    => 'What 98 Business Directories Gave One B2B Brand: Original Data',
+    'lede'  => 'We evaluated 98 business directories for our own company between 7 November and 17 December 2026. We ruled out 21 before submitting over fees, restrictions or poor fit, submitted to 61 and saw 45 approved, a 74% approval rate. Verified profiles mostly carry nofollow links, so listings build entity corroboration and AI answer presence, not ranking power. Treat them as identity work: one fact sheet, qualified directories only, and every live profile added to your Organization schema.',
+    'kicker' => 'Original research',
+    'category' => 'AI Search', 'intent' => 'Study', 'date' => '2026-12-17', 'read' => '8 min',
+    'service' => ['/ai-seo/', 'AI SEO services'],
+    'sections' => [],
+    'takeaways' => [],
+    'faqs' => [
+        ['Are business directory listings still worth it in 2026?', 'Yes, for identity rather than links. In our test, 45 live profiles corroborate the same company facts, which search engines and AI assistants cross-check. Most of the links are nofollow, so expect little direct ranking effect.'],
+        ['Do directory listings improve Domain Rating or Domain Authority?', 'Barely. Most platforms add rel="nofollow" to website links, and some mark profile pages noindex. Authority metrics move with followed editorial links, which directories rarely give. The value sits in entity corroboration and AI retrieval instead.'],
+        ['How many directories should a business submit to?', 'Fewer than the checklists say. Our data suggests a careful pass over 20 to 40 relevant, moderated directories beats 100 rushed submissions. Check the price page and a live profile first: one in five of the 98 we evaluated turned out paid or restricted.'],
+        ['Why do AI assistants cite directories instead of company websites?', 'Assistants answering comparison questions prefer third-party pages that list several providers, because one page answers the whole question. Being present and correctly described on those pages is how a brand enters the answer.'],
+        ['Should I ever pay a directory for a followed link?', 'No. Buying links that pass ranking credit falls under Google\'s link spam policies, and a directory selling followed links is advertising the violation. Pay only where the audience itself is worth it, never for the link.'],
+    ],
+    'cta' => ['Want This Run For Your Brand?', 'One fact sheet, qualified directories, schema and proof of what changed. Tell us your market and we will show you the gaps.', 'Get My Visibility Plan'],
+],
+
 'pagespeed-score-vs-qualified-leads' => [
     'rich'  => 'pagespeed-score-vs-qualified-leads',
     'title' => 'PageSpeed Score vs Qualified Leads: What the Score Misses',

@@ -87,6 +87,22 @@ define('ENTITY_PROFILES', [
     'https://medium.com/@vturnu',
     'https://www.sortlist.com/agency/vturnu',
     'https://www.brownbook.net/business/56074057/vturnu',
+    /* Added 17 Dec 2026 from the approved rows of the owner's listings
+       sheet. Only live, owner-confirmed profiles on credible platforms. */
+    'https://www.designrush.com/agency/profile/vturnu-digital-solutions-llp',
+    'https://www.behance.net/vturnudigital',
+    'https://www.f6s.com/vturnu',
+    'https://builtin.com/company/vturnu',
+    'https://theorg.com/org/vturnu',
+    'https://www.owler.com/company/vturnu',
+    'https://www.agencyspotter.com/vturnu',
+    'https://techbehemoths.com/company/vturnu',
+    'https://www.techimply.com/profile/vturnu',
+    'https://www.pickanagency.com/agencies/vturnu',
+    'https://hubstafftalent.net/agencies/vturnu',
+    'https://www.edvido.com/agency/vturnu',
+    'https://www.webdesignawards.io/creators/vturnu',
+    'https://techreviewer.co/companies/vturnu',
 ]);
 
 /* Trust badges: the independent places a buyer can check us. THIS LIST IS THE
