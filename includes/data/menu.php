@@ -2,11 +2,13 @@
 /**
  * Navigation and footer structure.
  *
- * Order: Digital Marketing | AI Search | Web Development | Enterprise & IT |
- * Case Studies | Company.
+ * Order: Digital Marketing | AI Search | Web Development | Case Studies |
+ * Company.
  *
- * Digital marketing and branding are the core business, so they lead. Enterprise
- * & IT is a separate practice for a different buyer, and stays in its own menu.
+ * Digital marketing and branding are the core business, so they lead. The
+ * Enterprise & IT pages are a separate practice for a different buyer. They
+ * are not in the header (owner, 17 Dec 2026, to keep it uncongested) and stay
+ * live, reached from the footer, the site map and the About page.
  *
  * One rule keeps the menu honest: a page appears in one menu only. A link listed
  * twice makes a visitor wonder whether the two are different things.
@@ -141,31 +143,6 @@ $NAV = [
             ],
         ],
         'promo' => ['One-time build cost', 'Pay once, own it forever', 'Design and development are billed once. No recurring development fees, and a 90+ PageSpeed target on every build.', 'Get a Build Quote', '/contact-us/'],
-    ],
-
-    [
-        'label' => 'Enterprise & IT',
-        'url'   => '/enterprise-it-services/',
-        'desc'  => 'A separate practice: enterprise applications and technology talent, delivered by specialists.',
-        'columns' => [
-            [
-                'heading' => 'Enterprise Applications',
-                'url'     => '/enterprise-it-services/',
-                'items'   => [
-                    ['SAP CPQ', '/sap-cpq-services/', 'Configure, price, quote'],
-                    ['Salesforce', '/salesforce-services/', 'Sales, service, revenue cloud'],
-                    ['Odoo ERP', '/odoo-erp-services/', 'Implementation and rollout'],
-                    ['ERPNext', '/erpnext-services/', 'Open-source ERP, done right'],
-                ],
-            ],
-            [
-                'heading' => 'Technology Talent',
-                'items'   => [
-                    ['IT Staffing', '/it-staffing-services/', 'Contract, contract-to-hire, direct'],
-                ],
-            ],
-        ],
-        'promo' => ['Enterprise enquiry', 'Tell us about the project', 'Share the scope and timeline. A consultant replies within one working day with a clear next step.', 'Talk to a Consultant', '/contact-us/'],
     ],
 
     [
