@@ -255,6 +255,9 @@ function ux_window(string $id, array $u, array $marks, string $note_html): void
         return;
     }
     $done = ($u['status'] ?? '') === 'complete' && !empty($u['finished']);
+    $wk = max(1, (int) round(((int) ($u['days'] ?? 14)) / 7));
+    $wn = [1 => 'one', 2 => 'two', 3 => 'three', 4 => 'four'][$wk] ?? (string) $wk;
+    $wlabel = $wn . ' week' . ($wk === 1 ? '' : 's');
     $d = static fn (string $ymd, int $add): string => date('Y-m-d', strtotime($ymd . ' ' . ($add >= 0 ? '+' : '') . $add . ' days'));
     $base_from = $d($start, -7);
     $base_to = $d($start, -1);
@@ -267,7 +270,7 @@ function ux_window(string $id, array $u, array $marks, string $note_html): void
     $col = static fn (string $ymd): int => (int) round((strtotime($ymd) - $first) / 86400) + 1;
     $segs = [
         ['base', 'Your "before" week', $base_from, $base_to],
-        ['roll', $done ? 'The rollout' : 'The rollout, if it runs the full two weeks', $start, $end],
+        ['roll', $done ? 'The rollout' : 'The rollout, if it runs the full ' . $wlabel, $start, $end],
         ['after', 'First full week after it ends', $after_from, $after_to],
     ];
     $range = static fn (string $a, string $b): string => update_day($a, 'j M') . ' to ' . update_day($b, 'j M');
@@ -275,7 +278,7 @@ function ux_window(string $id, array $u, array $marks, string $note_html): void
 <figure class="ux-win" id="<?= e($id) ?>" aria-labelledby="<?= e($id) ?>-t">
     <div class="ux-chart-head">
         <p class="ux-chart-t" id="<?= e($id) ?>-t">When to measure: a calendar for this update</p>
-        <p class="ux-chart-s"><?= $done ? 'Built from the confirmed start and finish dates.' : 'Built from the start date and Google\'s estimate of up to two weeks. It redraws once Google confirms the finish.' ?></p>
+        <p class="ux-chart-s"><?= $done ? 'Built from the confirmed start and finish dates.' : 'Built from the start date and Google\'s estimate of up to ' . $wlabel . '. It redraws once Google confirms the finish.' ?></p>
     </div>
     <div class="ux-cal" style="--ux-days: <?= $span ?>" aria-hidden="true">
         <?php foreach ($segs as [$k, $label, $a, $b]): ?>
