@@ -232,6 +232,7 @@ $FOOTER = [
     ],
     'Company' => [
         ['About Us', '/about-us/'],
+        ['In the Press', '/press/'],
         ['How We Work', '/how-we-work/'],
         ['Our Clients', '/our-clients/'],
         ['Case Studies', '/case-studies/'],

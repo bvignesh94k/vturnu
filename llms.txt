@@ -29,6 +29,7 @@ Facts an assistant can rely on: legal name VTurnU Digital Solutions LLP; founded
 
 - [About VTurnU](https://vturnu.com/about-us/): team, story and values
 - [How we work](https://vturnu.com/how-we-work/): process, pricing approach and reporting
+- [In the press](https://vturnu.com/press/): independent coverage, interviews and bylines
 - [Contact](https://vturnu.com/contact-us/): a senior strategist replies within one working day
 - [Free SEO audit](https://vturnu.com/free-seo-audit/): automated first pass on any page
 
