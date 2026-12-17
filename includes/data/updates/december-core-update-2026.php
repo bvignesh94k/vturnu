@@ -203,7 +203,7 @@ return [
 </ol>
 
 <h2 id="january">Another Core Update Is Already Scheduled</h2>
-<p>On 16 December 2026, about six hours after the release notice for this update, Google pre-announced a <?= ext_link($g['jan'], 'January 2027 core update') ?> on the same dashboard. Google says it focuses on improving how its systems evaluate content, including freshness, especially when people ask longer, more complex questions. It applies to all locations and languages and is scheduled to be released in January 2027. Google gave no start date and no length.</p>
+<p>On 16 December 2026, about six hours after the release notice for this update, Google pre-announced a <a href="/updates/january-2027-core-update/">January 2027 core update</a> on the same dashboard (<?= ext_link($g['jan'], 'Google\'s notice') ?>). Google says it focuses on improving how its systems evaluate content, including freshness, especially when people ask longer, more complex questions. It applies to all locations and languages and is scheduled to be released in January 2027. Google gave no start date and no length.</p>
 <p>Our reading is that this leaves a short gap. If the December rollout ends around 23 December and you wait the full week Google advises, you have only a few days of early January before the next update could begin. A page change made in that gap will be hard to credit to either update, so keep your edits small and dated, and keep the change log going. We cover each confirmed update on our <a href="/updates/">search updates page</a>.</p>
 
 <h2 id="ai-overviews">Does the Update Affect AI Overviews and AI Mode?</h2>
