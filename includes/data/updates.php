@@ -19,6 +19,35 @@
 
 return [
 
+'january-2027-core-update' => [
+    'rich' => 'january-2027-core-update',
+    'title' => 'Google January 2027 Core Update: What Is Confirmed So Far',
+    'meta' => 'Google pre-announced a January 2027 core update on 16 December. What Google confirmed about freshness and complex questions, and what to do before it starts.',
+    'h1' => 'Google January 2027 Core Update: What Google Has Confirmed and What to Do',
+    'short' => 'January 2027 core update',
+    'lede' => 'What is confirmed: on 16 December 2026 Google pre-announced a core update for January 2027. Its stated focus is improving how its systems evaluate content, including freshness, especially when people ask longer, more complex questions. It applies to all locations and languages. It has not started, and Google has given no date or length. It was announced while the December core update, released on 2 December, was still rolling out. The core message: do not rewrite everything or change dates. Record a baseline, list the pages whose facts can go stale, and make real, dated updates in small batches.',
+    'type' => 'Core update',
+    'status' => 'announced',
+    'scope' => 'All locations and languages where Google Search is available',
+    'rollout' => 'Scheduled for January 2027. Google has given no start date or length',
+    'checked' => '2026-12-17',
+    'source' => 'https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp',
+    'date' => '2026-12-17',
+    'modified' => '2026-12-17',
+    'read' => '9 min',
+    'faqs' => [
+        ['What is the Google January 2027 core update?', 'It is a broad change to Google\'s ranking systems that Google pre-announced on 16 December 2026. Google says it focuses on improving how its systems evaluate content, including freshness, especially when people ask longer, more complex questions. It applies to all locations and languages and is scheduled for release in January 2027.'],
+        ['When will the January 2027 core update start?', 'Google has not said. Its notice says only that the update is scheduled to be released in January 2027. Google posted its December release notice 14 days after the release date it gives, so a start may show in your data before the dashboard says so. The Search Status Dashboard is the place to watch.'],
+        ['How is it different from the December 2026 core update?', 'They are separate rollouts. Google\'s dashboard says the December update was released on 2 December and may take up to 3 weeks. Its stated focus is understanding and ranking relevant content, longer and more complex questions, and personalized results. The January update names evaluating content and freshness.'],
+        ['What does freshness mean here?', 'Google has not defined it in the notice. Our reading is that it matters most for searches where facts change, such as prices, rules, software versions and statistics, and much less for timeless explanations. Treat that as a way to prioritise a review, not a confirmed rule.'],
+        ['Should I refresh all my content?', 'No. Review the pages whose facts can go stale and that bring you enquiries or sales, and update them with real changes. Google\'s helpful content questions ask whether you change page dates to seem fresh when the content has not substantially changed, so changing a date alone is the wrong move.'],
+        ['Is a core update a penalty?', 'No. Google says core updates are broad changes that do not target specific sites or pages. A penalty for breaking spam policies is a manual action and appears in the Manual actions report in Search Console.'],
+        ['What should I do before it starts?', 'Let the December rollout finish, export a Search Console baseline, list your top pages by value, mark those where facts can go stale, fix what is truly out of date in small dated batches, and keep a change log.'],
+        ['Will the January update affect AI Overviews?', 'Google has not said. Its documentation says there are no extra requirements to appear in AI Overviews or AI Mode beyond being indexed and eligible to show in Search with a snippet, so current, accurate, reader-first pages remain the goal.'],
+    ],
+    'cta' => ['Want a Freshness Check on Your Key Pages?', 'Send us your site and the pages that bring you enquiries. A senior strategist replies within one working day.', 'Ask a Strategist'],
+],
+
 'december-core-update-2026' => [
     'rich' => 'december-core-update-2026',
     'title' => 'Google December 2026 Core Update: Dates, Focus, What to Do',
