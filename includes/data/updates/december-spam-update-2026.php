@@ -5,7 +5,7 @@
  * includes/data/updates.php.
  *
  * Every date and statement comes from Google's Search Status Dashboard or
- * Google Search Central (checked 9 December 2026), linked in the sentence that
+ * Google Search Central (checked 17 December 2026), linked in the sentence that
  * uses it. News coverage is named where it is the source, and a coverage
  * claim that Google did not make is labelled as the outlet's. The agency
  * example is made up and labelled so. Status-dependent lines read the record:
@@ -54,7 +54,7 @@ return [
     $checked = update_day((string) ($u['checked'] ?? ''), 'j F Y');
     ?>
 <?php if ($done): ?>
-<p class="bx-open">Google started its December 2026 spam update on 8 December and marked it complete on <?= e(update_day($u['finished'], 'j F')) ?>. If your search traffic fell or rose in that window, this is a likely reason, and what you do next depends on why.</p>
+<p class="bx-open">Google started its December 2026 spam update on 8 December and marked it complete on <?= e(update_day($u['finished'], 'j F')) ?>. If your search traffic fell or rose in that window, this may be a reason, and what you do next depends on why. Google's December core update was rolling out at the same time, so the dates matter.</p>
 <?php else: ?>
 <p class="bx-open">On 8 December 2026, Google started rolling out a spam update, the fifth of the year. If your search traffic moved this week, check this before you change anything.</p>
 <?php endif; ?>
@@ -75,7 +75,7 @@ return [
     <ol>
         <li><a href="#what-is-a-spam-update">What a spam update is</a></li>
         <li><a href="#what-google-said">What Google has confirmed</a></li>
-        <li><a href="#one-week-or-two">One week or two weeks</a></li>
+        <li><a href="#how-long-it-took">How long it took</a></li>
         <li><a href="#spam-vs-core">Spam update, core update, manual action</a></li>
         <li><a href="#updates-in-2026">Spam updates in 2026</a></li>
         <li><a href="#recovery">What Google says about recovery</a></li>
@@ -94,21 +94,23 @@ return [
 <p>Per the guide, sites that violate the policies may rank lower in results or not appear in results at all. Most sites that follow the policies will see no change from a spam update, and an ordinary traffic wobble this week is not proof you were caught.</p>
 
 <h2 id="what-google-said">What Google Has Confirmed About the December 2026 Spam Update</h2>
-<p>Google posted the entry on its <?= ext_link($g['incident'], 'Search Status Dashboard') ?>. It says that at 12:29 a.m. Pacific time on 8 December 2026 (1:59 p.m. IST) Google released the December 2026 spam update, which applies globally and to all languages, and that the rollout may take up to a week to complete. The entry links to the spam updates guide and says nothing else.</p>
+<p>Google posted the entry on its <?= ext_link($g['incident'], 'Search Status Dashboard') ?>. It says that at 12:29 a.m. Pacific time on 8 December 2026 (1:59 p.m. IST) Google released the December 2026 spam update, which applies globally and to all languages, and that the rollout may take up to a week to complete. The entry links to the spam updates guide. A second line, added at 4:43 a.m. Pacific time on 9 December (6:13 p.m. IST), says the rollout was complete as of 9 December 2026. Nothing else is said.</p>
 <p>Google did not name the spam types involved, did not say whether the update touches AI Overviews or AI Mode, and, according to <?= ext_link($g['ser'], 'Search Engine Roundtable') ?>, did not announce it in advance. That same report notes that the spam guidance page itself did not change, apart from a feedback link added around 1 December.</p>
 <p>That is the whole announcement. If an article tells you exactly which spam this update targets, that is a guess, not a confirmed fact. For example, Search Engine Roundtable's own view is that this update does not target link spam. Google has not said so, so treat it as an opinion.</p>
 <?php $table('What is confirmed and what is not', ['Question', 'Answer today', 'Where it comes from'], [
     ['When did it start?', '8 December 2026, 12:29 a.m. Pacific time', 'Google Search Status Dashboard'],
     ['Where does it apply?', 'Globally and to all languages', 'Google Search Status Dashboard'],
-    ['How long may it take?', 'Up to a week', 'Google Search Status Dashboard'],
+    ['How long did Google say it may take?', 'Up to a week', 'Google Search Status Dashboard'],
+    ['How long did it take?', $done ? 'About 28 hours (1 day, 4 hours)' : 'Not finished at last check', 'Google Search Status Dashboard'],
     ['Which spam types does it target?', 'Not stated', 'Google gave no list'],
     ['Is it a link spam update?', 'Not stated', 'Google did not call it one'],
     ['Has it finished?', $done ? 'Yes, on ' . update_day($u['finished'], 'j F Y') : 'No finish posted at last check' . ($checked !== '' ? ' (' . $checked . ')' : ''), 'Google Search Status Dashboard'],
 ], 'ux-y-table'); ?>
 
-<h2 id="one-week-or-two">One Week or Two Weeks?</h2>
-<p>The dashboard says "up to a week". Search Engine Roundtable reports that Google's LinkedIn post for the update said "up to two weeks" and calls the difference a mismatch. Search Engine Journal reports the one-week dashboard wording (<?= ext_link($g['sej'], 'its coverage') ?>).</p>
-<p>The dashboard is Google's own status record, so it is the one to rely on, and we use the week it states. Plan for the longer end anyway. If you count from 8 December, a week ends on 15 December and two weeks on 22 December. Either way you should not draw a conclusion before Google posts the finish.</p>
+<h2 id="how-long-it-took">How Long It Took: Up to a Week, Up to Two Weeks, or 28 Hours</h2>
+<p>The dashboard said "up to a week". Search Engine Roundtable reported that Google's LinkedIn post for the update said "up to two weeks" and called the difference a mismatch. Search Engine Journal reported the one-week dashboard wording (<?= ext_link($g['sej'], 'its coverage') ?>).</p>
+<p>The question settled itself. Google's dashboard marked the rollout complete on 9 December at 4:43 a.m. Pacific time, about 28 hours after it began, and lists the duration as 1 day, 4 hours. That is well inside both estimates. The dashboard is Google's own status record, so it is the one to rely on.</p>
+<p>One caution. "Rollout complete" means Google finished releasing the change. It does not mean every effect has settled, and Google's guide describes recovery as something that can take months. Judge your own pages by comparing full weeks in Search Console, not by the day the rollout ended.</p>
 
 <h2 id="spam-vs-core">Spam Update, Core Update and Manual Action: Which Is Which?</h2>
 <p>Three different things can lower a site's visibility, and they have different fixes. Mixing them up is the most common mistake.</p>
@@ -118,20 +120,20 @@ return [
     ['How you find out', 'You see a change after the date. Nothing is sent to you', 'You see a change after the date. Nothing is sent to you', 'A message in Search Console, under Manual actions'],
     ['What to do', 'Review your site against the spam policies and fix what breaks them', 'Improve pages for readers and wait', 'Fix the issue and submit a reconsideration request'],
 ], 'ux-y-table'); ?>
-<p>The December 2026 core update was pre-announced on 24 November and has not started (see our <a href="/updates/december-core-update-2026/">core update guide</a>, and Google's <?= ext_link($g['corenotice'], 'notice') ?>). So this week's spam update is the only confirmed rollout. If the core update begins before this one ends, a traffic change could come from either, and a written log of dates is your best tool for telling them apart.</p>
+<p>The December 2026 core update was pre-announced on 24 November. On 16 December Google's <?= ext_link($g['corenotice'], 'dashboard entry') ?> said it was released on 2 December and may take up to 3 weeks (see our <a href="/updates/december-core-update-2026/">core update guide</a>). So the spam update ran inside the core update's rollout window. A traffic change between 2 December and the core update's finish could come from either, and a written log of dates is your best tool for telling them apart.</p>
 
 <h2 id="updates-in-2026">Spam Updates in 2026</h2>
-<p>This is the fifth spam update of 2026, after March, June, August and September, according to Google's <?= ext_link($g['summary'], 'Search Status Dashboard') ?> list. They were not alike: one ended in under a day and another ran for almost two weeks.</p>
-<?php ux_duration_chart('spam-update-durations', 'How long 2026 spam updates took to roll out', 'Every spam update on the dashboard this year, from start to finish. The December bar is Google\'s own estimate.', [
+<p>This is the fifth spam update of 2026, after March, June, August and September, according to Google's <?= ext_link($g['summary'], 'Search Status Dashboard') ?> list. They were not alike: March took 19 hours and September took almost two weeks.</p>
+<?php ux_duration_chart('spam-update-durations', 'How long 2026 spam updates took to roll out', 'Every spam update on the dashboard this year, from start to finish, as Google lists them.', [
     ['label' => 'March 2026', 'hours' => 20, 'text' => '19 hours, 30 minutes'],
     ['label' => 'June 2026', 'hours' => 49, 'text' => '2 days, 1 hour'],
     ['label' => 'August 2026', 'hours' => 64, 'text' => '2 days, 16 hours'],
     ['label' => 'September 2026', 'hours' => 328, 'text' => '13 days, 16 hours', 'label_on' => true],
     $done
-        ? ['label' => 'December 2026', 'hours' => max(1, (int) round((strtotime($u['finished']) - strtotime($u['started'])) / 3600)), 'text' => 'Complete on ' . update_day($u['finished'], 'j M'), 'label_on' => true]
+        ? ['label' => 'December 2026', 'hours' => 28, 'text' => '1 day, 4 hours', 'label_on' => true]
         : ['label' => 'December 2026', 'hours' => 168, 'text' => 'Up to 7 days (estimate)', 'estimate' => true, 'label_on' => true],
-], 14, 'Source: ' . ext_link($g['summary'], 'Google Search Status Dashboard') . ' and its ' . ext_link($g['history'], 'ranking history') . '. Durations as Google lists them; the December 2026 bar shows Google\'s own estimate until it finishes.'); ?>
-<p>The lesson from the chart: "up to a week" is a guide, not a promise. A spam update can end in a day or take almost two weeks.</p>
+], 14, 'Source: ' . ext_link($g['summary'], 'Google Search Status Dashboard') . ' and its ' . ext_link($g['history'], 'ranking history') . '. Durations as Google lists them.'); ?>
+<p>The lesson from the chart: "up to a week" is a ceiling, not a forecast. December's update finished in about a day, and September's took almost two weeks.</p>
 
 <h2 id="recovery">What Google Says About Recovery</h2>
 <p>This is the part that matters most, and it is more precise than the headlines. Google's <?= ext_link($g['spamupd'], 'guide') ?> says three things.</p>
@@ -166,12 +168,12 @@ return [
 
 <h2 id="example">Example: Sorting Out a Drop That Could Be Spam or Not</h2>
 <p>Here is the method on one site. The business and the numbers are made up to show how the steps work.</p>
-<p>A small B2B marketing agency sees organic clicks down 40 percent on 10 December, two days after the update began. The owner suspects a penalty. Before changing anything, the team looks at the pattern.</p>
+<p>A small B2B marketing agency sees organic clicks down 40 percent on 10 December, the day after the update finished. The owner suspects a penalty. Before changing anything, the team looks at the pattern.</p>
 <?php $table('Two possible findings for the same drop (illustration with made-up numbers)', ['Finding', 'What the data shows', 'What to do'], [
     ['A pattern that points to the update', 'Only 60 city pages dropped, all built from one template with the city name swapped. The 40 guides and case studies held steady. Manual actions is empty.', 'Treat the city pages as a doorway or scaled content risk. Merge them into a few pages with real local detail, or add facts only the agency has. Expect months, not days.'],
     ['A pattern that does not point to it', 'Every page fell by about the same amount from 1 December, a week before the update. A tracking change broke the consent banner that day.', 'The cause is measurement or a technical fault, not the update. Fix the banner, recheck the numbers and leave the content alone.'],
 ], 'ux-y-table'); ?>
-<p>The lesson is the order of work: date first, pattern second, cause third, fix last. A drop that starts before 8 December cannot be this update, and a drop that hits one batch of pages tells you far more than a site-wide total.</p>
+<p>The lesson is the order of work: date first, pattern second, cause third, fix last. A drop that began before 8 December cannot be this update, and because the core update has been rolling out since 2 December, a drop in that window has to be checked against both. A drop that hits one batch of pages tells you far more than a site-wide total.</p>
 
 <aside class="bx-cta bx-cta--audit" aria-label="Free SEO audit">
     <svg class="bx-cta-art" viewBox="0 0 120 120" width="104" height="104" aria-hidden="true" focusable="false"><circle cx="60" cy="60" r="46" fill="none" stroke="#DAD5F2" stroke-width="12"/><path d="M60 14a46 46 0 1 1-40 69" fill="none" stroke="#FF3D8A" stroke-width="12" stroke-linecap="round"/><path d="M42 61l13 13 25-29" fill="none" stroke="#1D1936" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -186,13 +188,13 @@ return [
 <h2 id="plan">A 30-Day Plan</h2>
 <ol class="bx-steps">
     <li><strong>Days 1 to 3: record, do not edit.</strong> Export Search Console data for the weeks before and after 8 December. Note the date each page's traffic changed.</li>
-    <li><strong>Wait for the finish.</strong> Check the <?= ext_link($g['incident'], 'dashboard entry') ?> for the completion line. Do not draw conclusions while it rolls out.</li>
+    <li><strong>Know the dates.</strong> The spam update is complete: the <?= ext_link($g['incident'], 'dashboard entry') ?> has the completion line from 9 December. The core update is not complete, so keep both on your calendar.</li>
     <li><strong>Check the basics.</strong> Open Manual actions and Security issues in Search Console. A message there is a different problem with a different fix.</li>
     <li><strong>Find the pattern.</strong> Which pages, which template, which section fell? Compare them with the policy table above.</li>
     <li><strong>Fix real violations first.</strong> Remove hacked content, spam comments and hidden text. Merge or improve doorway and thin pages. Stop buying or swapping links.</li>
     <li><strong>Improve, do not just prune.</strong> Add first-hand detail, facts and examples to pages worth keeping. Our <a href="/blog/content-refresh-checklist/">content refresh checklist</a> helps you choose between refresh, rewrite, merge or removal.</li>
     <li><strong>Keep a change log and give it months.</strong> Google says its systems learn over a period of months. Check progress monthly, not daily.</li>
-    <li><strong>Plan for the core update.</strong> If it starts, your spam fixes and its effects will overlap. Your log is how you separate them.</li>
+    <li><strong>Allow for the core update.</strong> It began on 2 December and is still rolling out, so its effects overlap with the spam update's. Wait for its finish and one more full week before you decide what moved your traffic, and use your log to separate the two.</li>
 </ol>
 <p>If your pages were built at scale, our <a href="/seo-content-writing/">SEO content writing</a> work focuses on pages that earn their place, and a full <a href="/seo-services/">SEO program</a> covers the technical and link side, with real links only.</p>
 
