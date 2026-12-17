@@ -154,8 +154,8 @@ return [
 
 /* ---------- Search updates ---------- */
 'updates' => ['Google Search Updates Explained: Core, Spam & AI Changes', 'Google search updates explained in plain words: what Google announced, when each update started and finished, and what to check on your site next.'],
-'updates/december-core-update-2026' => ['Google December 2026 Core Update: Dates, Focus, How to Prepare', 'Google pre-announced a December 2026 core update on 24 November. What Google confirmed, what it may mean, and how to record a clean baseline before it starts.'],
-'updates/december-spam-update-2026' => ['Google December 2026 Spam Update: What Google Said and What to Do', 'Google\'s December 2026 spam update began on 8 December. What Google confirmed, what its guide says about recovery, a spam policy self-check and a 30-day plan.'],
+'updates/december-core-update-2026' => ['Google December 2026 Core Update: Dates, Focus, What to Do', 'Google released its December 2026 core update on 2 December and posted the notice on 16 December. Dates, what Google said, how long it may last and how to measure it.'],
+'updates/december-spam-update-2026' => ['Google December 2026 Spam Update: What It Means, What to Do', 'Google\'s December 2026 spam update ran from 8 to 9 December. What Google confirmed, what its guide says about recovery, a spam policy self-check and a plan.'],
 'updates/november-core-update-2026' => ['Google November 2026 Core Update: Dates, Impact, Next Steps', 'Google\'s November 2026 core update ran from 10 to 24 November. What it is, when to check your traffic and what to do if rankings dropped.'],
 
 /* ---------- Blog ---------- */
