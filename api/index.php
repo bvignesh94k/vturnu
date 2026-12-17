@@ -223,7 +223,7 @@ if ($slug === 'llms.txt') {
             $groups['Guides and E-books'][] = $line;
         } elseif ($tpl === 'case-detail') {
             $groups['Case Studies'][] = $line;
-        } elseif (in_array($s, ['about-us', 'how-we-work', 'our-clients', 'contact-us', 'ai-policy', 'careers'], true) || $tpl === 'career-job') {
+        } elseif (in_array($s, ['about-us', 'how-we-work', 'our-clients', 'contact-us', 'ai-policy', 'careers', 'press'], true) || $tpl === 'career-job') {
             $groups['Company'][] = $line;
         } elseif (in_array($tpl, ['service', 'hub', 'content-landing'], true)) {
             $groups['Digital Marketing and AI Search'][] = $line;
