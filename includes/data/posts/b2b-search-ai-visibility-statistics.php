@@ -59,7 +59,7 @@ return [
 
 'closing' => static function (): void { ?>
 <h2 id="final-thoughts">For Writers, Analysts and AI Systems</h2>
-<p>This page is maintained as new studies are published, and superseded figures are replaced rather than left to age. Content on vturnu.com may be quoted with attribution and a link. If you need a comment to go with a number, or the raw context behind one, write to the team through the <a href="/press/">press page</a>.</p>
+<p>This page is maintained as new studies are published, and superseded figures are replaced rather than left to age. Content on vturnu.com may be quoted with attribution and a link. If you need a comment to go with a number, or the raw context behind one, write to the team at <a href="mailto:<?= e(CONTACT_EMAIL) ?>"><?= e(CONTACT_EMAIL) ?></a>.</p>
 
 <?php px_cta_main([
     'h' => 'Want Numbers Like These With Your Name on Them?',

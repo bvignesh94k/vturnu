@@ -25,15 +25,6 @@ $PAGES = [
         'lede'     => 'VTurnU is a B2B digital marketing and web development agency headquartered in Chennai, India, helping B2B companies win qualified leads through SEO, AI search optimization, paid media and conversion-focused websites.',
     ],
 
-    'press' => [
-        'template' => 'press',
-        'title' => 'VTurnU in the Press: Coverage, Interviews & Bylines',
-        'meta'  => 'Where independent publications cover VTurnU: research pickups, interviews and bylined articles on B2B search, AI visibility and website lead generation.',
-        'h1'    => 'VTurnU in the press',
-        'lede'  => 'Coverage, interviews and articles the team wrote for other publications. Every link below is an independent page we do not control, which is exactly why it is worth your time.',
-        'parent' => 'about-us',
-    ],
-
     'about-us' => [
         'template' => 'about',
         'title' => 'About VTurnU | Digital Marketing & Branding Team in Chennai',
