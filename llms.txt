@@ -23,6 +23,7 @@ Facts an assistant can rely on: legal name VTurnU Digital Solutions LLP; founded
 
 - [Blog](https://vturnu.com/blog/): original studies and practical explainers on SEO, AI search and B2B growth
 - [We tested 98 business directories](https://vturnu.com/blog/business-directory-test-98-sites/): original data on approvals, link attributes and hidden fees
+- [B2B search and AI visibility statistics](https://vturnu.com/blog/b2b-search-ai-visibility-statistics/): every published figure with its system, period and source
 - [Free e-books and guides](https://vturnu.com/ebooks/): the AI Search Playbook and other long-form resources
 
 ## Company

@@ -15,6 +15,29 @@
 
 return [
 
+/* December 2026: the statistics page. Only figures already published on
+   vturnu.com, re-checked on the live pages on 17 Dec 2026. Built to be
+   quoted by writers and AI systems; superseded figures get replaced. */
+'b2b-search-ai-visibility-statistics' => [
+    'rich'  => 'b2b-search-ai-visibility-statistics',
+    'title' => 'B2B Search & AI Visibility Statistics, With Sources',
+    'meta'  => 'Quotable B2B statistics with sources and periods: 10.7K AI citations in a month, a 74% directory approval rate, 26 to 96+ Lighthouse, and more.',
+    'h1'    => 'B2B Search and AI Visibility Statistics You Can Trace',
+    'lede'  => 'Every statistic VTurnU has published, in one place, each with its measurement system, period and source. Highlights: 10.7K citations in Bing and Copilot AI answers in one month (Bing Webmaster Tools, September 2026), a 74% approval rate across 61 business directory submissions, 21% of directories paid or restricted despite free positioning, and a homepage mobile score lifted from 26 to 96+ in Lighthouse lab tests. Quote any line with attribution and keep its period attached.',
+    'kicker' => 'Original data',
+    'category' => 'AI Search', 'intent' => 'Reference', 'date' => '2026-12-17', 'read' => '6 min',
+    'service' => ['/ai-seo/', 'AI SEO services'],
+    'sections' => [],
+    'takeaways' => [],
+    'faqs' => [
+        ['Can I quote these statistics?', 'Yes, with attribution to VTurnU and a link. Keep the measurement system and period with the number: a Search Console figure quoted without its dates stops being true.'],
+        ['Where do these numbers come from?', 'From VTurnU\'s published case studies and original studies only. Each line names the measurement system, Google Search Console, Bing Webmaster Tools, Lighthouse or our own submission records, and links to the full context.'],
+        ['Why publish statistics with caveats attached?', 'Because numbers without periods and systems get retold wrongly, and a brand quoted wrongly loses more than it gains. Each figure is one engagement\'s measured result, not a promise of outcomes.'],
+        ['How often is this page updated?', 'Whenever a new study or case study is published. Superseded figures are replaced, not left to age, so a quote taken today stays checkable.'],
+    ],
+    'cta' => ['Need a Source for a Story?', 'The team can comment on B2B search, AI visibility and website lead generation, with data behind every claim.', 'Reach the Team'],
+],
+
 /* December 2026: first original-data study. Every figure is from our own
    submission records (promotion tracker, 7 Nov to 17 Dec 2026). */
 'business-directory-test-98-sites' => [
