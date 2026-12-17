@@ -11,15 +11,7 @@
  */
 
 $PRESS = [
-    [
-        'outlet' => 'MarketScale',
-        'title'  => '1 in 4 of the web\'s most linked sites name an AI crawler to block, VTurnU study finds',
-        'url'    => 'https://www.marketscale.com/industries/marketing-tech/1-in-4-of-the-webs-most-linked-sites-name-an-ai-crawler-to-block-vturnu-study-finds',
-        'kind'   => 'coverage',
-        'note'   => 'Independent coverage of VTurnU research on AI crawler access',
-        'reported' => '2026-12-17',
-    ],
-    [
+        [
         'outlet' => 'Selected Firms',
         'title'  => 'Interview with Vignesh, CEO of VTurnU',
         'url'    => 'https://selectedfirms.co/interview/vignesh-ceo-of-vturnu',
