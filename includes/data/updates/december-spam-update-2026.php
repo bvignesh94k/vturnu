@@ -120,7 +120,7 @@ return [
     ['How you find out', 'You see a change after the date. Nothing is sent to you', 'You see a change after the date. Nothing is sent to you', 'A message in Search Console, under Manual actions'],
     ['What to do', 'Review your site against the spam policies and fix what breaks them', 'Improve pages for readers and wait', 'Fix the issue and submit a reconsideration request'],
 ], 'ux-y-table'); ?>
-<p>The December 2026 core update was pre-announced on 24 November. On 16 December Google's <?= ext_link($g['corenotice'], 'dashboard entry') ?> said it was released on 2 December and may take up to 3 weeks (see our <a href="/updates/december-core-update-2026/">core update guide</a>). So the spam update ran inside the core update's rollout window. A traffic change between 2 December and the core update's finish could come from either, and a written log of dates is your best tool for telling them apart.</p>
+<p>The December 2026 core update was pre-announced on 24 November. On 16 December Google's <?= ext_link($g['corenotice'], 'dashboard entry') ?> said it was released on 2 December, and Google marked it complete on 18 December (see our <a href="/updates/december-core-update-2026/">core update guide</a>). So the spam update ran inside the core update's rollout window. A traffic change between 2 December and the core update's finish could come from either, and a written log of dates is your best tool for telling them apart.</p>
 
 <h2 id="updates-in-2026">Spam Updates in 2026</h2>
 <p>This is the fifth spam update of 2026, after March, June, August and September, according to Google's <?= ext_link($g['summary'], 'Search Status Dashboard') ?> list. They were not alike: March took 19 hours and September took almost two weeks.</p>
@@ -173,7 +173,7 @@ return [
     ['A pattern that points to the update', 'Only 60 city pages dropped, all built from one template with the city name swapped. The 40 guides and case studies held steady. Manual actions is empty.', 'Treat the city pages as a doorway or scaled content risk. Merge them into a few pages with real local detail, or add facts only the agency has. Expect months, not days.'],
     ['A pattern that does not point to it', 'Every page fell by about the same amount from 1 December, a week before the update. A tracking change broke the consent banner that day.', 'The cause is measurement or a technical fault, not the update. Fix the banner, recheck the numbers and leave the content alone.'],
 ], 'ux-y-table'); ?>
-<p>The lesson is the order of work: date first, pattern second, cause third, fix last. A drop that began before 8 December cannot be this update, and because the core update has been rolling out since 2 December, a drop in that window has to be checked against both. A drop that hits one batch of pages tells you far more than a site-wide total.</p>
+<p>The lesson is the order of work: date first, pattern second, cause third, fix last. A drop that began before 8 December cannot be this update, and because the core update rolled out from 2 to 18 December, a drop in that window has to be checked against both. A drop that hits one batch of pages tells you far more than a site-wide total.</p>
 
 <aside class="bx-cta bx-cta--audit" aria-label="Free SEO audit">
     <svg class="bx-cta-art" viewBox="0 0 120 120" width="104" height="104" aria-hidden="true" focusable="false"><circle cx="60" cy="60" r="46" fill="none" stroke="#DAD5F2" stroke-width="12"/><path d="M60 14a46 46 0 1 1-40 69" fill="none" stroke="#FF3D8A" stroke-width="12" stroke-linecap="round"/><path d="M42 61l13 13 25-29" fill="none" stroke="#1D1936" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -194,7 +194,7 @@ return [
     <li><strong>Fix real violations first.</strong> Remove hacked content, spam comments and hidden text. Merge or improve doorway and thin pages. Stop buying or swapping links.</li>
     <li><strong>Improve, do not just prune.</strong> Add first-hand detail, facts and examples to pages worth keeping. Our <a href="/blog/content-refresh-checklist/">content refresh checklist</a> helps you choose between refresh, rewrite, merge or removal.</li>
     <li><strong>Keep a change log and give it months.</strong> Google says its systems learn over a period of months. Check progress monthly, not daily.</li>
-    <li><strong>Allow for the core update.</strong> It began on 2 December and is still rolling out, so its effects overlap with the spam update's. Wait for its finish and one more full week before you decide what moved your traffic, and use your log to separate the two.</li>
+    <li><strong>Allow for the core update.</strong> It ran from 2 to 18 December, so its effects overlap with the spam update's. Wait one full week after its finish, to 25 December, before you decide what moved your traffic, and use your log to separate the two.</li>
 </ol>
 <p>If your pages were built at scale, our <a href="/seo-content-writing/">SEO content writing</a> work focuses on pages that earn their place, and a full <a href="/seo-services/">SEO program</a> covers the technical and link side, with real links only.</p>
 

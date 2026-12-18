@@ -56,7 +56,7 @@ return [
 <?php if ($started): ?>
 <p class="bx-open">Google has started rolling out the January 2027 core update it announced in advance on 16 December. If your search traffic moves up or down over the next few weeks, this is the most likely reason.</p>
 <?php else: ?>
-<p class="bx-open">On 16 December 2026 Google told site owners that another core update is coming, this time in January 2027. It has not started and Google has given no date. It was announced while the December core update, released on 2 December, was still rolling out.</p>
+<p class="bx-open">On 16 December 2026 Google told site owners that another core update is coming, this time in January 2027. It has not started and Google has given no date. It was announced while the December core update, released on 2 December, was still rolling out. That one finished on 18 December.</p>
 <?php endif; ?>
 <p>Two core updates in two months make people nervous, and Google says very little about either. This page separates what Google confirmed from what is only our reading of it, shows how the January update relates to the December one, and gives you a short plan that does not involve rewriting your whole site.</p>
 
@@ -97,13 +97,13 @@ return [
 ], 'ux-y-table'); ?>
 
 <h2 id="two-updates">Two Core Updates, One Calendar</h2>
-<p>The January notice appeared about six hours after Google posted that the <?= ext_link($g['deccore'], 'December 2026 core update') ?> had been released on 2 December and may take up to 3 weeks, which is about 23 December. Read together, the dashboard now shows this:</p>
+<p>The January notice appeared about six hours after Google posted that the <?= ext_link($g['deccore'], 'December 2026 core update') ?> had been released on 2 December and may take up to 3 weeks, which is about 23 December. Google marked the December rollout complete on 18 December, so the dashboard now shows this:</p>
 <?php $table('Core updates around the turn of the year', ['Update', 'Dates', 'Status at last check'], [
     ['November 2026 core update', '10 November to 24 November 2026', 'Complete (13 days, 20 hours)'],
-    ['December 2026 core update', 'Released 2 December 2026', 'Rolling out, may take up to 3 weeks'],
+    ['December 2026 core update', 'Released 2 December 2026', 'Complete as of 18 December 2026'],
     ['January 2027 core update', 'Scheduled for January 2027', 'Announced, no start date'],
 ], 'ux-y-table'); ?>
-<p>Google's <?= ext_link($g['core'], 'guide') ?> says to wait at least a full week after an update completes before analysing your site. If the December rollout ends around 23 December, that week runs to about 30 December, which leaves very little time before January begins. Our reading is that many sites will not get a clean gap between the two, so the useful habit is to log every dated change and compare by page, not by site total.</p>
+<p>Google's <?= ext_link($g['core'], 'guide') ?> says to wait at least a full week after an update completes before analysing your site. The December rollout finished on 18 December, so that week runs to 25 December, which leaves only a few days before January begins. Our reading is that many sites will get little clean time between the two, so the useful habit is to log every dated change and compare by page, not by site total.</p>
 <p>One more fact to plan around: Google's December release notice was posted 14 days after the release date it gives. So the January start may be visible in your data before it is posted on the dashboard. Google's page on <?= ext_link($g['stay'], 'how to stay informed about ranking changes') ?> is the place to see how it gives notice.</p>
 
 <h2 id="our-reading">What "Freshness" May Mean for Your Pages (Our Reading)</h2>
@@ -123,7 +123,7 @@ return [
 <h2 id="prepare">What to Do Before It Starts</h2>
 <p>You do not need to touch every page. You need a clean record and a short list of pages that really have gone stale. Do these in order.</p>
 <ol class="bx-steps">
-    <li><strong>Let the December rollout finish.</strong> Keep your edits small while it runs, and note the date of each one.</li>
+    <li><strong>Read the December results first.</strong> That rollout finished on 18 December. Wait to 25 December before comparing, keep your edits small, and note the date of each one.</li>
     <li><strong>Export a Search Console baseline.</strong> In Performance, choose Search results and export clicks, impressions, average position and the page list for the last full week and the last 28 days. Do it again before January starts.</li>
     <li><strong>List your top pages by value, not only traffic.</strong> Mark the pages that bring enquiries, sales or sign-ups. Against each, note the date it shows and the last time its facts really changed.</li>
     <li><strong>Mark the pages where time matters.</strong> Use the table above. Prices, rules, versions and statistics come first.</li>
