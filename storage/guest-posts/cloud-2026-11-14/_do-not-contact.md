@@ -206,3 +206,6 @@ AI assistants and AI crawlers (several angles), AI search visibility, hosting an
 - Topics reserved: holiday campaign landing page checks (ContactPigeon); hotel facts consistent across channels; estimating-request intake forms for contractors; site search on small online stores; qualified conversations versus leads (NZ Marketing).
 - Read in full and rejected (see pitches-2026-12-07.md): Modern Restaurant Management, Linkody, MailBluster, Omniconvert, Userlist, Growth-onomics (paid only), Paved, TargetBay, Hotel Speak, HousingWire, City A.M., Energy Tech, DeployHyre, LinuxSecurity, Tycoon.ph.
 - 7 Dec: E-Commerce Nation hello@ address bounced; resent to the editor nicolas@ecommerce-nation.fr. NZ Marketing pitch also sent to editor@stoppress.co.nz (address given in Penny Murray's auto-reply).
+
+## 4i. Closed Fri 18 Dec 2026 (silent after the pitch and the follow-ups)
+Donorbox, Label & Narrow Web, Panorama Consulting, Call Centre Helper, Supply Chain Management Review, Packaging Strategies, Recycling Today, Heimdal Security, KDnuggets, SalesCaptain, Magestore, Fyle, PaymentsJournal, Payments NEXT, ProfitBooks, Franchising.com, Inman, ProductLed, TDWI Upside, Canadian Healthcare Technology. Do not write to them again unless they write first. Topics they never accepted are free to offer elsewhere.

@@ -1,3 +1,13 @@
+# Update: 18 Dec 2026 close-out: Cybersecurity Insiders is LIVE
+
+## New live article
+**Cybersecurity Insiders published our article on 16 Dec 2026:** https://www.cybersecurity-insiders.com/subscription-bombing-the-sign-up-form-attack-security-teams-leave-to-marketing/ . Checked 18 Dec: byline B. Vignesh, Founder & CEO, VTurnU; bio link to vturnu.com with rel "noopener noreferrer" (no nofollow, so followed) and two in-text links to vturnu.com pages. The editor's reply (Grazielle Sadia, 16 Dec) also asked for more articles, and another session of this mailbox has since offered a client topic there. Live now from this campaign: GrowthFolks (25 Nov), MSDynamicsWorld (3 Dec), SME Today (14 Dec), Cybersecurity Insiders (16 Dec). Four guest articles.
+
+## Close-out done
+- No replies from any pitched site since 15 Dec. Closed as silent (tracker and _do-not-contact.md section 4i): Donorbox, Label & Narrow Web, Panorama Consulting, Call Centre Helper, SCMR, Packaging Strategies, Recycling Today, Heimdal Security, KDnuggets, SalesCaptain, Magestore, Fyle, PaymentsJournal, Payments NEXT, ProfitBooks, Franchising.com, Inman, ProductLed, TDWI Upside, Canadian Healthcare Technology. Their topics are free to offer elsewhere.
+- Still open: destinationCRM (accepted, column sent), Sales & Marketing Management (two queued, check 18 Jan), and the 7 Dec sends (ContactPigeon, Hotel Technology News, Modern Contractor Solutions, E-Commerce Nation, NZ Marketing), final close-out Mon 28 Dec.
+- Other sessions on this mailbox handled the ITSM.tools, Nightwatch, Tahawul Tech and MarketScale threads; not answered here.
+
 # Update: 14 and 15 Dec 2026: SME Today is LIVE
 
 ## New live article

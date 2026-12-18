@@ -166,3 +166,6 @@ Each gets one follow-up 7 days after sending (moved to Monday if that falls on a
 - 19 Nov: TechJuice (full article; no follow-up), Label & Narrow Web, MSDynamicsWorld, Panorama Consulting (follow-ups on Thu 26 Nov, listed above).
 - 19 Nov, second batch: Fibre2Fashion (full article; no follow-up), Call Centre Helper (full article), Supply Chain Management Review and Packaging Strategies (pitches); follow-ups on Thu 26 Nov.
 - 19 Nov, third batch: Recycling Today (synopsis); follow-up on Thu 26 Nov.
+
+## Mon 28 Dec 2026 (final close-out of the 7 Dec sends)
+Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-not-contact.md, every site still silent from: ContactPigeon (rule: 14 days of silence means no), Hotel Technology News, Modern Contractor Solutions, E-Commerce Nation, NZ Marketing and its StopPress copy. Also check whether destinationCRM (column sent 10 and 16 Dec) has published or answered, and ask once if not. Send nothing else unless a site has replied.
