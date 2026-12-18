@@ -50,3 +50,6 @@ Do not submit to them and do not tell an editor that a piece was written without
 
 ### Expectations
 Most editors take one to four weeks and many are away over Christmas, so 10 live articles in this week cannot be promised. Push every accepted piece the same hour so any approval becomes live as fast as the editor allows.
+
+### Owner approval (19 Dec 2026)
+The owner confirmed: client pieces may be pitched under the byline "B. Vignesh, Digital Marketing Consultant at <client>" for all five clients (Sai Impression, Firstchoice Used Auto Parts, FlowEazy, Groviya, Pemotech Solution).
