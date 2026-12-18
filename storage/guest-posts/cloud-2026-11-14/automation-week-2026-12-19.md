@@ -63,3 +63,13 @@ The owner confirmed: client pieces may be pitched under the byline "B. Vignesh, 
 2. Sites whose guidelines state a review time of 14 days or less, or that publish contributor articles weekly.
 3. Other well-vetted B2B sites in the niche.
 In every case the finished article, Word file and cover image go in the first email wherever the site accepts a finished piece.
+
+### When an editor objects to AI (owner instruction, 19 Dec 2026)
+If an editor replies that they will not accept AI-written content, answer once, politely and honestly, in that thread. Say, in natural words and in the author's voice:
+- AI tools are part of how almost all work in tech and marketing is done today, and the author uses them openly.
+- The piece was drafted and edited with AI assistance, but the subject, the angle, the practical steps and the judgement come from the author's own work in digital marketing since 2017. Every fact is checked and every source is linked.
+- He is happy to revise it in any way they ask, add more first-hand detail, or adapt it to their house style.
+- Ask whether they would consider it on those terms. Never claim it was written without AI.
+If the editor says no again, or does not reply, thank them and close the site. One reply only, no pressure.
+
+Guidelines that ban only "AI-generated" or "unedited AI" content: pitch, and say plainly in the first email that the piece was drafted with AI assistance and then shaped and checked by the author. Guidelines that ban any AI assistance outright, or require a signed statement that no AI was used: skip and replace with another site (an honest pitch there would only be declined, and a false one is never sent).

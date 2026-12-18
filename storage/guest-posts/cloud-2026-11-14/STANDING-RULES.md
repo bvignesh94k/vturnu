@@ -49,3 +49,6 @@ The owner wrote: "if any mail went wrong with address not found, then immediatel
 
 ## Instant-publishing platforms (owner decision, 18 Dec 2026)
 Articles on Medium, DEV, Hashnode and beehiiv do NOT count toward the live target. Only articles accepted and published by an independent editor count. Do not prepare articles for those platforms unless the owner asks.
+
+## AI disclosure (updated 19 Dec 2026)
+Replaces the earlier "no AI-assistance wording" rule where an editor raises AI or a site restricts AI-generated text: disclose honestly that the piece was drafted with AI assistance and shaped and checked by the author, and make the case once. Never claim a piece was written without AI. Full wording guide: automation-week-2026-12-19.md.
