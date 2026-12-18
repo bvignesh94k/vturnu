@@ -346,7 +346,7 @@ $PAGES = [
         'date'  => '2026-11-12',
         'faqs'  => [
             ['What is a Google core update?', 'A core update is a broad change to the systems Google uses to rank search results. Google releases several a year. Core updates do not target specific sites, and they are not penalties.'],
-            ['How often does Google release core updates?', 'Google\'s Search Status Dashboard lists three core updates in 2025 (March, June and December) and four in 2026 so far (March, May, November and December, which is still rolling out). A January 2027 core update has also been pre-announced. Google also makes smaller core updates that it does not announce.'],
+            ['How often does Google release core updates?', 'Google\'s Search Status Dashboard lists three core updates in 2025 (March, June and December) and four in 2026 so far (March, May, November and December). A January 2027 core update has also been pre-announced. Google also makes smaller core updates that it does not announce.'],
             ['Where does the information on these pages come from?', 'Dates, durations and statements come from Google\'s Search Status Dashboard and Google Search Central documentation, linked in each update. Where we cite news coverage, we name the publication.'],
             ['Will you cover future updates?', 'Yes. We add each confirmed Google update that can affect traffic, and we update a page when Google confirms its rollout is complete.'],
         ],
