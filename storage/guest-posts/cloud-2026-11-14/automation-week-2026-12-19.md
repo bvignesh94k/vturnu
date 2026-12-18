@@ -53,3 +53,13 @@ Most editors take one to four weeks and many are away over Christmas, so 10 live
 
 ### Owner approval (19 Dec 2026)
 The owner confirmed: client pieces may be pitched under the byline "B. Vignesh, Digital Marketing Consultant at <client>" for all five clients (Sai Impression, Firstchoice Used Auto Parts, FlowEazy, Groviya, Pemotech Solution).
+
+### Owner is fully unavailable 19 to 25 Dec (nothing may wait on the owner)
+- Sites that ban AI-written or AI-assisted content are skipped silently and replaced by another eligible site in the same run, so the daily count of 15 is not reduced. owner-to-write.md is only a log; nothing in it blocks the week's work.
+- Every article is written and sent here, start to finish. Never send the owner a draft to approve or edit during the week.
+
+### Priority order for each outreach run (fastest route to live first)
+1. Repeat contributions to editors who already published us, each with a new, unique topic: Cybersecurity Insiders (Grazielle Sadia invited more articles on 16 Dec; another session already offered her a FlowEazy topic, so offer a different topic for vturnu.com and do not duplicate the FlowEazy offer), SME Today, GrowthFolks, MSDynamicsWorld (client topics for FlowEazy or Groviya only if the Sent folder shows no recent pitch there). One repeat pitch per site this week.
+2. Sites whose guidelines state a review time of 14 days or less, or that publish contributor articles weekly.
+3. Other well-vetted B2B sites in the niche.
+In every case the finished article, Word file and cover image go in the first email wherever the site accepts a finished piece.
