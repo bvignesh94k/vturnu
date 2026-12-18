@@ -19,3 +19,34 @@ Goal: strengthen vturnu.com off page with real editorial links. Only articles ac
 - No new network allow-list requests. No deploys, no merge into main.
 - Threads started by other sessions sharing the mailbox are answered only if the owner asks.
 - If anything looks wrong (spam complaint, a site objecting to outreach), stop outreach and report.
+
+
+## UPDATE 19 Dec 2026 (owner instructions, supersede the outreach limits above)
+Network access is now unrestricted, so any publisher's pages can be read. The 4-a-day cap and the fixed candidate queue no longer apply.
+
+### Volume and timing (India time)
+- 10:07 morning run: reply desk and live desk, as above.
+- 12:07 outreach run A: 8 new pitches.
+- 16:07 outreach run B: 7 new pitches.
+- Target: at least 15 new, well-vetted pitches a day across the six websites. Quality first: every site is read in full (guidelines, recent posts, contact route) before sending, and a site that does not meet the bar is not padded in to hit the number. Report the real count.
+
+### Six websites and how to split the 15
+1. vturnu.com (own): about 7 a day. Byline: B. Vignesh, Founder & CEO, VTurnU.
+2. Client sites, about 8 a day rotated (2 each, about 1 to 2 per client per run):
+   - saiimpression.com: byline B. Vignesh, Digital Marketing Consultant at Sai Impression
+   - firstchoiceautopart.com: byline B. Vignesh, Digital Marketing Consultant at Firstchoice Used Auto Parts
+   - floweazy.com: byline B. Vignesh, Digital Marketing Consultant at FlowEazy
+   - groviya.com: byline B. Vignesh, Digital Marketing Consultant at Groviya
+   - pemotech.in: byline B. Vignesh, Digital Marketing Consultant at Pemotech Solution
+   Before the first pitch for a client, read that client's own website and use only facts printed there (services, location, audience). Never invent results, clients, numbers or quotes. Pick sites in that client's niche (printing and branding, used auto parts, ERP and AI automation, IT consulting, Pemotech's field as its website states).
+   Before pitching a site for a client, search the Sent folder for that site's domain; another session also pitches for Groviya and FlowEazy, and a site already contacted by anyone is skipped.
+
+### Links in every article
+- Every article, own or client, carries at least one link to vturnu.com (in the author bio at minimum: "B. Vignesh is a digital marketing consultant at <Client> and the Founder & CEO of VTurnU" with vturnu.com linked). The client link goes in the bio or body where the site's link rules allow. Never exceed a site's link limit; if it allows only one link, the bio link is vturnu.com for own articles and the client link for client articles, with VTurnU still named.
+- The author's tie to VTurnU and to the client is always stated, never hidden.
+
+### Sites that do not accept AI-written or AI-assisted content
+Do not submit to them and do not tell an editor that a piece was written without AI help. Instead, log the site, its rule and a suggested topic in `owner-to-write.md` so the owner can write that piece personally on return. If an editor replies that they do not accept AI content, reply politely without any claim about how the piece was written, thank them, say the author will come back if he can write one personally, and log it in `owner-to-write.md`.
+
+### Expectations
+Most editors take one to four weeks and many are away over Christmas, so 10 live articles in this week cannot be promised. Push every accepted piece the same hour so any approval becomes live as fast as the editor allows.
