@@ -143,6 +143,7 @@ return [
 <h2 id="final-thoughts">Treat It as a Sample, and Say How Big</h2>
 <p>AI visibility can be measured well enough to manage, as long as you treat it as a sample and say how big the sample is. Fixed prompts, repeated runs, six columns and a rate with its margin are the whole method.</p>
 <p>The first month gives you a baseline and a list of things AI gets wrong about you. Fix those first. They are usually the cheapest improvements you will find, and they are the ones that cost you buyers who never visit your site.</p>
+<p>For a sense of what this method produces over time, see our own <a href="/blog/b2b-search-ai-visibility-statistics/">published search and AI visibility statistics</a>, each figure sourced and dated so the method behind it is checkable.</p>
 
 <?php px_cta_main([
     'h' => 'Want This Measured for Your Brand?',
