@@ -46,3 +46,6 @@ The owner wrote: "if they allow - Kindly try to add my client websites - saiimpr
 
 ## Bounces (added 7 Dec)
 The owner wrote: "if any mail went wrong with address not found, then immediately try to get alternative real email and send the pitch." On every address-not-found bounce, the same day: re-read the site's own pages (contact, about, terms, masthead) for another real printed address, decode protected addresses, and resend the pitch there. Never guess an address pattern. If no printed alternative exists, record that and close the site.
+
+## Instant-publishing platforms (owner decision, 18 Dec 2026)
+Articles on Medium, DEV, Hashnode and beehiiv do NOT count toward the live target. Only articles accepted and published by an independent editor count. Do not prepare articles for those platforms unless the owner asks.
