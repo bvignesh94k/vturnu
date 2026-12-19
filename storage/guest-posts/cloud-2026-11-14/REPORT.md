@@ -1,3 +1,10 @@
+# Update: Sat 19 Dec 2026 outreach run A (12:07 India time): 6 sent
+
+Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
+- **Finished articles:** SME Today (vturnu.com, second piece after the 14 Dec article) and ASCM (FlowEazy, inventory accuracy before an ERP go-live).
+- **Pitches:** GrowthFolks and MSDynamicsWorld (both repeat editors, vturnu.com), Luminite Flexo 101 (Pemotech), AutoInc. from the Automotive Service Association (Firstchoice).
+- **Short of 8:** eight further sites were checked and screened out (AI bans, already contacted by this mailbox, or on the do-not-contact list). Postalytics is queued for run B with a finished article. The 16:07 run will make up the difference.
+
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
 ## Sent today

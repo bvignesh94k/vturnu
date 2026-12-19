@@ -172,3 +172,4 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 
 ## Sat 26 Dec 2026
 - Cybersecurity Insiders (FlowEazy article, sent 19 Dec): check whether it is live; if no reply, one short follow-up in the thread.
+- Run A sends of 19 Dec (one short follow-up in each thread if silent): GrowthFolks, MSDynamicsWorld, Luminite, AutoInc., SME Today (2nd article), ASCM (note: ASCM reviews within 2 weeks, so follow up on Sat 2 Jan instead).
