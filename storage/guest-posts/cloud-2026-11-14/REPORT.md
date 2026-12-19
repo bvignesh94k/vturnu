@@ -7,6 +7,17 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 19 Dec 2026, 14:07 link-building run (India time)
+Sent 10 personal emails, none of them to the owner's other-session threads:
+- AI crawler study (activity 4): Paul Calvano and Flavio Copes, both of whom published robots.txt and AI crawler analyses. Facts used come only from the MarketScale release.
+- Podcast (activity 5): Marketing Spark (Mark Evans), offered a January recording, no date accepted.
+- Broken link (activity 2): Jalopnik "How To Find Used Car Parts" has two dead links (U-Pull-and-Pay Denver 404, Bimmerforums domain dead). Suggested Firstchoice for the online suppliers section, with the consultant tie disclosed.
+- Listicles (activity 6): RightBlogger free AI SEO tools list (vturnu.com AI Crawler Checker), YOUCANIC cheap car parts list (Firstchoice).
+- Link insertion (activity 7): searchVIU AI crawlers guide (vturnu.com checker); Tradologie spice export guide (Sai Impression export labels); Patron Accounting Odoo article (FlowEazy cost guide); SalesforceFAQs Twilio SMS tutorial (Groviya SMS and WhatsApp guide).
+- ABC exchange offers: 3 of the daily 3 (Tradologie, Patron Accounting, SalesforceFAQs), each with the owner's terms. No deal agreed yet, so no return link is due.
+- Unlinked mentions (activity 1) and resource lists (activity 3): searched, nothing usable found today. Broken-link scans of 11 resource pages found only the Jalopnik dead links.
+Short of the 15-email target: 10 sent. Queued for tomorrow: Jerry (Firstchoice insertion) and integrate.io (Groviya, only if partner status is shown). The Postalytics article (vturnu.com, 1,669 words, Word file and 800x420 cover) is ready for the 16:07 run.
+
 ## Sent today
 - **Cybersecurity Insiders (FlowEazy article):** on 18 Dec editor Grazielle Sadia accepted the topic offered on 16 Dec and asked for the article. Sent today in the same thread: "Who Gave the Bot Your ERP Login? Five Access Checks for AI Automations", Word file plus 1200 x 675 featured image in the site's colours. Byline B. Vignesh, Digital Marketing Consultant at FlowEazy; bio links floweazy.com and vturnu.com. Sources: OWASP LLM06:2025 Excessive Agency, Odoo 19.0 external API documentation, OWASP Secrets Management Cheat Sheet. No date promised. Check again Sat 26 Dec.
 
