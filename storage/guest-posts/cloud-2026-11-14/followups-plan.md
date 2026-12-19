@@ -169,3 +169,6 @@ Each gets one follow-up 7 days after sending (moved to Monday if that falls on a
 
 ## Mon 28 Dec 2026 (final close-out of the 7 Dec sends)
 Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-not-contact.md, every site still silent from: ContactPigeon (rule: 14 days of silence means no), Hotel Technology News, Modern Contractor Solutions, E-Commerce Nation, NZ Marketing and its StopPress copy. Also check whether destinationCRM (column sent 10 and 16 Dec) has published or answered, and ask once if not. Send nothing else unless a site has replied.
+
+## Sat 26 Dec 2026
+- Cybersecurity Insiders (FlowEazy article, sent 19 Dec): check whether it is live; if no reply, one short follow-up in the thread.
