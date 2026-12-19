@@ -171,6 +171,7 @@ Each gets one follow-up 7 days after sending (moved to Monday if that falls on a
 Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-not-contact.md, every site still silent from: ContactPigeon (rule: 14 days of silence means no), Hotel Technology News, Modern Contractor Solutions, E-Commerce Nation, NZ Marketing and its StopPress copy. Also check whether destinationCRM (column sent 10 and 16 Dec) has published or answered, and ask once if not. Send nothing else unless a site has replied.
 
 ## Sat 26 Dec 2026
+- Run B of 19 Dec: Postalytics (finished article; their review takes up to 2 weeks, so a gentle check only) and Fleet Management Weekly (pitch).
 - Link-building sends of 19 Dec (one follow-up each, in the same thread, only if no reply): Paul Calvano, Flavio Copes (AI crawler study); Mark Evans, Marketing Spark (podcast); Jalopnik (broken links); RightBlogger, searchVIU, YOUCANIC, Tradologie, Patron Accounting, SalesforceFAQs (listicle and insertion requests). Details in linkbuilding-log.md.
 - Cybersecurity Insiders (FlowEazy article, sent 19 Dec): check whether it is live; if no reply, one short follow-up in the thread.
 - Run A sends of 19 Dec (one short follow-up in each thread if silent): GrowthFolks, MSDynamicsWorld, Luminite, AutoInc., SME Today (2nd article), ASCM (note: ASCM reviews within 2 weeks, so follow up on Sat 2 Jan instead).
