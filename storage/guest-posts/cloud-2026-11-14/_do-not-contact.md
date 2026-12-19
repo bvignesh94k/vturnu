@@ -209,3 +209,6 @@ AI assistants and AI crawlers (several angles), AI search visibility, hosting an
 
 ## 4i. Closed Fri 18 Dec 2026 (silent after the pitch and the follow-ups)
 Donorbox, Label & Narrow Web, Panorama Consulting, Call Centre Helper, Supply Chain Management Review, Packaging Strategies, Recycling Today, Heimdal Security, KDnuggets, SalesCaptain, Magestore, Fyle, PaymentsJournal, Payments NEXT, ProfitBooks, Franchising.com, Inman, ProductLed, TDWI Upside, Canadian Healthcare Technology. Do not write to them again unless they write first. Topics they never accepted are free to offer elsewhere.
+
+## 4j. Asked to be removed (19 Dec 2026)
+- University of Exeter Career Zone blog (J.L.Scarr@exeter.ac.uk): blog closed; asked to be removed from our mailing list on 18 Dec. Never contact again, from any session.

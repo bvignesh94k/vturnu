@@ -1,3 +1,19 @@
+# Update: Sat 19 Dec 2026 morning run (10:07 India time)
+
+## Sent today
+- **Cybersecurity Insiders (FlowEazy article):** on 18 Dec editor Grazielle Sadia accepted the topic offered on 16 Dec and asked for the article. Sent today in the same thread: "Who Gave the Bot Your ERP Login? Five Access Checks for AI Automations", Word file plus 1200 x 675 featured image in the site's colours. Byline B. Vignesh, Digital Marketing Consultant at FlowEazy; bio links floweazy.com and vturnu.com. Sources: OWASP LLM06:2025 Excessive Agency, Odoo 19.0 external API documentation, OWASP Secrets Management Cheat Sheet. No date promised. Check again Sat 26 Dec.
+
+## Replies on threads started by other sessions (not answered here)
+- **Sustainable Packaging News (Sai Impression topic, sent 18 Dec by another session):** editor Dominy Jones would consider a full draft of 600 to 800 words with an image, free of charge, but states they do not accept AI-generated or AI-written articles and want the piece written by the named author. Left for the session that owns the thread and for the owner; under the AI rule this site would need a piece the owner writes personally. Logged in owner-to-write.md.
+- **University of Reading careers blog:** article received, waiting for their advisory team. Not ours.
+- **University of Exeter Career Zone:** blog closed; asked to be removed. Added to _do-not-contact.md (4j) so no session writes again.
+- **ITSM.tools, Information Age (blocked address), HackerEarth (bounce):** other sessions' threads.
+
+## Live desk
+- livecheck_urls.py: GrowthFolks, SME Today, Cybersecurity Insiders (3 vturnu.com links), Compare the Cloud, SIIT and Hashnode all return 200 with their vturnu.com links in place. MSDynamicsWorld returns 403 to automated checks, as before.
+- destinationCRM, Sales & Marketing Management and ContactPigeon: no article by B. Vignesh found yet.
+- No follow-ups were due today. No ABC exchanges agreed yet, so nothing for the owner to place.
+
 # Update: 18 Dec 2026 close-out: Cybersecurity Insiders is LIVE
 
 ## New live article
