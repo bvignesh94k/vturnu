@@ -55,3 +55,6 @@ Replaces the earlier "no AI-assistance wording" rule where an editor raises AI o
 
 ## Link exchanges (updated 19 Dec 2026)
 The owner allows three-way (ABC) exchanges only, never same-site reciprocal and never pemotech.in, under the caps and rules in automation-week-2026-12-19.md. Every other "never swap links" rule stays for guest posts and editorial outreach.
+
+## Return links in ABC exchanges (owner update, 19 Dec 2026)
+The owner places return links himself within 3 days of a partner's request. Offers promise only a one-line minimal change (the link added to one existing sentence), never new paragraphs or other edits, and never a link in the first 3 paragraphs. Every agreed deal is flagged to the owner in the same run.
