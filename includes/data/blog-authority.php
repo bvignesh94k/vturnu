@@ -15,6 +15,29 @@
 
 return [
 
+/* December 2026: buyer-decision comparison page. Distinct from the
+   existing seo-vs-aeo-vs-geo explainer: that post defines the terms,
+   this one helps a buyer choose between two kinds of agency to hire. */
+'ai-seo-agency-vs-traditional-seo-agency' => [
+    'rich'  => 'ai-seo-agency-vs-traditional-seo-agency',
+    'title' => 'AI SEO Agency vs Traditional SEO Agency: What\'s Different',
+    'meta'  => 'AI SEO agencies and traditional SEO agencies optimise for different surfaces. See the real differences in a table, five questions to ask, and when you need both.',
+    'h1'    => 'AI SEO Agency vs Traditional SEO Agency: What Actually Differs',
+    'lede'  => 'A traditional SEO agency optimises a page to rank in search results. An AI SEO agency optimises the same page to rank and to be the sentence an assistant quotes or repeats. Most B2B buyers need both done by one team, since AI answers draw on the same ranking systems as regular search, per Google\'s own guidance. Five questions to ask any agency before you choose: can they show a page changed specifically for AI retrieval, how they measure citations separately from clicks, whether one fact sheet governs every page and listing, what schema they add and why, and what happens to existing rankings during the change.',
+    'kicker' => 'Choosing an agency',
+    'category' => 'AI Search', 'intent' => 'Comparison', 'date' => '2026-12-19', 'read' => '7 min',
+    'service' => ['/ai-seo/', 'AI SEO services'],
+    'sections' => [],
+    'takeaways' => [],
+    'faqs' => [
+        ['Is AI SEO different from regular SEO?', 'They share the same foundations, crawlability, structured data, authority, but AI SEO adds answer-first page structure, explicit entity consistency and separate measurement of AI citations, because an assistant may quote one sentence out of context rather than send a visitor to the page.'],
+        ['Do I need a separate agency for AI search?', 'Usually not. Running SEO and AI search as one programme on the same pages is more consistent and cheaper than splitting the work, since the two audiences overlap and inconsistent facts across two efforts hurt both.'],
+        ['What should I ask an agency that claims to do AI SEO?', 'Ask for one page they restructured specifically for AI retrieval, how they measure citations apart from clicks, and what schema they added and why, rather than taking "we do AI SEO too" on faith.'],
+        ['Does optimising for AI answers hurt normal search rankings?', 'Not when done well: answer-first structure and clear entities tend to help both surfaces, because Google\'s AI features draw on the same ranking systems as standard search results.'],
+    ],
+    'cta' => ['Evaluating Agencies for AI Search?', 'Tell us the pages you already have. We will show you which already read as answers and which need restructuring.', 'Get My AI SEO Audit'],
+],
+
 /* December 2026: the statistics page. Only figures already published on
    vturnu.com, re-checked on the live pages on 17 Dec 2026. Built to be
    quoted by writers and AI systems; superseded figures get replaced. */
