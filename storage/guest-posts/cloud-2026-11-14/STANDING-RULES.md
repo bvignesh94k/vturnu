@@ -52,3 +52,6 @@ Articles on Medium, DEV, Hashnode and beehiiv do NOT count toward the live targe
 
 ## AI disclosure (updated 19 Dec 2026)
 Replaces the earlier "no AI-assistance wording" rule where an editor raises AI or a site restricts AI-generated text: disclose honestly that the piece was drafted with AI assistance and shaped and checked by the author, and make the case once. Never claim a piece was written without AI. Full wording guide: automation-week-2026-12-19.md.
+
+## Link exchanges (updated 19 Dec 2026)
+The owner allows three-way (ABC) exchanges only, never same-site reciprocal and never pemotech.in, under the caps and rules in automation-week-2026-12-19.md. Every other "never swap links" rule stays for guest posts and editorial outreach.
