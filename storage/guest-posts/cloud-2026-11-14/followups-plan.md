@@ -177,4 +177,5 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 - Run A sends of 19 Dec (one short follow-up in each thread if silent): GrowthFolks, MSDynamicsWorld, Luminite, AutoInc., SME Today (2nd article), ASCM (note: ASCM reviews within 2 weeks, so follow up on Sat 2 Jan instead).
 
 ## Sun 27 Dec 2026
+- Link-building sends of 20 Dec (one follow-up each, same thread, only if no reply): TPCI, Ximpex, Aria Shaw, SalesforceTime, TechEarl, Mad Robot, Media Copilot, Unscripted SEO. Details in linkbuilding-log.md.
 - Run A of 20 Dec (one polite follow-up in the same thread if no reply): GEARS, Axis Imaging News, Quality Digest, Nutraceuticals World, Clinical Lab Products.

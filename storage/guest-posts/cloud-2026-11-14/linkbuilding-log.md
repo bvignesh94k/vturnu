@@ -21,3 +21,25 @@
 ### Running count per website (activities 6 and 7, plus 2 broken-link suggestions)
 vturnu.com 2 | saiimpression.com 1 | firstchoiceautopart.com 2 (incl. Jalopnik) | floweazy.com 1 | groviya.com 1
 ABC offers sent 19 Dec: 3 of 3 (Tradologie, Patron Accounting, SalesforceFAQs). Agreed deals: 0.
+
+## 20 Dec 2026 (14:07 run): 8 sent
+| Date | Activity | Site | Contact | Their page | Our target URL | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | 7 Insertion | saiimpression.com | India Business & Trade (TPCI), editorial@tpci.in | https://indiabusinesstrade.in/cracking-the-code-uk-food-labelling-regulations-for-indian-spice-exporters.htm | https://saiimpression.com/insights/spice-and-tea-export-labels | Sent 20 Dec, tie disclosed, follow-up 27 Dec |
+| 2026-12-20 | 7 Insertion | saiimpression.com | Ximpex, hello@ximpex.in | https://ximpex.in/guides/how-to-export-spices-from-india | https://saiimpression.com/insights/carton-pallet-labels-for-export-shipments | Sent 20 Dec, tie disclosed, follow-up 27 Dec |
+| 2026-12-20 | 7 Insertion + ABC offer | floweazy.com | Aria Shaw, aria@ariashaw.com | https://ariashaw.com/odoo-implementation-guide | https://floweazy.com/blog/odoo-implementation-cost-usa | Sent 20 Dec, ABC terms stated, follow-up 27 Dec |
+| 2026-12-20 | 7 Insertion + ABC offer | groviya.com | SalesforceTime (Yumi Ibrahimzade), info@salesforcetime.com | https://salesforcetime.com/2025/09/19/what-workflow-rules-and-process-builder-end-of-support-means/ | https://www.groviya.com/blog/salesforce-org-health-check-checklist | Sent 20 Dec, ABC terms stated, follow-up 27 Dec |
+| 2026-12-20 | 7 Insertion + ABC offer | vturnu.com | TechEarl (Ishan Karunaratne), ishan@techearl.com | https://techearl.com/block-ai-bots | https://vturnu.com/blog/ai-crawler-access-problems/ | Sent 20 Dec, ABC terms stated, follow-up 27 Dec |
+| 2026-12-20 | 4 AI crawler study | vturnu.com | Mad Robot (Ross Nicholson), ross@madrobot.blog | https://madrobot.blog/2026/10/02/how-to-block-ai-agents-bots-website-robots-txt-gptbot-claudebot/ | https://vturnu.com/ai-crawler-checker/ | Sent 20 Dec, follow-up 27 Dec |
+| 2026-12-20 | 4 AI crawler study | vturnu.com | Media Copilot (Pete Pachal), pete@petepachal.com | https://mediacopilot.substack.com/p/ai-crawler-strategy-publishers | https://vturnu.com/ai-crawler-checker/ | Sent 20 Dec, follow-up 27 Dec |
+| 2026-12-20 | 5 Podcast | vturnu.com | Unscripted SEO (Jeremy Rivera), jeremy@unscriptedseo.com | https://unscriptedseo.com/lets-talk/ | https://vturnu.com | Sent 20 Dec, January recording offered, no date accepted, follow-up 27 Dec |
+
+Not sent on 20 Dec:
+- Listicles (activity 6): none qualified for Sai Impression, FlowEazy or Groviya (lists already include Sai Impression, competitors ranking themselves, paid directories).
+- Resource lists (activity 3) and unlinked mentions (activity 1): nothing usable found.
+- Broken links (activity 2): one find, held to keep the per-site count level. YourMechanic, hi@yourmechanic.com, https://www.yourmechanic.com/article/how-to-find-replacement-car-parts-at-a-junkyard-by-spencer-cates links to https://pullapart.com/parts/parts-interchange/ (404, confirmed with --http1.1); the tool moved to https://pullapart.com/inventory/interchangeable-parts/. Suggest our https://www.firstchoiceautopart.com/blog/vin-decoder-used-auto-parts/ only as an extra.
+- Still queued for Firstchoice: Jerry (hi@jerry.ai).
+
+### Running count per website (activities 2, 6 and 7)
+vturnu.com 3 | saiimpression.com 3 | firstchoiceautopart.com 2 | floweazy.com 2 | groviya.com 2
+ABC offers: 19 Dec 3, 20 Dec 3 (Aria Shaw, SalesforceTime, TechEarl). Agreed deals: 0.

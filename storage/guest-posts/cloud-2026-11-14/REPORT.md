@@ -7,6 +7,9 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 20 Dec 2026, 14:07 link-building run (India time)
+Sent 8 personal emails (target about 15): 5 link-insertion requests (Sai Impression to TPCI and Ximpex; FlowEazy to Aria Shaw; Groviya to SalesforceTime; vturnu.com to TechEarl), with ABC exchange offers to the 3 independent blogs; 2 AI crawler study pitches (Mad Robot, Media Copilot); 1 podcast pitch (Unscripted SEO, January recording, no date accepted). No listicle, resource list or unlinked mention qualified today. One broken link (YourMechanic) and the Jerry request are held for Firstchoice so the per-site count stays level. No ABC deal agreed yet; nothing is due for the owner.
+
 ## 20 Dec 2026, 12:07 outreach run A (India time)
 Sent 5 of 8: finished articles to GEARS (Firstchoice, used transfer case checks) and Axis Imaging News (vturnu.com, local search for imaging centers), and pitches to Quality Digest (FlowEazy), Nutraceuticals World (Sai Impression) and Clinical Lab Products (Groviya). About 60 more candidates were screened out (AI bans, paid routes, form-only, stale, or already contacted). Two more MEDQOR titles (Plastic Surgery Practice, Orthodontic Products) are held for later days so one publisher is not pitched four times at once. Details in pitches-2026-12-20.md.
 
