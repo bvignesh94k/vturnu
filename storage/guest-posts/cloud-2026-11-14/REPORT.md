@@ -7,6 +7,9 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 20 Dec 2026, 16:07 outreach run B (India time)
+Sent 4 of 7 pitches: Today's Veterinary Business, Pizza Marketplace and EdTech Digest (vturnu.com), and Campus Technology (Groviya). About 70 more trade titles were screened out, mostly for AI bans, form-only submission or blocked pages; three AI-ban sites were logged in owner-to-write.md. The Mad Robot study pitch bounced and was resent the same day to the contact address printed on their site. Day total: 9 guest-post sends against the 15 target, plus 8 link-building emails.
+
 ## 20 Dec 2026, 14:07 link-building run (India time)
 Sent 8 personal emails (target about 15): 5 link-insertion requests (Sai Impression to TPCI and Ximpex; FlowEazy to Aria Shaw; Groviya to SalesforceTime; vturnu.com to TechEarl), with ABC exchange offers to the 3 independent blogs; 2 AI crawler study pitches (Mad Robot, Media Copilot); 1 podcast pitch (Unscripted SEO, January recording, no date accepted). No listicle, resource list or unlinked mention qualified today. One broken link (YourMechanic) and the Jerry request are held for Firstchoice so the per-site count stays level. No ABC deal agreed yet; nothing is due for the owner.
 
