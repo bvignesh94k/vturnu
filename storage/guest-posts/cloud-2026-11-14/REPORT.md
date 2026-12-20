@@ -7,6 +7,9 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 20 Dec 2026, 12:07 outreach run A (India time)
+Sent 5 of 8: finished articles to GEARS (Firstchoice, used transfer case checks) and Axis Imaging News (vturnu.com, local search for imaging centers), and pitches to Quality Digest (FlowEazy), Nutraceuticals World (Sai Impression) and Clinical Lab Products (Groviya). About 60 more candidates were screened out (AI bans, paid routes, form-only, stale, or already contacted). Two more MEDQOR titles (Plastic Surgery Practice, Orthodontic Products) are held for later days so one publisher is not pitched four times at once. Details in pitches-2026-12-20.md.
+
 ## 20 Dec 2026, 10:07 morning run (India time)
 - Replies: ASCM (Elizabeth Rennie, Editor-in-Chief) acknowledged the FlowEazy inventory accuracy article and will review it. YOUCANIC sent an automatic support receipt. No other editor or link-building replies, no bounces.
 - ABC exchanges: no partner has agreed yet; return-links-to-place.md has no rows, so nothing is due or overdue.

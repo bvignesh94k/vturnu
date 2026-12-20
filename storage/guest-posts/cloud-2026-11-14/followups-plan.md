@@ -175,3 +175,6 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 - Link-building sends of 19 Dec (one follow-up each, in the same thread, only if no reply): Paul Calvano, Flavio Copes (AI crawler study); Mark Evans, Marketing Spark (podcast); Jalopnik (broken links); RightBlogger, searchVIU, YOUCANIC, Tradologie, Patron Accounting, SalesforceFAQs (listicle and insertion requests). Details in linkbuilding-log.md.
 - Cybersecurity Insiders (FlowEazy article, sent 19 Dec): check whether it is live; if no reply, one short follow-up in the thread.
 - Run A sends of 19 Dec (one short follow-up in each thread if silent): GrowthFolks, MSDynamicsWorld, Luminite, AutoInc., SME Today (2nd article), ASCM (note: ASCM reviews within 2 weeks, so follow up on Sat 2 Jan instead).
+
+## Sun 27 Dec 2026
+- Run A of 20 Dec (one polite follow-up in the same thread if no reply): GEARS, Axis Imaging News, Quality Digest, Nutraceuticals World, Clinical Lab Products.
