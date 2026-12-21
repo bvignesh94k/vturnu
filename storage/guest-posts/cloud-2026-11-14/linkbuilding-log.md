@@ -41,5 +41,19 @@ Not sent on 20 Dec:
 - Still queued for Firstchoice: Jerry (hi@jerry.ai).
 
 ### Running count per website (activities 2, 6 and 7)
-vturnu.com 3 | saiimpression.com 3 | firstchoiceautopart.com 2 | floweazy.com 2 | groviya.com 2
+vturnu.com 3 | saiimpression.com 3 | firstchoiceautopart.com 3 | floweazy.com 2 | groviya.com 2 (after 21 Dec)
 ABC offers: 19 Dec 3, 20 Dec 3 (Aria Shaw, SalesforceTime, TechEarl). Agreed deals: 0.
+
+## 21 Dec 2026 (14:07 run): 2 sent
+| Date | Activity | Site | Contact | Their page | Our target URL | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-21 | 2 Broken link | firstchoiceautopart.com | YourMechanic, hi@yourmechanic.com | https://www.yourmechanic.com/article/how-to-find-replacement-car-parts-at-a-junkyard-by-spencer-cates (Step 1 link to https://pullapart.com/parts/parts-interchange/ re-checked: 404) | Replacement https://pullapart.com/inventory/interchangeable-parts/ (200); optional extra https://www.firstchoiceautopart.com/blog/vin-decoder-used-auto-parts/ | Sent 21 Dec, tie disclosed, no payment, follow-up 28 Dec |
+| 2026-12-21 | 5 Podcast | vturnu.com | B2B Marketers on a Mission (EINBLICK), contact@einblick.co (printed as itunes:email in the show's RSS feed) | https://feeds.transistor.fm/b2b-marketers-on-a-mission (Ep. 236, 16 Dec 2026) | https://vturnu.com/ | Sent 21 Dec, January recording offered, no date accepted, study facts only from the MarketScale release, follow-up 28 Dec |
+
+Not sent on 21 Dec:
+- Unlinked mentions (activity 1): web searches for VTurnU and Sai Impression found only directory and marketplace listings, no editorial pages.
+- Link insertion and listicles (activities 6 and 7): no independent, non-competitor article with a printed email was found for FlowEazy, Groviya, Sai Impression or vturnu.com (results were vendor or competitor content). Plagiarism Today and WinBuzzer fit but offer contact forms only.
+- AI crawler study (activity 4): recent coverage found (WinBuzzer 17 Dec, MIT Technology Review 16 Dec) but no printed editorial email; PPC Land and FourWeekMBA block automated reading.
+- Resource lists (activity 3): no independent list of AI crawler tools found.
+- Jerry (Firstchoice) stays held: sending it would put Firstchoice two ahead of FlowEazy and Groviya.
+- ABC offers today: 0. Agreed deals: 0. Nothing for the owner to place.

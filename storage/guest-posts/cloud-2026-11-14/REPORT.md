@@ -7,6 +7,9 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 21 Dec 2026, 14:07 link-building run (India time)
+Sent 2 personal emails (target about 15): a broken-link note to YourMechanic (dead Pull-A-Part interchange link re-checked as 404, working replacement given, Firstchoice VIN guide offered only as an extra) and a podcast pitch to B2B Marketers on a Mission (vturnu.com, January recording, no date accepted). Nothing else qualified: unlinked mentions were directory listings only, insertion and listicle searches returned vendor or competitor pages, and recent AI crawler coverage had contact forms only. No ABC offers or deals today.
+
 ## 21 Dec 2026, 12:07 outreach run A (India time)
 Sent 4 of 8: finished articles to Plastic Surgery Practice and Taggbox (vturnu.com) and Connections Magazine (Groviya), and a pitch to Compu-Mail (Pemotech). SendPulse, Zonka Feedback and DesignCrowd were found again but had already been contacted from this mailbox by another session, so they were skipped. Over 40 more sites were screened out for AI caps, form-only submission, bot blocks or stale blogs. No passing FlowEazy or Sai Impression target today. Details in pitches-2026-12-21.md.
 

@@ -186,3 +186,5 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 - Compu-Mail (marketing@Compu-Mail.com): Pemotech pitch, one polite check.
 - Taggbox (writer@taggbox.com): finished article, one polite check.
 - Connections Magazine (submit@peterdehaanpublishing.com): finished article, one polite check.
+- YourMechanic (hi@yourmechanic.com): broken link note, one polite check.
+- B2B Marketers on a Mission (contact@einblick.co): podcast pitch, one polite check.
