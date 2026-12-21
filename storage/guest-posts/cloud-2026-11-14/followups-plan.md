@@ -180,3 +180,9 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 - Run B of 20 Dec: Today's Veterinary Business, Pizza Marketplace, EdTech Digest, Campus Technology (pitches).
 - Link-building sends of 20 Dec (one follow-up each, same thread, only if no reply): TPCI, Ximpex, Aria Shaw, SalesforceTime, TechEarl, Mad Robot, Media Copilot, Unscripted SEO. Details in linkbuilding-log.md.
 - Run A of 20 Dec (one polite follow-up in the same thread if no reply): GEARS, Axis Imaging News, Quality Digest, Nutraceuticals World, Clinical Lab Products.
+
+## Mon 28 Dec 2026 (21 Dec run A sends)
+- Plastic Surgery Practice (dmann@allied360.com): finished department article, one polite check.
+- Compu-Mail (marketing@Compu-Mail.com): Pemotech pitch, one polite check.
+- Taggbox (writer@taggbox.com): finished article, one polite check.
+- Connections Magazine (submit@peterdehaanpublishing.com): finished article, one polite check.
