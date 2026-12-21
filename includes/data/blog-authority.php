@@ -15,6 +15,29 @@
 
 return [
 
+/* December 2026: explainer for the free audit tool, built from its own
+   code (includes/audit.php) so every check named here is real. */
+'what-the-free-seo-audit-checks' => [
+    'rich'  => 'what-the-free-seo-audit-checks',
+    'title' => 'What Our Free SEO Audit Actually Checks',
+    'meta'  => 'Every check our free SEO audit runs, grouped by indexability, on-page SEO and AI search readiness, with why each one matters and how the score is built.',
+    'h1'    => 'What the Free SEO Audit Actually Checks',
+    'lede'  => 'Our free SEO audit runs about twenty checks in seconds: indexability and speed (HTTP status, HTTPS, indexability, canonical, robots.txt, sitemap, response time), on-page SEO (title, meta description, headings, content depth, alt text, mobile viewport), and AI search readiness (structured data, an Organization entity, whether robots.txt blocks ChatGPT, Claude, Perplexity or Google AI crawlers, llms.txt as a note only, and social sharing tags). Passes count in full, warnings at half weight, fails at zero, giving a percentage and a grade.',
+    'kicker' => 'How our tools work',
+    'category' => 'AI Search', 'intent' => 'Explainer', 'date' => '2026-12-21', 'read' => '6 min',
+    'service' => ['/ai-seo/', 'AI SEO services'],
+    'sections' => [],
+    'takeaways' => [],
+    'faqs' => [
+        ['Is the free SEO audit really free?', 'Yes. It runs instantly with no charge and no sales call required.'],
+        ['What does the audit check?', 'About twenty checks across three groups: indexability and speed, on-page SEO, and AI search readiness, including whether ChatGPT, Claude and Perplexity can read the site.'],
+        ['Does the audit check the whole website?', 'It reads what the homepage serves right now, so it is a reliable snapshot of that page, not a full-site crawl.'],
+        ['Does having an llms.txt file improve the score?', 'No. llms.txt is a proposed convention, not a standard, so the audit notes it but never scores it.'],
+        ['Why does the audit check robots.txt for AI crawlers specifically?', 'A single disallow line against GPTBot, ClaudeBot or PerplexityBot blocks that assistant from citing the site at all, and it is one of the most common AI visibility mistakes the audit finds.'],
+    ],
+    'cta' => ['Run the Audit, Then Talk It Through', 'The report is free and instant. If anything in it needs explaining, send it to us and we will walk through what to fix first.', 'Run My Free Audit'],
+],
+
 /* December 2026: buyer-decision comparison page. Distinct from the
    existing seo-vs-aeo-vs-geo explainer: that post defines the terms,
    this one helps a buyer choose between two kinds of agency to hire. */
