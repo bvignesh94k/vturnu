@@ -7,6 +7,9 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 21 Dec 2026, 16:07 outreach run B (India time)
+No new site passed every rule (0 of 7). Two research passes across trade magazines, company blogs, chamber and regional business publications and niche newsletters ran into prior contact, AI restrictions, form-only routes and blocked pages. Three of this morning's emails bounced: Plastic Surgery Practice was resent to awerner@medqor.com and Taggbox to support@taggbox.com (both printed on their sites); Connections Magazine prints no other address and is closed. No Jitter and ACS Information Age were added to owner-to-write.md. Day total: 4 guest-post sends plus 2 resends, and 2 link-building emails.
+
 ## 21 Dec 2026, 14:07 link-building run (India time)
 Sent 2 personal emails (target about 15): a broken-link note to YourMechanic (dead Pull-A-Part interchange link re-checked as 404, working replacement given, Firstchoice VIN guide offered only as an extra) and a podcast pitch to B2B Marketers on a Mission (vturnu.com, January recording, no date accepted). Nothing else qualified: unlinked mentions were directory listings only, insertion and listicle searches returned vendor or competitor pages, and recent AI crawler coverage had contact forms only. No ABC offers or deals today.
 
