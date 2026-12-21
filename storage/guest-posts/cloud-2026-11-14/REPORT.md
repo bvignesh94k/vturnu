@@ -7,6 +7,12 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 21 Dec 2026, 10:07 morning run (India time)
+- Replies: no editor or link-building partner replied since yesterday afternoon; no new bounces (the Mad Robot resend went through). Only unrelated notices arrived.
+- ABC exchanges: no deal agreed; return-links-to-place.md has no rows, nothing due or overdue.
+- Live desk: Hashnode, Compare the Cloud, GrowthFolks, SME Today, SIIT and Cybersecurity Insiders still show their vturnu.com links; MSDynamicsWorld still blocks automated reading (403).
+- Follow-ups due today: ContactPigeon only. Their rule is that silence for 14 days means no; it is now 14 days since the 7 Dec send (follow-up already sent 18 Dec) and the article is not on their blog, so the site is closed. The holiday topic is seasonal and is not reoffered.
+
 ## 20 Dec 2026, 16:07 outreach run B (India time)
 Sent 4 of 7 pitches: Today's Veterinary Business, Pizza Marketplace and EdTech Digest (vturnu.com), and Campus Technology (Groviya). About 70 more trade titles were screened out, mostly for AI bans, form-only submission or blocked pages; three AI-ban sites were logged in owner-to-write.md. The Mad Robot study pitch bounced and was resent the same day to the contact address printed on their site. Day total: 9 guest-post sends against the 15 target, plus 8 link-building emails.
 
