@@ -7,6 +7,9 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 22 Dec 2026, 16:07 outreach run B (India time)
+Sent 1 of 7: a finished article to Pool Magazine for vturnu.com ("Before the Spring Rush: Five Local Search Fixes for Pool Service Companies", with headshot and cover; their rules allow AI-assisted drafting). The Realty Today address from run A bounced and the article was resent the same day to editor@therealtytoday.com from their Contact page. A research pass over new regions and trade areas found nothing else that passed: most leads were already contacted, AI-restricted, paid, form-only or bot-blocked. Still nothing for the five client sites today.
+
 ## 22 Dec 2026, 14:07 link-building run (India time)
 Sent 1 email: an AI crawler study pitch to SEOmator, whose November 2026 data on ClaudeBot (64% of blockers still allow Claude-SearchBot) matches our MarketScale finding (17 of 37 blockers block training but allow search). No FlowEazy or Groviya insertion target passed (only partners, vendors and consultancies), so Firstchoice's held Jerry request stays held to keep the rotation level. Podcasts found today take guests by form only. No ABC offers or deals.
 
