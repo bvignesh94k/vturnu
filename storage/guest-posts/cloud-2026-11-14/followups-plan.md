@@ -188,3 +188,7 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 - Connections Magazine: closed 21 Dec (address bounced, form only). No follow-up.
 - YourMechanic (hi@yourmechanic.com): broken link note, one polite check.
 - B2B Marketers on a Mission (contact@einblick.co): host out of office until 4 Jan 2027, so no follow-up before 11 Jan 2027.
+
+## Tue 29 Dec 2026 (22 Dec sends)
+- America's Charities (marcom@charities.org): pitch; they say replies can take weeks, so one polite check only.
+- The Realty Today (editorial@therealtytoday.com): finished article; their review is 5 to 7 business days, one polite check.

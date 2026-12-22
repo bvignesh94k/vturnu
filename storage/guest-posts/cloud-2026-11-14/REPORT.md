@@ -7,6 +7,9 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 22 Dec 2026, 12:07 outreach run A (India time)
+Sent 2 of 8, both for vturnu.com: a pitch to America's Charities Blog (workplace giving audience; pitch-first site) and a finished article with cover to The Realty Today (Indian real estate, launch campaigns that get enquiries but few site visits). Two parallel research passes screened about 60 more publications; nothing passed for the five client sites. SCN Africa was skipped because it allows only a LinkedIn author link. Orthodontic Products is held until its editor returns on 4 Jan. Details in pitches-2026-12-22.md.
+
 ## 22 Dec 2026, 10:07 morning run (India time)
 - Replies: no editor or link-building partner replied. Auto-replies only: Plastic Surgery Practice (Alison Werner out until 4 Jan 2027; follow-up moved to 5 Jan) and the EINBLICK podcast host (out until 4 Jan).
 - Bounces: no new hard bounces. Gmail is still retrying two 20 Dec sends after temporary delivery problems: GEARS (rbland@gearsmagazine.com) and TechEarl (ishan@techearl.com). If either fails permanently, the site will be re-read for another printed address the same day.
