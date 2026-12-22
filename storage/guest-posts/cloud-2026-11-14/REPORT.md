@@ -7,6 +7,13 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 22 Dec 2026, 10:07 morning run (India time)
+- Replies: no editor or link-building partner replied. Auto-replies only: Plastic Surgery Practice (Alison Werner out until 4 Jan 2027; follow-up moved to 5 Jan) and the EINBLICK podcast host (out until 4 Jan).
+- Bounces: no new hard bounces. Gmail is still retrying two 20 Dec sends after temporary delivery problems: GEARS (rbland@gearsmagazine.com) and TechEarl (ishan@techearl.com). If either fails permanently, the site will be re-read for another printed address the same day.
+- Unsolicited: a paid AI-agent audit offer (Yamin Binyoosuf, $499) and a link-selling email about the owner's own inpeaks.com article. Both left for the owner; no reply sent.
+- Live desk unchanged: Hashnode, Compare the Cloud, GrowthFolks, SME Today, SIIT and Cybersecurity Insiders still show their vturnu.com links; MSDynamicsWorld still returns 403 to the checker. Not live yet: destinationCRM column and the Cybersecurity Insiders FlowEazy article.
+- ABC exchanges: no deal agreed; nothing due or overdue in return-links-to-place.md. No follow-ups were scheduled for today.
+
 ## 21 Dec 2026, 16:07 outreach run B (India time)
 No new site passed every rule (0 of 7). Two research passes across trade magazines, company blogs, chamber and regional business publications and niche newsletters ran into prior contact, AI restrictions, form-only routes and blocked pages. Three of this morning's emails bounced: Plastic Surgery Practice was resent to awerner@medqor.com and Taggbox to support@taggbox.com (both printed on their sites); Connections Magazine prints no other address and is closed. No Jitter and ACS Information Age were added to owner-to-write.md. Day total: 4 guest-post sends plus 2 resends, and 2 link-building emails.
 

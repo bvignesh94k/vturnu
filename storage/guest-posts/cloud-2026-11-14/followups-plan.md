@@ -182,7 +182,7 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 - Run A of 20 Dec (one polite follow-up in the same thread if no reply): GEARS, Axis Imaging News, Quality Digest, Nutraceuticals World, Clinical Lab Products.
 
 ## Mon 28 Dec 2026 (21 Dec run A sends)
-- Plastic Surgery Practice (awerner@medqor.com, resent after bounce): finished department article, one polite check.
+- Plastic Surgery Practice (awerner@medqor.com, resent after bounce): editor out of office until 4 Jan 2027, so check on 5 Jan 2027 instead.
 - Compu-Mail (marketing@Compu-Mail.com): Pemotech pitch, one polite check.
 - Taggbox (support@taggbox.com, resent after bounce): finished article, one polite check.
 - Connections Magazine: closed 21 Dec (address bounced, form only). No follow-up.
