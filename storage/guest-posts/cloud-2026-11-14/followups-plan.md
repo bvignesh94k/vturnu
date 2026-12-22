@@ -192,3 +192,4 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 ## Tue 29 Dec 2026 (22 Dec sends)
 - America's Charities (marcom@charities.org): pitch; they say replies can take weeks, so one polite check only.
 - The Realty Today (editorial@therealtytoday.com): finished article; their review is 5 to 7 business days, one polite check.
+- SEOmator (hello@seomator.com): AI crawler study data point, one polite check.

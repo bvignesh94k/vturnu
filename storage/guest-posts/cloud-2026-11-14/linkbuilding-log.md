@@ -57,3 +57,15 @@ Not sent on 21 Dec:
 - Resource lists (activity 3): no independent list of AI crawler tools found.
 - Jerry (Firstchoice) stays held: sending it would put Firstchoice two ahead of FlowEazy and Groviya.
 - ABC offers today: 0. Agreed deals: 0. Nothing for the owner to place.
+
+## 22 Dec 2026 (14:07 run): 1 sent
+| Date | Activity | Site | Contact | Their page | Our target URL | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-22 | 4 AI crawler study | vturnu.com | SEOmator (Emre Elbeyoglu), hello@seomator.com (printed on /contact and /about) | https://seomator.com/blog/what-is-claudebot (updated 11 Nov 2026; their 10,000-site check found 64% of ClaudeBot blockers still allow Claude-SearchBot) | https://vturnu.com/ai-crawler-checker/ and the MarketScale write-up | Sent 22 Dec as a second data point on "block training, allow search"; study facts only from the MarketScale release; no payment; follow-up 29 Dec |
+
+Not sent on 22 Dec:
+- Insertion and listicles for FlowEazy and Groviya (needed next to keep the rotation level): SAP ECC 2027 and Agentforce searches returned only SAP partners, consultancies, vendors and Salesforce itself; independent Salesforce blogs checked (sfdcpoint, jitendrazaa) showed no broken outbound links. Firstchoice (Jerry) stays held until FlowEazy and Groviya reach 3.
+- Unlinked mentions: none new (directory listings only, checked 21 Dec).
+- Podcasts: Search With Sean, SEO Insighter and Prerender's Get Discovered take guests by form only.
+- AI crawler study: HasData's block index prints no contact email.
+- ABC offers today: 0. Agreed deals: 0.

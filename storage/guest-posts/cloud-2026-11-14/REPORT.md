@@ -7,6 +7,9 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 22 Dec 2026, 14:07 link-building run (India time)
+Sent 1 email: an AI crawler study pitch to SEOmator, whose November 2026 data on ClaudeBot (64% of blockers still allow Claude-SearchBot) matches our MarketScale finding (17 of 37 blockers block training but allow search). No FlowEazy or Groviya insertion target passed (only partners, vendors and consultancies), so Firstchoice's held Jerry request stays held to keep the rotation level. Podcasts found today take guests by form only. No ABC offers or deals.
+
 ## 22 Dec 2026, 12:07 outreach run A (India time)
 Sent 2 of 8, both for vturnu.com: a pitch to America's Charities Blog (workplace giving audience; pitch-first site) and a finished article with cover to The Realty Today (Indian real estate, launch campaigns that get enquiries but few site visits). Two parallel research passes screened about 60 more publications; nothing passed for the five client sites. SCN Africa was skipped because it allows only a LinkedIn author link. Orthodontic Products is held until its editor returns on 4 Jan. Details in pitches-2026-12-22.md.
 
