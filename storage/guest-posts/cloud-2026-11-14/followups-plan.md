@@ -178,7 +178,7 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 
 ## Sun 27 Dec 2026
 - Run B of 20 Dec: Today's Veterinary Business, Pizza Marketplace, EdTech Digest, Campus Technology (pitches).
-- Link-building sends of 20 Dec (one follow-up each, same thread, only if no reply): TPCI, Ximpex, Aria Shaw, SalesforceTime, TechEarl, Mad Robot, Media Copilot, Unscripted SEO. Details in linkbuilding-log.md.
+- Link-building sends of 20 Dec (one follow-up each, same thread, only if no reply): TPCI, Ximpex, Aria Shaw, SalesforceTime, TechEarl, Media Copilot, Unscripted SEO. Details in linkbuilding-log.md. (Mad Robot removed 23 Dec: every printed address bounces.)
 - Run A of 20 Dec (one polite follow-up in the same thread if no reply): GEARS, Axis Imaging News, Quality Digest, Nutraceuticals World, Clinical Lab Products.
 
 ## Mon 28 Dec 2026 (21 Dec run A sends)
@@ -201,3 +201,4 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 ## Wed 30 Dec 2026 (23 Dec sends)
 - FCNews (reggie@fcnews.net): guest column pitch, one polite check.
 - Bench Blog: no follow-up (they reply only if accepted, within two weeks). Mark closed on 7 Jan 2027 if silent.
+- IA Magazine (william.jones@iiaba.net): pitch, one polite check.

@@ -79,3 +79,4 @@ Nothing passed the rules, so no email was sent rather than a weak one.
 - Firstchoice (Jerry) stays held until FlowEazy and Groviya catch up.
 - ABC offers today: 0. Agreed deals: 0.
 - Next idea: test JS-rendered Salesforce blog lists (SalesforceBen admin and developer blog lists) with Playwright for dead personal Salesforce blogs.
+- 23 Dec: Mad Robot CLOSED. contact@madrobot.blog also bounced, and a resend to tips@madrobot.blog (sent at 09:58 UTC by another session sharing this mailbox, not by the 14:07 run) bounced with 550 5.1.1. No working printed address remains; follow-up on 27 Dec cancelled.

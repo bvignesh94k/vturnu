@@ -7,6 +7,9 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 23 Dec 2026, 16:07 outreach run B (India time)
+Sent 1 of 7: a pitch to Independent Agent (IA) Magazine, the insurance agents' association magazine, for vturnu.com (local search and AI answers for independent agencies). A helper retried the Cloudflare-blocked trade titles in a real headless browser; all still blocked. Association titles checked were AI-banned (ASAE, CUSO), form-only, members-only or already contacted. Mad Robot closed (all addresses bounce). Flagged to the owner: a vturnu.com contact form email said the enquiry was not saved because the database was unavailable.
+
 ## 23 Dec 2026, 14:07 link-building run (India time)
 No emails sent. A helper and I checked about 45 candidate pages for FlowEazy and Groviya broken links, resource lists and listicles, plus AI crawler study and podcast leads; none passed (the one strong fit, erp.today, is on the do-not-contact list; the India partner lists are pay-to-list directories or written by competitors; study leads print no editorial email). No ABC offers or deals.
 
