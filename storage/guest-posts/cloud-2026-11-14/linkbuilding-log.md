@@ -69,3 +69,13 @@ Not sent on 22 Dec:
 - Podcasts: Search With Sean, SEO Insighter and Prerender's Get Discovered take guests by form only.
 - AI crawler study: HasData's block index prints no contact email.
 - ABC offers today: 0. Agreed deals: 0.
+
+## 23 Dec 2026 (14:07 run): 0 sent
+Nothing passed the rules, so no email was sent rather than a weak one.
+- FlowEazy and Groviya (needed next to level the rotation): about 35 pages checked for broken links and resource lists (SAP ECC 2027 explainers, ERP RFP and failure articles, Salesforce health check and blog lists, university ERP guides). Only strong fit was erp.today (two dead SAPinsider benchmark PDFs), which is on _do-not-contact.md. asagarwal.com Agentforce resources page is gone; Kettering ERP guide 404; sfdcpenguin prints no email. "Odoo partners Bangalore" and "Salesforce consultants India" lists are pay-to-list directories (Clutch, GoodFirms "Sponsored", Manifest) or written by competitors.
+- AI crawler study: Zyte's September 2026 robots.txt study (editor Robert Andrews) prints only legal@ and jobs@; Hostinger's 66 billion bot request analysis prints no email; Search Engine Journal and WordStream block automated reading.
+- Podcasts: Tech Marketing Rewired takes CMOs of B2B tech firms by form only.
+- Resource lists for vturnu.com: the local SEO resource collections found belong to agencies (competitors).
+- Firstchoice (Jerry) stays held until FlowEazy and Groviya catch up.
+- ABC offers today: 0. Agreed deals: 0.
+- Next idea: test JS-rendered Salesforce blog lists (SalesforceBen admin and developer blog lists) with Playwright for dead personal Salesforce blogs.

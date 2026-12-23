@@ -7,6 +7,9 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 23 Dec 2026, 14:07 link-building run (India time)
+No emails sent. A helper and I checked about 45 candidate pages for FlowEazy and Groviya broken links, resource lists and listicles, plus AI crawler study and podcast leads; none passed (the one strong fit, erp.today, is on the do-not-contact list; the India partner lists are pay-to-list directories or written by competitors; study leads print no editorial email). No ABC offers or deals.
+
 ## 23 Dec 2026, 12:07 outreach run A (India time)
 Sent 2 of 8: a guest column pitch to FCNews (US flooring trade, for vturnu.com) and a finished article to the Bench small business blog for FlowEazy ("Outgrowing Your Bookkeeping Setup?", about 1,240 words with US Census and IRS sources, a graphic, and a bio linking floweazy.com and vturnu.com). Two research helpers found only these. The large US trade publishers (Endeavor, and likely BNP) cap AI-generated content at 20%, so their contractor and automotive titles are logged in owner-to-write.md. Nothing passed for Sai Impression, Groviya or Pemotech.
 
