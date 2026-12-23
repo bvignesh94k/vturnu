@@ -7,6 +7,9 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 23 Dec 2026, 12:07 outreach run A (India time)
+Sent 2 of 8: a guest column pitch to FCNews (US flooring trade, for vturnu.com) and a finished article to the Bench small business blog for FlowEazy ("Outgrowing Your Bookkeeping Setup?", about 1,240 words with US Census and IRS sources, a graphic, and a bio linking floweazy.com and vturnu.com). Two research helpers found only these. The large US trade publishers (Endeavor, and likely BNP) cap AI-generated content at 20%, so their contractor and automotive titles are logged in owner-to-write.md. Nothing passed for Sai Impression, Groviya or Pemotech.
+
 ## 23 Dec 2026, 10:07 morning run (India time)
 - Replies: MSDynamicsWorld (Jason Gumpert) turned down the 19 Dec AI-assistant idea as too tactical and general-marketing, and said he is open to other ideas. Replied the same morning with two buyer-side angles (seeing past AI-polished RFP responses; what directory ratings and peer reviews can and cannot tell a Dynamics buyer). No draft until he picks one. No other editor replies; the rest of the inbox was notifications and a job application (left for the owner).
 - Bounces: none new. TechEarl (ishan@techearl.com) is still in Gmail's retry window.

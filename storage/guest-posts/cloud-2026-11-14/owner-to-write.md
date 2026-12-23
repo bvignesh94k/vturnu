@@ -15,3 +15,8 @@ These sites do not accept AI-written or AI-assisted content. Each row: site, rul
 - 21 Dec 2026: No Jitter (Informa). Rule: do not ask a copilot or web AI model to write the piece; articles exclusive to No Jitter, 750 to 1,000 words, pitch to editors@nojitter.com. Good fit for a Groviya contact-center piece (AI agents readiness) if written personally.
 - 21 Dec 2026: ACS Information Age (Australia). Rule: "submissions written by AI will not be considered", and not accepting submissions for the rest of 2026.
 - 21 Dec 2026 (run A research): Flowlu (must be 100% human-written, AI detector), Sender.net (no more than 5% AI), ContentStudio (no AI-generated content), HR Cloud (must be written by a person, not solely by AI), Lab Manager (no relying on AI for final copy).
+
+## Added 23 Dec 2026
+- Endeavor Business Media trade titles (Contracting Business, CONTRACTOR, Locksmith Ledger, FenderBender, Ratchet+Wrench, Club Industry, EC&M, Motor Age, PTEN, ABRN): group policy caps generative AI at 20% of a piece. Suggested topic if written by hand: local search basics for trade contractors.
+- Window + Door (National Glass Association): "authentic, non-AI-generated pieces" only.
+- Chicago Agent magazine: guest op-ed rules say "Avoid AI."

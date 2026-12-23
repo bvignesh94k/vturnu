@@ -197,3 +197,7 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 
 ## Wed 6 Jan 2027
 - MSDynamicsWorld (Jason Gumpert): if no answer on the two 23 Dec angles, one short check in the same thread.
+
+## Wed 30 Dec 2026 (23 Dec sends)
+- FCNews (reggie@fcnews.net): guest column pitch, one polite check.
+- Bench Blog: no follow-up (they reply only if accepted, within two weeks). Mark closed on 7 Jan 2027 if silent.
