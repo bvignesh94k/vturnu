@@ -7,6 +7,13 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 23 Dec 2026, 10:07 morning run (India time)
+- Replies: MSDynamicsWorld (Jason Gumpert) turned down the 19 Dec AI-assistant idea as too tactical and general-marketing, and said he is open to other ideas. Replied the same morning with two buyer-side angles (seeing past AI-polished RFP responses; what directory ratings and peer reviews can and cannot tell a Dynamics buyer). No draft until he picks one. No other editor replies; the rest of the inbox was notifications and a job application (left for the owner).
+- Bounces: none new. TechEarl (ishan@techearl.com) is still in Gmail's retry window.
+- Live desk: Hashnode, Compare the Cloud, GrowthFolks, SME Today (3 links), SIIT and Cybersecurity Insiders (3 links) all still show vturnu.com links. MSDynamicsWorld still answers 403 to automated checks. Not live yet: Cybersecurity Insiders FlowEazy article, destinationCRM, Sales & Marketing Management.
+- Follow-ups due today: none in followups-plan.md.
+- ABC exchanges: no offers accepted; return-links-to-place.md has no rows, so nothing is overdue.
+
 ## 22 Dec 2026, 16:07 outreach run B (India time)
 Sent 1 of 7: a finished article to Pool Magazine for vturnu.com ("Before the Spring Rush: Five Local Search Fixes for Pool Service Companies", with headshot and cover; their rules allow AI-assisted drafting). The Realty Today address from run A bounced and the article was resent the same day to editor@therealtytoday.com from their Contact page. A research pass over new regions and trade areas found nothing else that passed: most leads were already contacted, AI-restricted, paid, form-only or bot-blocked. Still nothing for the five client sites today.
 

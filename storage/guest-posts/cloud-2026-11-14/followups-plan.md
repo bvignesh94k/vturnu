@@ -194,3 +194,6 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 - The Realty Today (editor@therealtytoday.com, resent after bounce): finished article; their review is 5 to 7 business days, one polite check.
 - SEOmator (hello@seomator.com): AI crawler study data point, one polite check.
 - Pool Magazine (editor@poolmagazine.com): finished article; their response time is 7 to 10 business days, so one polite check only.
+
+## Wed 6 Jan 2027
+- MSDynamicsWorld (Jason Gumpert): if no answer on the two 23 Dec angles, one short check in the same thread.
