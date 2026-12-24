@@ -203,3 +203,4 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 - Bench Blog: no follow-up (they reply only if accepted, within two weeks). Mark closed on 7 Jan 2027 if silent.
 - IA Magazine (william.jones@iiaba.net): pitch, one polite check.
 - Thu 31 Dec 2026 (sent 24 Dec, run A; one follow-up each in the same thread if no reply): Cybersecurity Insiders (marketing tags article, new thread to Grazielle; their usual processing is about 7 days, so check the site before following up), Franchise Direct UK (kate@), Wide-Format Impressions (tmcquilken@napco.com), NAFA (publications@nafa.org).
+- Thu 31 Dec 2026 (link-building sends of 24 Dec, one follow-up each in the same thread if no reply): TechnologyChecker, Simple and Smart SEO, Salesforce Dictionary, work-management.org, Jerry.
