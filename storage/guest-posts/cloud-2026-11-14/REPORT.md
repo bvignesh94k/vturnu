@@ -7,6 +7,15 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 24 Dec 2026, 10:07 morning run (India time)
+- NEW LIVE: Cybersecurity Insiders published the FlowEazy article "Who Gave the Bot Your ERP Login? Five Access Checks for AI Automations" on 23 Dec 2026: https://www.cybersecurity-insiders.com/who-gave-the-bot-your-erp-login-five-access-checks-for-ai-automations/ . Byline "B. Vignesh, Digital Marketing Consultant, FlowEazy"; bio links https://floweazy.com/ and https://vturnu.com/, both followed (rel=noopener). Thanked the editor in thread.
+- ACCEPTED: ASCM (Association for Supply Chain Management) blog accepted the FlowEazy article "Clean Stock Before You Switch: A 90-Day Inventory Accuracy Plan for an ERP Go-Live" (Elizabeth Rennie, Editor-in-Chief, 23 Dec). Expected live in about 2 to 3 months. Thanked her and offered a headshot or shorter bio if needed.
+- Bounces: TechEarl (ishan@techearl.com) failed permanently; the site prints no other address, so closed.
+- Live desk: Hashnode, Compare the Cloud, GrowthFolks, SME Today, SIIT and Cybersecurity Insiders (subscription bombing) still show vturnu.com links; MSDynamicsWorld still 403 to automated checks. Not live yet: destinationCRM, Sales & Marketing Management, ASCM.
+- Follow-ups due today: none. ABC deals: none, nothing overdue.
+- Left for the owner: a job application (SEO/AEO/GEO Specialist), Megan Thorne link-selling follow-up, Search Console notice that firstchoiceautopart.com indexing fixes were validated.
+- Campaign count since 16 Nov: five guest articles live from this campaign (GrowthFolks 25 Nov, MSDynamicsWorld 3 Dec, SME Today 14 Dec, Cybersecurity Insiders 16 Dec and 23 Dec), plus two accepted and waiting (ASCM, Sales & Marketing Management).
+
 ## 23 Dec 2026, 16:07 outreach run B (India time)
 Sent 1 of 7: a pitch to Independent Agent (IA) Magazine, the insurance agents' association magazine, for vturnu.com (local search and AI answers for independent agencies). A helper retried the Cloudflare-blocked trade titles in a real headless browser; all still blocked. Association titles checked were AI-banned (ASAE, CUSO), form-only, members-only or already contacted. Mad Robot closed (all addresses bounce). Flagged to the owner: a vturnu.com contact form email said the enquiry was not saved because the database was unavailable.
 
