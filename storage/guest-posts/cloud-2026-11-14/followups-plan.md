@@ -206,3 +206,4 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 - Thu 31 Dec 2026 (link-building sends of 24 Dec, one follow-up each in the same thread if no reply): TechnologyChecker, Simple and Smart SEO, Salesforce Dictionary, work-management.org, Jerry.
 - Thu 31 Dec 2026 (sent 24 Dec, run B): BeautyMatter (editorial@), The Food Institute (marian.zboraj@; if it bounced, close unless another address is printed).
 - Thu 31 Dec 2026 (sent 24 Dec evening, FlowEazy): Finance Alliance, HealthManagement.org, ASU Lodestar, Tech Labari (they promise a fit check within 48 hours, so check the inbox on 26 Dec first), Masters India.
+- Thu 31 Dec 2026 (sent 24 Dec night): India Currents, European Business Review, Hospitality Upgrade, I-Connect007, OBD Advisor, UpLead (they say up to two months, so follow up only once, mid January), eComEngine, Zentail (their rule: no reply in 10 business days is a pass, so no follow-up), Eco-Business.
