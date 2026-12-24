@@ -20,3 +20,9 @@ These sites do not accept AI-written or AI-assisted content. Each row: site, rul
 - Endeavor Business Media trade titles (Contracting Business, CONTRACTOR, Locksmith Ledger, FenderBender, Ratchet+Wrench, Club Industry, EC&M, Motor Age, PTEN, ABRN): group policy caps generative AI at 20% of a piece. Suggested topic if written by hand: local search basics for trade contractors.
 - Window + Door (National Glass Association): "authentic, non-AI-generated pieces" only.
 - Chicago Agent magazine: guest op-ed rules say "Avoid AI."
+
+## Rezolve.ai blog (Groviya), logged 24 Dec 2026
+- Guidelines: https://www.rezolve.ai/write-for-us ; pitch first to paras.sachan@rezolve.ai (printed twice on that page). 1,500 to 2,500 words, 50 to 75 word bio with one link, not promotional.
+- AI rule: "Written by you. AI can help with research or editing; the ideas, examples and voice must be yours." They want practitioner thought leadership on ServiceNow, ITSM and AI agents.
+- Why not sent: the piece has to carry a ServiceNow practitioner's own examples. Best written by Groviya's ServiceNow lead (byline theirs, or co-byline with B. Vignesh), with AI used only for research and editing.
+- Suggested topic: Before you add AI agents to ServiceNow: five CMDB and knowledge-base checks that decide whether automation helps or hurts.

@@ -7,6 +7,12 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 24 Dec 2026, extra run on owner request (FlowEazy and Groviya)
+- FlowEazy, 5 sent: finished articles to ASU Lodestar Center Blog (.edu, nonprofit software selection), Tech Labari (African SMEs outgrowing spreadsheets and mobile money) and Masters India (GST e-invoicing master data checklist); pitches to Finance Alliance (month-end close handoffs) and HealthManagement.org (hospital stores and finance, AI use disclosed as their policy requires).
+- Groviya: about 68 publications checked, only Rezolve.ai passed and it needs a ServiceNow practitioner's own examples, so it is logged in owner-to-write.md rather than pitched.
+- Correction to make if HealthManagement.org replies: the pitch said the piece would be written with FlowEazy's implementation team, which has not been arranged.
+- Day total 24 Dec: 11 guest-post sends, 5 link-building emails, 1 article live, 1 accepted.
+
 ## 24 Dec 2026, 16:07 outreach run B (India time)
 - Sent 2 (target 7), both for Sai Impression: BeautyMatter (pitch on beauty labels that fail in humid, oily and squeeze conditions) and The Food Institute (abstract on the cost of label reprints for emerging food brands).
 - A researcher checked about 55 adjacent-audience publications for Sai Impression, Groviya, FlowEazy and vturnu.com; about 60 more were already contacted. Only these two passed. Nothing passed for Groviya, FlowEazy or vturnu.com, and Pemotech's site blocks automated reading.
