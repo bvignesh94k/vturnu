@@ -7,6 +7,10 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 25 Dec 2026, 14:07 link-building run
+- 3 sent: link insertion requests to Kanakkupillai (Sai Impression barcode guide) and CostBench (Groviya Salesforce implementation cost guide); AI crawler study figures to Charlotte Tobitt at Press Gazette, who reported on news sites blocking AI bots.
+- About 62 pages checked; no qualifying listicle, podcast, broken link or resource list. No ABC exchange offered or agreed.
+
 ## 25 Dec 2026, 12:07 outreach run A
 - 6 sent (target 8). vturnu.com: The Story Exchange. Groviya: Bizmanualz, WebWork. FlowEazy: Wiring Harness News, ISE Magazine (IISE). Pemotech: Who's Mailing What!
 - Two researchers checked about 120 new sites to find these; most suitable publications have now been contacted. Details in pitches-2026-12-25.md.

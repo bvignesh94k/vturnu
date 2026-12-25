@@ -99,3 +99,14 @@ Note: the podcast pitch opened with "I have been listening to Simple and Smart S
 ## 25 Dec 2026, morning run
 - work-management.org: replied that they work only through paid content and link exchange programmes. Closed (we do not pay).
 - The Simple + Smart SEO Show: guest interviews are invitation only; offered a $500 sponsored episode. Declined politely in thread. Closed.
+
+## 25 Dec 2026 (14:07 run): 3 sent
+| Date | Activity | Our site | Target and contact | Target page | Our page | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-25 | 7 Link insertion | saiimpression.com | Kanakkupillai, support@kanakkupillai.com (printed on /contact) | https://www.kanakkupillai.com/learn/get-barcode-for-products-in-india/ (Step 5, Print the Barcodes) | https://saiimpression.com/insights/barcode-label-printing-gs1-guide | Sent, no payment, follow-up 1 Jan |
+| 2026-12-25 | 7 Link insertion | groviya.com | CostBench, support@costbench.com (printed on /contact) | https://www.costbench.com/software/crm/salesforce/ (examples exclude implementation) | https://www.groviya.com/blog/salesforce-implementation-cost-guide | Sent, no payment, follow-up 1 Jan |
+| 2026-12-25 | 4 AI crawler study | vturnu.com | Press Gazette, Charlotte Tobitt, charlotte.tobitt@pressgazette.co.uk (printed on /contact and /about-us) | https://pressgazette.co.uk/platforms/eight-in-ten-of-worlds-biggest-news-websites-now-block-ai-training-bots/ | https://vturnu.com/ai-crawler-checker/ | Sent with the release figures only (37 of 150; CCBot 23%; 17 sites, 11%), follow-up 1 Jan |
+- Rotation counts for activities 6 and 7 after today: vturnu 3, Sai 4, Firstchoice 4, FlowEazy 3, Groviya 4. Next: vturnu.com and FlowEazy.
+- Nothing found for vturnu.com or FlowEazy (about 62 pages checked); no listicle qualified (directories, pay-to-list or competitor-written lists); no podcast with a printed guest email.
+- ABC offers today: 0. Agreed deals: 0. return-links-to-place.md empty.
+- Leads: CostBench has no Odoo page yet; Kanakkupillai likely has an e-invoicing article (FlowEazy checklist) but same publisher as today's Sai request, so wait for a reply first.
