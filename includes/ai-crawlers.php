@@ -46,7 +46,7 @@ function aic_crawlers(): array
     $openai = 'https://developers.openai.com/api/docs/bots';
     $anthropic = 'https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler';
     $perplexity = 'https://docs.perplexity.ai/guides/bots';
-    $google_ai = 'https://developers.google.com/search/docs/appearance/ai-features';
+    $google_ai = 'https://developers.google.com/search/docs/fundamentals/ai-optimization-guide';
     $google = 'https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers';
     $bing = 'https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0';
     $apple = 'https://support.apple.com/en-us/119829';

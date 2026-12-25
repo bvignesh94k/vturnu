@@ -332,7 +332,7 @@ function update_jsonld(array $u, string $uslug, array $page, string $slug, int $
             'width' => 1200,
             'height' => 630,
         ],
-        'about' => ['@type' => 'Thing', 'name' => 'Google Search ' . strtolower((string) ($u['type'] ?? 'update'))],
+        'about' => ['@type' => 'Thing', 'name' => (string) (($u['about'] ?? '') ?: 'Google Search ' . strtolower((string) ($u['type'] ?? 'update')))],
         'speakable' => ['@type' => 'SpeakableSpecification', 'cssSelector' => ['h1', '.answer-text']],
     ];
     if ($words > 0) {
