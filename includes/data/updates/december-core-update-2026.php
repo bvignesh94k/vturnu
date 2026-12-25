@@ -20,10 +20,10 @@ $g = [
     'incident' => 'https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X',
     'summary' => 'https://status.search.google.com/summary',
     'history' => 'https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history',
-    'core' => 'https://developers.google.com/search/docs/appearance/core-updates',
+    'core' => 'https://developers.google.com/search/docs/ranking/core-updates',
     'drops' => 'https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops',
     'helpful' => 'https://developers.google.com/search/docs/fundamentals/creating-helpful-content',
-    'ai' => 'https://developers.google.com/search/docs/appearance/ai-features',
+    'ai' => 'https://developers.google.com/search/docs/fundamentals/ai-optimization-guide',
     'ser' => 'https://www.seroundtable.com/google-december-2026-core-update-42615.html',
     'serspam' => 'https://www.seroundtable.com/google-december-2026-spam-update-42709.html',
     'serdone' => 'https://www.seroundtable.com/google-november-2026-core-update-done-42571.html',
@@ -209,7 +209,7 @@ return [
 <p>Our reading is that this leaves a short gap. The December rollout finished on 18 December, so the full week Google advises runs to 25 December. That leaves only a short stretch before the January update could begin. A page change made in that gap will be hard to credit to either update, so keep your edits small and dated, and keep the change log going. We cover each confirmed update on our <a href="/updates/">search updates page</a>.</p>
 
 <h2 id="ai-overviews">Does the Update Affect AI Overviews and AI Mode?</h2>
-<p>The dashboard notice does not mention either. Google's <?= ext_link($g['ai'], 'documentation on AI features') ?> says there are no additional requirements to appear in AI Overviews or AI Mode and no special optimizations needed. A page needs to be indexed and eligible to show in Google Search with a snippet.</p>
+<p>The dashboard notice does not mention either. Google's <?= ext_link($g['ai'], 'guide to generative AI features') ?> says these features are rooted in its core ranking systems and that SEO best practices continue to apply. A page needs to be indexed and eligible to show in Google Search with a snippet, on a site that is included in Search generative AI features in Search Console, which is the default. Our note on <a href="/updates/google-ai-search-guidance-december-2026/">Google's December AI search guidance</a> has the detail.</p>
 <p>Our reading is that a focus on longer, more complex questions sits close to how people use AI answers, and that pages built to answer a whole situation clearly may serve both. That is not a Google claim. To track how often AI answers mention your brand, here is <a href="/blog/how-to-measure-ai-search-visibility/">how to measure AI search visibility</a>, and our <a href="/google-ai-overviews-seo/">AI Overviews optimization</a> service covers the rest.</p>
 <?php },
 

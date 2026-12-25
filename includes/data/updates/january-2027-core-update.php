@@ -20,10 +20,10 @@ $g = [
     'incident' => 'https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp',
     'deccore' => 'https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X',
     'summary' => 'https://status.search.google.com/summary',
-    'core' => 'https://developers.google.com/search/docs/appearance/core-updates',
+    'core' => 'https://developers.google.com/search/docs/ranking/core-updates',
     'drops' => 'https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops',
     'helpful' => 'https://developers.google.com/search/docs/fundamentals/creating-helpful-content',
-    'ai' => 'https://developers.google.com/search/docs/appearance/ai-features',
+    'ai' => 'https://developers.google.com/search/docs/fundamentals/ai-optimization-guide',
     'stay' => 'https://developers.google.com/search/docs/ranking/stay-informed',
 ];
 
@@ -123,7 +123,7 @@ return [
 <h2 id="prepare">What to Do Before It Starts</h2>
 <p>You do not need to touch every page. You need a clean record and a short list of pages that really have gone stale. Do these in order.</p>
 <ol class="bx-steps">
-    <li><strong>Read the December results first.</strong> That rollout finished on 18 December. Wait to 25 December before comparing, keep your edits small, and note the date of each one.</li>
+    <li><strong>Read the December results first.</strong> That rollout finished on 18 December, and the full week Google advises ended on 25 December. Compare 19 to 25 December with 25 November to 1 December, keep your edits small, and note the date of each one.</li>
     <li><strong>Export a Search Console baseline.</strong> In Performance, choose Search results and export clicks, impressions, average position and the page list for the last full week and the last 28 days. Do it again before January starts.</li>
     <li><strong>List your top pages by value, not only traffic.</strong> Mark the pages that bring enquiries, sales or sign-ups. Against each, note the date it shows and the last time its facts really changed.</li>
     <li><strong>Mark the pages where time matters.</strong> Use the table above. Prices, rules, versions and statistics come first.</li>
@@ -162,7 +162,7 @@ return [
 </ol>
 
 <h2 id="ai-overviews">Does the Update Affect AI Overviews and AI Mode?</h2>
-<p>The dashboard notice does not mention either. Google's <?= ext_link($g['ai'], 'documentation on AI features') ?> says there are no additional requirements to appear in AI Overviews or AI Mode and no special optimizations needed. A page needs to be indexed and eligible to show in Google Search with a snippet.</p>
+<p>The dashboard notice does not mention either. Google's <?= ext_link($g['ai'], 'guide to generative AI features') ?> says these features are rooted in its core ranking systems and that SEO best practices continue to apply. A page needs to be indexed and eligible to show in Google Search with a snippet, on a site that is included in Search generative AI features in Search Console, which is the default. Our note on <a href="/updates/google-ai-search-guidance-december-2026/">Google's December AI search guidance</a> has the detail.</p>
 <p>Our reading is that current, specific pages serve AI answers and ordinary results alike. That is not a Google claim. To track how often AI answers mention your brand, here is <a href="/blog/how-to-measure-ai-search-visibility/">how to measure AI search visibility</a>, and our <a href="/google-ai-overviews-seo/">AI Overviews optimization</a> service covers the rest.</p>
 <?php },
 

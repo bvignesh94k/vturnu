@@ -21,7 +21,7 @@ $g = [
     'history' => 'https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history',
     'spamupd' => 'https://developers.google.com/search/docs/appearance/spam-updates',
     'policies' => 'https://developers.google.com/search/docs/essentials/spam-policies',
-    'core' => 'https://developers.google.com/search/docs/appearance/core-updates',
+    'core' => 'https://developers.google.com/search/docs/ranking/core-updates',
     'ser' => 'https://www.seroundtable.com/google-december-2026-spam-update-42709.html',
     'sej' => 'https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/',
     'corenotice' => 'https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X',
@@ -208,7 +208,7 @@ return [
 </ol>
 
 <h2 id="ai-overviews">Does the Update Affect AI Overviews and AI Mode?</h2>
-<p>Google has not said. Its <?= ext_link('https://developers.google.com/search/docs/appearance/ai-features', 'documentation on AI features') ?> says there are no extra requirements to appear in AI Overviews or AI Mode beyond being indexed and eligible to show in Search with a snippet. Our reading is that a page demoted by a spam update is a weaker candidate for AI answers too, so the same policy-clean, reader-first work applies. To track mentions of your brand in AI answers, here is <a href="/blog/how-to-measure-ai-search-visibility/">how to measure AI search visibility</a>, and our <a href="/google-ai-overviews-seo/">AI Overviews optimization</a> service covers the rest.</p>
+<p>Google has not said. Its <?= ext_link('https://developers.google.com/search/docs/fundamentals/ai-optimization-guide', 'guide to generative AI features') ?> says a page must be indexed and eligible to show in Google Search with a snippet, on a site that is included in Search generative AI features in Search Console, which is the default. It also says Google's spam systems apply to these features. Our reading is that a page demoted by a spam update is a weaker candidate for AI answers too, so the same policy-clean, reader-first work applies. To track mentions of your brand in AI answers, here is <a href="/blog/how-to-measure-ai-search-visibility/">how to measure AI search visibility</a>, and our <a href="/google-ai-overviews-seo/">AI Overviews optimization</a> service covers the rest.</p>
 <?php },
 
 'closing' => static function (): void {

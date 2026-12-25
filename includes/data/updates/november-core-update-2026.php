@@ -17,10 +17,10 @@
 $g = [
     'incident' => 'https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc',
     'history' => 'https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history',
-    'core' => 'https://developers.google.com/search/docs/appearance/core-updates',
+    'core' => 'https://developers.google.com/search/docs/ranking/core-updates',
     'drops' => 'https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops',
     'helpful' => 'https://developers.google.com/search/docs/fundamentals/creating-helpful-content',
-    'ai' => 'https://developers.google.com/search/docs/appearance/ai-features',
+    'ai' => 'https://developers.google.com/search/docs/fundamentals/ai-optimization-guide',
     'serdone' => 'https://www.seroundtable.com/google-november-2026-core-update-done-42571.html',
     'sej' => 'https://www.searchenginejournal.com/google-november-2026-core-update/596614/',
     'ser' => 'https://www.seroundtable.com/google-november-2026-core-update-42504.html',
@@ -209,7 +209,7 @@ return [
 </ol>
 
 <h2 id="ai-overviews">Does the Update Affect AI Overviews and AI Mode?</h2>
-<p>Google has not said. What its <?= ext_link($g['ai'], 'documentation on AI features') ?> does say is that there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimizations needed. A page has to be indexed and eligible to show in Google Search with a snippet.</p>
+<p>Google has not said. What its <?= ext_link($g['ai'], 'guide to generative AI features') ?> does say is that these features are rooted in its core ranking systems, and that SEO best practices continue to apply. A page has to be indexed and eligible to show in Google Search with a snippet, on a site that is included in Search generative AI features in Search Console, which is the default.</p>
 <p>So the work that helps a page in regular results is the same work that helps it get linked in AI answers: a clear answer near the top, facts you can stand behind, and pages Google can crawl and index. If you want to track how often AI answers mention your brand, here is <a href="/blog/how-to-measure-ai-search-visibility/">how to measure AI search visibility</a>, and our <a href="/google-ai-overviews-seo/">AI Overviews optimization</a> service covers the rest.</p>
 <?php },
 
