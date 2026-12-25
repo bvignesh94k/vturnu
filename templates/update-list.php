@@ -24,7 +24,7 @@ render_hero([
         <div class="ux-list-head">
             <p class="eyebrow">Newest first</p>
             <h2 class="section-title">Every update we have covered</h2>
-            <p>Each one says what Google announced, when it started and finished, what it can mean for your traffic and what to check next.</p>
+            <p>Each one says what was announced, when it takes effect, what it can mean for your traffic and what to check next.</p>
         </div>
         <?php if ($UPDATES): ?>
         <ol class="ux-list">
@@ -60,13 +60,13 @@ render_hero([
             <h2 class="section-title">Facts from Google first, then what they mean for you</h2>
         </div>
         <ol class="ux-method">
-            <li><b>Confirmed facts only</b><span>Dates, durations and statements come from Google's Search Status Dashboard and Google Search Central, linked in every update. We name the publication whenever we cite news coverage.</span></li>
+            <li><b>Confirmed facts only</b><span>Dates, durations and statements come from Google's Search Status Dashboard and Google Search Central, and for AI platforms from the company's own announcement, linked in every update. We name the publication whenever we cite news coverage.</span></li>
             <li><b>Plain words and an example</b><span>Each update explains what changed, what it can mean for your traffic and what to check, with a worked example you can follow.</span></li>
             <li><b>Kept current</b><span>When Google confirms a rollout is complete, we update the page, its status and its date.</span></li>
         </ol>
     </div>
 </section>
 
-<?php render_faqs(page_faqs($page, $slug), 'Questions about Google updates'); ?>
+<?php render_faqs(page_faqs($page, $slug), 'Questions about search updates'); ?>
 
 <?php render_cta_band('Traffic changed after an update?', 'Send us your site and the dates your numbers moved. A senior strategist replies within one working day.', 'Ask a Strategist', '/contact-us/'); ?>

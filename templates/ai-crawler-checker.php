@@ -133,7 +133,7 @@ Allow: /</code></pre>
 
         <h2>What this checker cannot see</h2>
         <ul class="check-list">
-            <li><strong>Firewalls and CDNs.</strong> A security rule can block AI crawlers that robots.txt allows. <?= ext_link('https://developers.google.com/search/docs/appearance/ai-features', 'Google\'s guidance') ?> asks site owners to check that crawling is allowed in robots.txt and by any CDN or hosting setup.</li>
+            <li><strong>Firewalls and CDNs.</strong> A security rule can block AI crawlers that robots.txt allows. <?= ext_link('https://developers.google.com/search/docs/fundamentals/ai-optimization-guide', 'Google\'s guide to generative AI search') ?> says to make sure your content is crawlable.</li>
             <li><strong>Whether a crawler visited.</strong> Your server logs show which crawlers came and what they received.</li>
             <li><strong>Pages after JavaScript runs.</strong> Crawlers that do run JavaScript, such as Googlebot, may see more than the word count here.</li>
             <li><strong>Different answers for different visitors.</strong> We fetch the page as "VTurnU-AI-Crawler-Checker". If your site treats crawlers differently by name or address, they may get another answer.</li>
