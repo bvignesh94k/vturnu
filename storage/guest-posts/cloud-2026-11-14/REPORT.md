@@ -7,6 +7,13 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 25 Dec 2026, 10:07 morning run
+- Replies: GrowthFolks calendar full for January and February, may revisit in spring (thanked). ASCM will not link to company websites, so the accepted FlowEazy article will carry the byline only (agreed). Simple + Smart SEO offered a paid episode (declined). work-management.org paid only (closed). Eco-Business auto-reply only. Tech Labari moves to press@techlabari.com on 1 Jan.
+- Bounces: Franchise Direct (kate@ no longer exists) resent with the article to info@franchisedirect.co.uk; BeautyMatter (editorial@ group closed) resent to pitch@beautymatter.com; The Food Institute blocked and no other address printed, closed.
+- Live desk: every live article still links to vturnu.com (MSDynamicsWorld blocks automated checks, as before).
+- No follow-ups due today. No ABC exchange agreed; return-links-to-place.md is empty.
+- For the owner (not answered): website enquiry marked likely junk with the "NOT SAVED TO THE ADMIN PANEL" database warning, a Graphic Designer job application, and a Search Console notice that page indexing issues on firstchoiceautopart.com are fixed.
+
 ## 24 Dec 2026, second extra run on owner request (all projects)
 - 9 sent. vturnu.com: UpLead. Sai Impression: eComEngine, Zentail, Eco-Business (op-ed, conflict of interest disclosed). Firstchoice: OBD Advisor. Groviya: India Currents, The European Business Review. FlowEazy: Hospitality Upgrade (HFTP), I-Connect007.
 - Pemotech: no new site passed except Screen Printing magazine, which another session had already queried on 16 Dec. Pemotech's own site still blocks automated reading.

@@ -95,3 +95,7 @@ Rotation for activities 2, 6 and 7 after this run: vturnu 3, Sai 3, Firstchoice 
 Not sent: Lilach Bullock AI-bot study (she sells SEO and AI visibility services, so a competitor); no unlinked mentions, listicles or broken links passed for Sai Impression; the FirstChoice "best places to buy used parts" lists are seller-written or blocked. Leads for later: LKQ's dead blog (autopartsblog.lkqonline.com, whole domain 404) for https://www.firstchoiceautopart.com/blog/used-engine-buyers-guide/ needs a backlink tool to find linking pages (Ahrefs plan refused); https://www.odoo.com/page/upgrade returns 404 (FlowEazy migration page as replacement, needs linking pages); retired Trailhead modules return real 404s (Groviya).
 ABC offers today: 0. Agreed deals: 0. Nothing for the owner to place.
 Note: the podcast pitch opened with "I have been listening to Simple and Smart SEO", which overstates the owner's familiarity with the show; future pitches will refer only to episodes actually read.
+
+## 25 Dec 2026, morning run
+- work-management.org: replied that they work only through paid content and link exchange programmes. Closed (we do not pay).
+- The Simple + Smart SEO Show: guest interviews are invitation only; offered a $500 sponsored episode. Declined politely in thread. Closed.
