@@ -19,7 +19,7 @@ $s = [
     'perplexity' => 'https://docs.perplexity.ai/docs/resources/perplexity-crawlers',
     'gcommon' => 'https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers',
     'gfetchers' => 'https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers',
-    'gai' => 'https://developers.google.com/search/docs/appearance/ai-features',
+    'gai' => 'https://developers.google.com/search/docs/fundamentals/ai-optimization-guide',
     'gjs' => 'https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics',
     'cfdocs' => 'https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/',
     'cf2025' => 'https://www.cloudflare.com/press/press-releases/2025/cloudflare-just-changed-how-ai-crawlers-scrape-the-internet-at-large/',
@@ -47,6 +47,7 @@ return [
 ]); ?>
 
 <p>The split matters because each vendor documents these separately. <?= ext_link($s['openai'], 'OpenAI') ?> lists OAI-SearchBot for ChatGPT search and GPTBot for training, each with its own robots.txt token. <?= ext_link($s['anthropic'], 'Anthropic') ?> does the same with Claude-SearchBot, Claude-User and ClaudeBot. Google's AI Overviews and AI Mode <?= ext_link($s['gai'], 'rely on Googlebot') ?>, while <?= ext_link($s['gcommon'], 'Google-Extended') ?> is a robots.txt token with no crawler of its own. Google says it controls the use of your content for Gemini training and grounding, and does not affect Google Search.</p>
+<p><strong>Update, December 2026:</strong> Google, OpenAI, Microsoft and Anthropic have backed one shared robots.txt line for AI training preferences, and Microsoft will stop reading NoArchive and NoCache for AI uses after 1 March 2027. Our note on <a href="/updates/ai-training-signal-robots-txt/">the AI training signal for robots.txt</a> explains both.</p>
 <p>The fetchers follow different rules again. OpenAI says robots.txt rules may not apply to ChatGPT-User, because a person started the request. <?= ext_link($s['perplexity'], 'Perplexity') ?> says Perplexity-User generally ignores robots.txt for the same reason. Google's <?= ext_link($s['gfetchers'], 'user-triggered fetchers') ?> generally ignore it too. So robots.txt is a reliable control for the first and third rows of the table, and a weak one for the second.</p>
 
 <?php px_cta_mid([

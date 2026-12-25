@@ -18,7 +18,8 @@ $s = [
     'ga4channels' => 'https://support.google.com/analytics/answer/9756891',
     'ga4notes' => 'https://support.google.com/analytics/answer/9164320',
     'ga4custom' => 'https://support.google.com/analytics/answer/13051316',
-    'gai' => 'https://developers.google.com/search/docs/appearance/ai-features',
+    'gschelp' => 'https://support.google.com/webmasters/answer/16984139',
+    'gscdec' => 'https://developers.google.com/search/blog/2026/12/search-generative-ai-insights',
     'gsccount' => 'https://support.google.com/webmasters/answer/7042828',
     'gscgen' => 'https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports',
     'bing' => 'https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/',
@@ -70,7 +71,7 @@ return [
 <?php px_table('The six measurements, their sources and the mistake each one invites', ['Measurement', 'Where the number comes from', 'How far to trust it', 'The mistake it invites'], [
     ['1. Mentioned', 'Your own prompt sampling, or a tracking tool that does the same', 'A sample. It moves between runs, so quote it with the number of answers', 'Reading share of answer as market share'],
     ['2. Cited', 'Bing Webmaster Tools AI Performance; Search Console Generative AI report', 'Counted, for one vendor\'s products only', 'Calling citations traffic'],
-    ['3. Referral visit', 'Analytics: the AI Assistant channel in Google Analytics', 'Counted, and incomplete. Visits without a referrer show as direct', 'Concluding that few visits means no influence'],
+    ['3. Referral visit', 'Analytics: the AI Assistant channel in Google Analytics. For Google\'s own AI features, the clicks in Search Console\'s Generative AI report', 'Counted, and incomplete. Visits without a referrer show as direct', 'Concluding that few visits means no influence'],
     ['4. Enquiry', 'The first source stored on the enquiry in your CRM', 'Counted, where the source survived', 'Comparing a rate from ten enquiries with a rate from a thousand'],
     ['5. Opportunity', 'CRM stages, joined to the enquiry\'s first source', 'The stage is counted. AI\'s share of the credit is inferred', 'Giving the whole deal to the first touch'],
     ['6. Revenue', 'CRM or finance system', 'The amount is counted. The cause is inferred', 'Claiming that citations produced the revenue'],
@@ -98,9 +99,9 @@ return [
 <h3>Bing Webmaster Tools counts citations in Microsoft's products</h3>
 <p>Microsoft <?= ext_link($s['bing'], 'launched the AI Performance report') ?> as a public preview on 10 February 2026. It covers Microsoft Copilot, AI summaries in Bing and some partner integrations. It reports total citations, cited pages and a sample of the grounding queries, which are the phrases the AI used to retrieve the content. Microsoft says the numbers do not indicate placement within an answer, ranking or authority. The announcement does not mention clicks or traffic at all.</p>
 
-<h3>Search Console counts impressions in Google's AI features</h3>
-<p>Google says sites that appear in AI Overviews and AI Mode <?= ext_link($s['gai'], 'are included in overall search traffic') ?> in Search Console, under the Web search type. Its <?= ext_link($s['gsccount'], 'counting rules') ?> say a click on an external link in an AI Overview counts as a click, and that every link in an Overview shares the Overview's position.</p>
-<p>In June 2026 Google <?= ext_link($s['gscgen'], 'announced Generative AI performance reports') ?> for Search and Discover. The Search report shows impressions by page, country, device and date. Its help page counts AI Overviews and AI Mode together and lists no clicks, queries or position. The same impressions are already inside the main Performance report, so the two must not be added together.</p>
+<h3>Search Console counts impressions and clicks in Google's AI features</h3>
+<p>Google's <?= ext_link($s['gschelp'], 'help page for the generative AI report') ?> says its data is included in the Web search type of the main Performance report in Search Console. Its <?= ext_link($s['gsccount'], 'counting rules') ?> say a click on an external link in an AI Overview counts as a click, and that every link in an Overview shares the Overview's position.</p>
+<p>In June 2026 Google <?= ext_link($s['gscgen'], 'announced Generative AI performance reports') ?> for Search and Discover. The Search report shows impressions by page, country, device and date, and counts AI Overviews and AI Mode together. On 1 December 2026 Google <?= ext_link($s['gscdec'], 'added clicks and average CTR') ?> to it. It still lists no queries or position. The same data is already inside the main Performance report, so the two must not be added together. Our note on <a href="/updates/search-console-ai-clicks-ctr/">the December change</a> has the detail.</p>
 
 <h3>Analytics counts visits that say where they came from</h3>
 <p>Google Analytics can count a visit from an assistant when the visit carries a referrer or a tag. The next section covers the setup. What it cannot count is a visit that arrives with neither.</p>
@@ -154,7 +155,7 @@ TXT, 'Source matches regex'); ?>
 
 <h2 id="four-conclusions">Four Conclusions the Data Does Not Support</h2>
 <ul class="post-list">
-    <li><strong>"Citations are traffic."</strong> A citation is an answer that used your page. Microsoft's report counts citations and does not mention clicks. Google's report counts impressions and has no clicks.</li>
+    <li><strong>"Citations are traffic."</strong> A citation is an answer that used your page. Microsoft's report counts citations and does not mention clicks. Google's report counted impressions only until 1 December 2026. It now shows clicks beside them as a separate number, which is the point: the two are not the same thing.</li>
     <li><strong>"No AI visits means no AI influence."</strong> Visits are the part that analytics can see. Answers read without a click, and visits that arrive as direct, are outside it.</li>
     <li><strong>"AI visits convert better."</strong> The studies disagree. A peer-reviewed paper by <?= ext_link($s['kaiser'], 'Kaiser and Schulze in Marketing Science') ?> covers 973 e-commerce sites from August 2024 to July 2025. As its authors summarise it, referrals from AI models were under 0.2 percent of visits and converted below every channel except paid social. We have read the authors' summary, not the full paper. Microsoft's <?= ext_link($s['clarity'], 'Clarity team') ?> published the opposite in November 2025: on more than 1,200 publisher sites, visits from AI signed up at 1.66 percent against 0.15 percent from search. That is vendor research on a different kind of site, with sign-ups as the conversion. Neither study covers B2B enquiries. Measure your own rate, and give its sample size.</li>
     <li><strong>"Our share of answer is our market share."</strong> Share of answer describes your set of prompts. It says how often you were named in the answers you counted, and nothing about who buys.</li>
