@@ -293,7 +293,7 @@ Judge this traffic on conversion rate and lead quality, not volume. Comparing it
 
 Two search engines now report on their own AI features, free of charge.
 
-- **Search Console, generative AI performance report.** Launched in June 2026 and available to all websites since 31 August 2026, it shows how often your pages appeared in AI Overviews and AI Mode, by page, country, device and date. It shows impressions, not clicks.
+- **Search Console, generative AI performance report.** Launched in June 2026 and available to all websites since 31 August 2026, it shows how often your pages appeared in AI Overviews and AI Mode, by page, country, device and date. Since 1 December 2026 it shows clicks and average CTR as well as impressions.
 - **Bing Webmaster Tools, AI Performance.** In public preview since 10 February 2026, it counts citations of your pages in Microsoft Copilot, AI summaries in Bing and some partner services, with the grounding queries behind them. Microsoft describes the data as a sample.
 
 Each report covers its owner's own AI features, so the prompt set stays the core method for ChatGPT, Perplexity and the other assistants.
@@ -322,7 +322,7 @@ Keep it to one page. Seven numbers, one action.
 | Citation share | Prompt set run | The headline number |
 | Prompts won or lost | Prompt set diff | Where movement happened |
 | Assistant referrals | Google Analytics, AI Assistant channel | Volume and conversion rate |
-| AI Overview and AI Mode impressions | Search Console, generative AI report | Visibility in Google's AI features |
+| AI Overview and AI Mode impressions and clicks | Search Console, generative AI report | Visibility in Google's AI features, and visits from them |
 | Copilot and Bing citations | Bing Webmaster Tools, AI Performance | Visibility in Microsoft's AI answers |
 | AI crawler hits | Server logs | Access health |
 | Branded search | Search Console | Demand trend |

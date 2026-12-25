@@ -244,7 +244,7 @@ Judge on conversion rate, not volume. Comparing to organic session counts is the
 
 ### Google and Microsoft reports
 
-- **Search Console's generative AI performance report** (all websites since 31 August 2026): impressions in AI Overviews and AI Mode by page, country, device and date. No clicks.
+- **Search Console's generative AI performance report** (all websites since 31 August 2026): impressions in AI Overviews and AI Mode by page, country, device and date, and since 1 December 2026 clicks and average CTR as well.
 - **Bing Webmaster Tools AI Performance** (public preview since 10 February 2026): a sample of citations of your pages in Copilot, AI summaries in Bing and some partner services, with grounding queries.
 
 Each covers its owner's own AI features, so the prompt set stays the core method for ChatGPT, Perplexity and the rest.
@@ -269,7 +269,7 @@ The lagging commercial indicator. Working AI visibility raises branded search an
 | Citation share | Prompt set |
 | Prompts won or lost | Prompt diff |
 | Assistant referrals | Google Analytics, AI Assistant channel |
-| Google AI impressions | Search Console, generative AI report |
+| Google AI impressions and clicks | Search Console, generative AI report |
 | Copilot and Bing citations | Bing Webmaster Tools, AI Performance |
 | AI crawler hits | Server logs |
 | Branded search | Search Console |
