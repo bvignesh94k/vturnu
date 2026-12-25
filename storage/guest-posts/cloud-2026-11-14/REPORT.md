@@ -7,6 +7,11 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 25 Dec 2026, 16:07 outreach run B
+- 1 sent (target 7): MoldMaking Technology for FlowEazy (ERP readiness for mold shops).
+- Two researchers checked about 100 more sites; nothing else passed. HumbleDollar skipped because it needs a genuine first-person money story.
+- Day total 25 Dec: 7 new guest-post pitches, 2 bounced pitches resent, 3 link-building emails. Week campaign totals go in the Sat 26 Dec summary.
+
 ## 25 Dec 2026, 14:07 link-building run
 - 3 sent: link insertion requests to Kanakkupillai (Sai Impression barcode guide) and CostBench (Groviya Salesforce implementation cost guide); AI crawler study figures to Charlotte Tobitt at Press Gazette, who reported on news sites blocking AI bots.
 - About 62 pages checked; no qualifying listicle, podcast, broken link or resource list. No ABC exchange offered or agreed.
