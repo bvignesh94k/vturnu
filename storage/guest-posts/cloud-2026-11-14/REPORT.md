@@ -7,6 +7,10 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 25 Dec 2026, 12:07 outreach run A
+- 6 sent (target 8). vturnu.com: The Story Exchange. Groviya: Bizmanualz, WebWork. FlowEazy: Wiring Harness News, ISE Magazine (IISE). Pemotech: Who's Mailing What!
+- Two researchers checked about 120 new sites to find these; most suitable publications have now been contacted. Details in pitches-2026-12-25.md.
+
 ## 25 Dec 2026, 10:07 morning run
 - Replies: GrowthFolks calendar full for January and February, may revisit in spring (thanked). ASCM will not link to company websites, so the accepted FlowEazy article will carry the byline only (agreed). Simple + Smart SEO offered a paid episode (declined). work-management.org paid only (closed). Eco-Business auto-reply only. Tech Labari moves to press@techlabari.com on 1 Jan.
 - Bounces: Franchise Direct (kate@ no longer exists) resent with the article to info@franchisedirect.co.uk; BeautyMatter (editorial@ group closed) resent to pitch@beautymatter.com; The Food Institute blocked and no other address printed, closed.
