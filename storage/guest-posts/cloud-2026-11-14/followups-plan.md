@@ -209,3 +209,4 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 - Thu 31 Dec 2026 (sent 24 Dec night): India Currents, European Business Review, Hospitality Upgrade, I-Connect007, OBD Advisor, UpLead (they say up to two months, so follow up only once, mid January), eComEngine, Zentail (their rule: no reply in 10 business days is a pass, so no follow-up), Eco-Business.
 - Fri 1 Jan 2027 (sent 25 Dec runs A and B): MoldMaking Technology, The Story Exchange, Bizmanualz, WebWork, Wiring Harness News, ISE Magazine, Who's Mailing What!
 - Fri 1 Jan 2027 (link-building 25 Dec): Kanakkupillai, CostBench, Press Gazette (Charlotte Tobitt).
+- Fri 1 Jan 2027 (Indian push 25 Dec): Delhi Greens, Recyclekaro, ET Edge Insights, India GCC Wire, Cargo Talk, Autocar Professional, Businesswise, Venture X India.

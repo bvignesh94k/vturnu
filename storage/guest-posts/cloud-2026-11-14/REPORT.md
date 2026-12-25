@@ -7,6 +7,11 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 25 Dec 2026, Indian publications push (owner request)
+- 8 sent to Indian publications (target 15): Delhi Greens and Recyclekaro (Sai Impression); ET Edge Insights and India GCC Wire (Groviya); Cargo Talk and Autocar Professional (FlowEazy, editor queries for active guest columns); Businesswise and Venture X India (vturnu.com).
+- About 185 Indian sites checked. Most failed on paid placement, no printed email, form-only routes, AI bans, bot walls, or because they were already contacted earlier.
+- Day total 25 Dec: 15 new guest-post pitches, 2 bounced pitches resent, 3 link-building emails.
+
 ## 25 Dec 2026, 16:07 outreach run B
 - 1 sent (target 7): MoldMaking Technology for FlowEazy (ERP readiness for mold shops).
 - Two researchers checked about 100 more sites; nothing else passed. HumbleDollar skipped because it needs a genuine first-person money story.
