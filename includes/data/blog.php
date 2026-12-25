@@ -175,7 +175,7 @@ $BLOG = [
     'meta'  => 'Answer Engine Optimization (AEO) makes your brand the answer ChatGPT, Perplexity and Google AI Overviews give. Learn how AEO works and how to start.',
     'h1'    => 'What Is Answer Engine Optimization (AEO)?',
     'lede'  => 'Answer Engine Optimization (AEO) is the practice of structuring your content, data and authority signals so AI assistants, ChatGPT, Perplexity, Gemini and Google AI Overviews, cite your brand as the answer. Here is how it works and why it now sits beside SEO in every serious marketing plan.',
-    'category' => 'AI Search', 'intent' => 'Informational', 'date' => '2026-07-02', 'modified' => '2026-11-20', 'read' => '8 min',
+    'category' => 'AI Search', 'intent' => 'Informational', 'date' => '2026-07-02', 'modified' => '2026-12-25', 'read' => '8 min',
     'sections' => [
         ['Why answers are replacing links', [
             'For twenty years, winning search meant winning a ranking position. That contract is changing: a growing share of queries now end inside an AI-generated answer, with no click at all. Google AI Overviews appear on informational and commercial queries alike, and buyers increasingly start research inside ChatGPT or Perplexity rather than a search box.',
@@ -190,7 +190,7 @@ $BLOG = [
         ]],
         ['AEO and SEO: allies, not rivals', [
             'AEO is not a replacement for SEO, it is built on top of it. Engines retrieve from the same index your rankings live in, so technical health, crawlability and quality content remain the foundation. What changes is the format: content must answer first and elaborate second, structured data must describe the page accurately, and your brand must be verifiable across the web.',
-            'Practically, that means every important page needs an answer box, the questions buyers ask answered in plain text on the page, and a maintained knowledge-graph footprint. FAQPage markup is optional now: Google stopped showing FAQ rich results on 7 May 2026, and its documentation on AI features says there are no additional requirements or special optimizations needed to appear in AI Overviews or AI Mode. Teams that treat these as one program, not two competing budgets, win both surfaces at once.',
+            'Practically, that means every important page needs an answer box, the questions buyers ask answered in plain text on the page, and a maintained knowledge-graph footprint. FAQPage markup is optional now: Google stopped showing FAQ rich results on 7 May 2026, and its guide to generative AI features says structured data is not required for AI Overviews or AI Mode and there is no special markup to add. Teams that treat these as one program, not two competing budgets, win both surfaces at once.',
         ]],
         ['How to start with AEO this quarter', [
             'You do not need to rebuild your site. Start by identifying the twenty questions your buyers actually ask, restructure your best pages to answer them directly, and add complete structured data. Then measure: ask the major engines your money questions monthly, record who gets cited, and read the first-party reports that now exist: the AI Assistant channel in Google Analytics, the generative AI performance report in Search Console and the AI Performance report in Bing Webmaster Tools.',
@@ -205,7 +205,7 @@ $BLOG = [
     'faqs' => [
         ['Is AEO different from SEO?', 'They overlap heavily. SEO earns rankings in classic results; AEO earns citations inside AI-generated answers. The technical foundation is shared, but AEO adds answer-first formatting, entity management and tracking of AI citations.'],
         ['How long does AEO take to show results?', 'Structural changes (answer boxes, schema) can influence citations within weeks because engines retrieve live content. Authority building takes months, like SEO. Most clients see measurable citation share within one quarter.'],
-        ['Can I measure AEO?', 'Yes. Track citation share by asking ChatGPT, Perplexity and Google your key buying questions on a schedule and recording which brands appear. Then add the first-party data that now exists: Google Analytics added an AI Assistant channel for visits from assistants such as ChatGPT and Gemini on 13 May 2026, Search Console\'s generative AI performance report shows impressions in AI Overviews and AI Mode, and Bing Webmaster Tools reports citations in Copilot. We build all of it into monthly reporting.'],
+        ['Can I measure AEO?', 'Yes. Track citation share by asking ChatGPT, Perplexity and Google your key buying questions on a schedule and recording which brands appear. Then add the first-party data that now exists: Google Analytics added an AI Assistant channel for visits from assistants such as ChatGPT and Gemini on 13 May 2026, Search Console\'s generative AI performance report shows impressions and, since 1 December 2026, clicks in AI Overviews and AI Mode, and Bing Webmaster Tools reports citations in Copilot. We build all of it into monthly reporting.'],
     ],
     'cta' => ['See how AI engines present your brand today', 'Get a free AI Visibility Report: we\'ll show you exactly what ChatGPT, Perplexity and Google AI Overviews say when buyers ask about your category.', 'Get My Free AI Report'],
 ],
@@ -268,8 +268,8 @@ $BLOG = [
     'title' => 'How to Rank in Google AI Overviews: A Step-by-Step Playbook',
     'meta'  => 'A practical, step-by-step playbook for earning citations in Google AI Overviews: query research, answer-first formatting, schema, entities and measurement.',
     'h1'    => 'How to Rank in Google AI Overviews',
-    'lede'  => 'To appear in Google AI Overviews, a page must be indexed and eligible to show in Google Search with a snippet. Google says there are no additional requirements or special optimizations. Beyond that, structure pages so an AI can lift your answer directly: lead with a concise response, support it with evidence, and build entity trust. Here is the exact playbook we run for clients, step by step.',
-    'category' => 'AI Search', 'intent' => 'How-to / Tutorial', 'date' => '2026-06-18', 'modified' => '2026-11-20', 'read' => '11 min',
+    'lede'  => 'To appear in Google AI Overviews, a page must be indexed and eligible to show in Google Search with a snippet, on a site that is included in Search generative AI features in Search Console, which is the default. Google says SEO best practices still apply and no special markup is needed. Beyond that, structure pages so an AI can lift your answer directly: lead with a concise response, support it with evidence, and build entity trust. Here is the exact playbook we run for clients, step by step.',
+    'category' => 'AI Search', 'intent' => 'How-to / Tutorial', 'date' => '2026-06-18', 'modified' => '2026-12-25', 'read' => '11 min',
     'sections' => [
         ['Step one: find the queries that trigger Overviews', [
             'Not every search shows an AI Overview. Start by mapping which of your money queries trigger one today, search your top fifty target terms and record where Overviews appear and who is cited. Question-form and comparison queries trigger them most often; brand-navigational queries rarely do.',
@@ -280,13 +280,13 @@ $BLOG = [
             'Pages built as long wind-ups to a conclusion get skipped; the engine cannot find the quotable core.',
         ]],
         ['Step three: add the supporting signals', [], [
-            'Accurate Article and Organization markup that matches the visible text. Google says AI Overviews need no special optimizations, and it stopped showing FAQ rich results on 7 May 2026, so FAQPage markup is now optional',
+            'Accurate Article and Organization markup that matches the visible text. Google says structured data is not required for AI Overviews, and it stopped showing FAQ rich results on 7 May 2026, so FAQPage markup is now optional',
             'Original numbers: engines love citable statistics; publish your own data where possible',
             'Author credentials and about pages: expertise signals feed source selection',
             'Internal links from related content so crawlers understand topical depth',
         ]],
         ['Step four: measure citation share monthly', [
-            'Re-run your target queries every month and log three things: does an Overview appear, are you cited, and who else is. Then open the generative AI performance report in Search Console. Google launched it in June 2026 and made it available to all websites by 31 August 2026. It shows how often your pages appeared in AI Overviews and AI Mode, by page, country, device and date. It shows impressions only: clicks from AI Overviews are counted in the main Performance report, under the Web search type, together with other search clicks. Structural fixes often show within weeks, once Google recrawls the improved page.',
+            'Re-run your target queries every month and log three things: does an Overview appear, are you cited, and who else is. Then open the generative AI performance report in Search Console. Google launched it in June 2026 and made it available to all websites by 31 August 2026. It shows how often your pages appeared in AI Overviews and AI Mode, by page, country, device and date. Since 1 December 2026 it also shows clicks and average CTR. The same clicks are counted in the main Performance report, under the Web search type, so do not add the two. Structural fixes often show within weeks, once Google recrawls the improved page.',
             'Treat losses seriously: when a competitor replaces you, diff their cited page against yours. The gap is usually formatting or freshness, both fixable in a day.',
         ]],
     ],
@@ -300,7 +300,7 @@ $BLOG = [
         ['Do AI Overviews steal traffic?', 'They reduce clicks on purely informational queries but concentrate trust on cited brands. Cited sources capture high-intent clicks and brand recall; invisible brands lose both.'],
         ['Does ranking number one guarantee an Overview citation?', 'No. Overviews frequently cite pages ranking fifth or tenth when their formatting is more quotable. Structure matters as much as position.'],
         ['How is this different from featured snippet optimization?', 'It is the same discipline evolved: snippets took one source, Overviews synthesize several. Answer-first formatting wins both, but Overviews add heavier weight on entity trust and corroboration.'],
-        ['Can I see AI Overview data in Search Console?', 'Partly. Since 31 August 2026 every website has a generative AI performance report in Search Console, showing impressions in AI Overviews and AI Mode by page, country, device and date. It does not show clicks. Clicks are counted in the main Performance report under the Web search type, with other search clicks, and Google Analytics counts these visits as Organic Search, not in its AI Assistant channel.'],
+        ['Can I see AI Overview data in Search Console?', 'Yes. Since 31 August 2026 every website has a generative AI performance report in Search Console, showing impressions in AI Overviews and AI Mode by page, country, device and date. Since 1 December 2026 it also shows clicks and average CTR. It gives no queries or position. Google Analytics counts these visits as Organic Search, not in its AI Assistant channel.'],
     ],
     'cta' => ['Want us to run this playbook for you?', 'Our AI SEO team maps your Overview opportunities, restructures your pages and reports citation share monthly. Start with a free audit of your current AI visibility.', 'Get My Free AI Visibility Audit'],
 ],
@@ -471,7 +471,7 @@ $BLOG = [
     'meta'  => 'The AI search trends reshaping discovery: zero-click answers, conversational research, shopping inside assistants, and what winning brands are doing about each.',
     'h1'    => 'AI Search Trends Marketers Cannot Ignore',
     'lede'  => 'Search behavior is migrating from keywords to conversations, from links to answers, and from browsers to assistants. These are the trends with real budget implications this year, and the concrete response to each.',
-    'category' => 'AI Search', 'intent' => 'Industry Trends', 'date' => '2026-04-22', 'modified' => '2026-11-20', 'read' => '8 min',
+    'category' => 'AI Search', 'intent' => 'Industry Trends', 'date' => '2026-04-22', 'modified' => '2026-12-25', 'read' => '8 min',
     'sections' => [
         ['Zero-click becomes the default for information', [
             'AI Overviews and chat assistants now resolve most purely informational queries without a click. The strategic response is not mourning lost traffic, it is repositioning content: informational pieces become citation assets that buy brand presence inside answers, while click-worthy investment shifts to pages AI cannot substitute: tools, calculators, original data, and genuine bottom-funnel decision content.',
@@ -495,7 +495,7 @@ $BLOG = [
     'faqs' => [
         ['Is classic SEO dead?', 'No: AI engines retrieve from the same indexed web, so crawlability, content quality and links still gate everything. What changed is the output format and the extra signals that decide citations.'],
         ['Which platform should I optimize for first?', 'Google AI Overviews for volume, then ChatGPT and Perplexity for high-intent research. In practice one answer-first content program serves all three; measurement is where they differ.'],
-        ['How do I measure brand visibility in AI answers?', 'Start with systematic prompt sampling: ask each engine your category\'s buying questions monthly, record mentions and citations, and trend share against competitors. Then add the first-party reports that now exist: the AI Assistant channel in Google Analytics for visits, the generative AI performance report in Search Console for impressions in AI Overviews and AI Mode, and the AI Performance report in Bing Webmaster Tools for citations in Copilot. We run this as standard reporting for AI SEO clients.'],
+        ['How do I measure brand visibility in AI answers?', 'Start with systematic prompt sampling: ask each engine your category\'s buying questions monthly, record mentions and citations, and trend share against competitors. Then add the first-party reports that now exist: the AI Assistant channel in Google Analytics for visits, the generative AI performance report in Search Console for impressions and clicks in AI Overviews and AI Mode, and the AI Performance report in Bing Webmaster Tools for citations in Copilot. We run this as standard reporting for AI SEO clients.'],
     ],
     'cta' => ['Get ahead of the shift', 'Our AI Visibility Report shows where your brand stands across ChatGPT, Perplexity and AI Overviews today, and the ninety-day plan to improve it. Free for qualifying businesses.', 'Claim My Free Report'],
 ],

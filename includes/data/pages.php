@@ -136,7 +136,7 @@ $PAGES = [
         'cat' => 'ai', 'parent' => 'ai',
         'faqs' => [
             ['Does blocking GPTBot remove my site from ChatGPT search?', 'OpenAI documents them separately. GPTBot collects content that may be used to train its models, while OAI-SearchBot finds pages for ChatGPT search. Each has its own robots.txt token, so you can block one and allow the other.'],
-            ['Does Google-Extended affect Google Search or AI Overviews?', 'Google says Google-Extended does not affect inclusion in Google Search and is not a ranking signal. AI Overviews and AI Mode link to pages that are indexed in Google Search with a snippet, so they depend on Googlebot and on snippet controls such as nosnippet.'],
+            ['Does Google-Extended affect Google Search or AI Overviews?', 'Google says Google-Extended does not affect inclusion in Google Search and is not a ranking signal. AI Overviews and AI Mode link to pages that are indexed in Google Search with a snippet, so they depend on Googlebot, on snippet controls such as nosnippet and on the Search generative AI control in Search Console, where being included is the default.'],
             ['Do AI crawlers obey robots.txt?', 'The search and training crawlers listed here are documented with robots.txt controls. Several user fetchers are not: OpenAI says robots.txt rules may not apply to ChatGPT-User, Perplexity says Perplexity-User generally ignores them, and Meta and Amazon say their user fetchers may bypass them.'],
             ['My robots.txt allows everything. Why can AI tools still not read my site?', 'Common causes are a firewall or CDN rule that blocks AI crawlers, main content that only appears after JavaScript runs, and noindex or nosnippet tags. This checker shows the last two. Your firewall settings and server logs show the first.'],
             ['Do I need an llms.txt file?', 'No. llms.txt is a proposed convention, not a standard, and robots.txt is the control these companies document. The checker notes whether you have one.'],
@@ -227,7 +227,7 @@ $PAGES = [
             ['What is AEO?', 'Answer engine optimization, or AEO, is the practice of making your content the source AI assistants and search features quote when they answer a question.'],
             ['What is GEO?', 'Generative engine optimization, or GEO, means earning visibility inside AI-generated answers. In practice it overlaps almost entirely with AEO.'],
             ['Can I really influence what ChatGPT says about my brand?', 'You cannot control it, but you can influence it, by making your site readable, your facts consistent and your brand mentioned on sources AI engines trust.'],
-            ['How do you measure AI visibility?', 'We track a set of buyer prompts across AI engines, then add the first-party data that now exists: the AI Assistant channel in Google Analytics for visits, the generative AI report in Search Console for impressions in AI Overviews and AI Mode, and Bing Webmaster Tools for citations in Copilot.'],
+            ['How do you measure AI visibility?', 'We track a set of buyer prompts across AI engines, then add the first-party data that now exists: the AI Assistant channel in Google Analytics for visits, the generative AI report in Search Console for impressions and clicks in AI Overviews and AI Mode, and Bing Webmaster Tools for citations in Copilot.'],
             ['How is this different from SEO?', 'It builds on SEO, then puts more weight on direct answers, entity clarity and independent corroboration.'],
             ['How long does it take?', 'Technical and entity fixes can show within weeks. Building trusted third-party mentions takes months.'],
         ],
@@ -334,21 +334,22 @@ $PAGES = [
         'h1'    => 'Growth Playbooks & Insights',
         'lede'  => 'The same thinking our clients pay for, published free. SEO, AI search, paid media, content and conversion, without the fluff.',
     ],
-    /* Google search updates, explained. The list fills from $UPDATES below and
-       from the admin panel (Search Updates). */
+    /* Google and AI platform search updates, explained. The list fills from
+       $UPDATES below and from the admin panel (Search Updates). */
     'updates' => [
         'template' => 'update-list',
         'title' => 'Google Search Updates Explained: Core, Spam & AI Changes',
-        'meta'  => 'Google search updates explained in plain words: what Google announced, when each update started and finished, and what to check on your site next.',
-        'h1'    => 'Google search updates, explained in plain words',
+        'meta'  => 'Google and AI search updates in plain words: what was announced, when each change started and finished, and what to check on your site next.',
+        'h1'    => 'Google and AI search updates, explained in plain words',
         'crumb' => 'Search Updates',
-        'lede'  => 'When Google changes how search works, we explain it here: what was announced, when it started and finished, what it can mean for your traffic and what to check next. Every fact comes with its source.',
+        'lede'  => 'When Google changes how search works, or an AI platform changes how sites are crawled, cited or measured, we explain it here: what was announced, when it takes effect, what it can mean for your traffic and what to check next. Every fact comes with its source.',
         'date'  => '2026-11-12',
         'faqs'  => [
             ['What is a Google core update?', 'A core update is a broad change to the systems Google uses to rank search results. Google releases several a year. Core updates do not target specific sites, and they are not penalties.'],
             ['How often does Google release core updates?', 'Google\'s Search Status Dashboard lists three core updates in 2025 (March, June and December) and four in 2026 so far (March, May, November and December). A January 2027 core update has also been pre-announced. Google also makes smaller core updates that it does not announce.'],
-            ['Where does the information on these pages come from?', 'Dates, durations and statements come from Google\'s Search Status Dashboard and Google Search Central documentation, linked in each update. Where we cite news coverage, we name the publication.'],
-            ['Will you cover future updates?', 'Yes. We add each confirmed Google update that can affect traffic, and we update a page when Google confirms its rollout is complete.'],
+            ['Where does the information on these pages come from?', 'Dates, durations and statements about Google come from Google\'s Search Status Dashboard and Google Search Central documentation, linked in each update. Changes at AI platforms come from that company\'s own announcement or documentation. Where we cite news coverage, we name the publication.'],
+            ['Do you cover AI platforms as well as Google?', 'Yes, since December 2026. We log official changes from OpenAI, Microsoft, Anthropic and Perplexity that affect crawling, citations, measurement or advertising, in a dated change log with a link to each source.'],
+            ['Will you cover future updates?', 'Yes. We add each confirmed Google update that can affect traffic, and official AI platform changes that affect how sites are crawled, cited or measured. We update a page when Google confirms a rollout is complete.'],
         ],
     ],
     'ebooks' => [

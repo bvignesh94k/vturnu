@@ -13,7 +13,7 @@ return [
     'faqs' => [
         ['What is the difference between SEO and AEO?', 'SEO earns rankings in a results page. AEO, answer engine optimization, earns a place inside the answer itself. They share foundations such as crawlability and quality content, but AEO puts more weight on direct answers, clear entities and independent corroboration.'],
         ['Which AI engines does this cover?', 'ChatGPT, Perplexity, Gemini, Copilot and Google AI Overviews. The retrieval logic is similar across them, so the same core work carries over.'],
-        ['Can AI citations be measured?', 'Yes. Build a list of the prompts your buyers use, run them on a schedule across each engine, and record whether you are named. Bing Webmaster Tools also reports citations in Copilot, and the generative AI report in Search Console shows impressions in AI Overviews and AI Mode.'],
+        ['Can AI citations be measured?', 'Yes. Build a list of the prompts your buyers use, run them on a schedule across each engine, and record whether you are named. Bing Webmaster Tools also reports citations in Copilot, and the generative AI report in Search Console shows impressions and clicks in AI Overviews and AI Mode.'],
         ['How long until AI visibility improves?', 'Technical and entity fixes can show within weeks, as engines refresh sources. Earning independent corroboration takes longer, usually months.'],
         ['Is this beginner-friendly?', 'Yes. Concepts are explained from zero, and the systems are the same ones we run for clients.'],
     ],

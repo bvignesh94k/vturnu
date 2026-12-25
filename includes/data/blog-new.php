@@ -248,7 +248,7 @@ return [
     'meta'  => 'AI-first or data-first marketing? See how each affects B2B pipeline, what breaks without reliable data, and a 90-day plan to connect both to revenue.',
     'h1'    => 'AI-First vs. Data-First Marketing: What Drives B2B Growth?',
     'lede'  => 'AI-first marketing makes AI the default way work gets done. Data-first marketing makes reliable evidence the default way decisions get made. For B2B growth they are a sequence, not a choice: fix the data behind one revenue decision, apply AI to that decision, keep people accountable for the output, and measure the result in qualified pipeline.',
-    'category' => 'Strategy', 'intent' => 'Comparison', 'date' => '2026-11-02', 'read' => '13 min',
+    'category' => 'Strategy', 'intent' => 'Comparison', 'date' => '2026-11-02', 'modified' => '2026-12-25', 'read' => '13 min',
     'sections' => [],
     'takeaways' => [],
     'faqs' => [
