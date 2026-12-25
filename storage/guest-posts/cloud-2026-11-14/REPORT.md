@@ -7,6 +7,10 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+## 25 Dec 2026, Indian editor queries (owner approved)
+- 9 queries to Indian publications that run outside opinion pieces but have no written contributor policy: The Hindu BusinessLine and Millennium Post (FlowEazy), The New Indian Express and Free Press Journal (vturnu.com), Telangana Today and Fortune India (Groviya), The Pioneer and FNB News (Sai Impression), Deccan Chronicle (Pemotech).
+- Indian total today: 17 (8 guest-post pitches plus 9 editor queries). Day total 25 Dec: 24 new pitches and queries.
+
 ## 25 Dec 2026, Indian publications push (owner request)
 - 8 sent to Indian publications (target 15): Delhi Greens and Recyclekaro (Sai Impression); ET Edge Insights and India GCC Wire (Groviya); Cargo Talk and Autocar Professional (FlowEazy, editor queries for active guest columns); Businesswise and Venture X India (vturnu.com).
 - About 185 Indian sites checked. Most failed on paid placement, no printed email, form-only routes, AI bans, bot walls, or because they were already contacted earlier.
