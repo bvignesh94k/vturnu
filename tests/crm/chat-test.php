@@ -321,7 +321,9 @@ check('the prompt says Vee is an AI assistant', str_contains($prompt, 'AI assist
 check('the prompt tells Vee to pass guest posts to the team', str_contains($prompt, 'guest_post'));
 check('the prompt forbids inventing prices', str_contains(strtolower($prompt), 'invent') && str_contains($prompt, 'price'));
 
+$GLOBALS['FAKE_DB']->log = [];
 $cfg = chat_widget_config('', ['template' => 'home']);
+check('a public page prints the widget without touching the database', $GLOBALS['FAKE_DB']->log === []);
 check('the widget always carries the AI assistant label', $cfg['label'] === 'AI assistant' && $cfg['name'] === 'Vee');
 check('the home greeting invites a question', str_contains($cfg['greeting'], "I'm Vee"));
 $svcCfg = chat_widget_config('seo-services', ['template' => 'service', 'h1' => 'Search Engine Optimization Services']);

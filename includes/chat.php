@@ -96,6 +96,29 @@ function chat_settings(bool $fresh = false): array
     return $cache = chat_clean_settings(array_merge(chat_setting_defaults(), array_intersect_key($saved, chat_setting_defaults())));
 }
 
+/**
+ * The same settings for the public pages, read without opening a database
+ * connection.
+ *
+ * chat_settings() above runs a query. When the widget called it, every public
+ * page view (crawlers included) woke the database, so it could never sleep and
+ * kept spending its monthly compute allowance. That is the likely cause of the
+ * December 2026 outage, when enquiries stopped being saved, and it is the same
+ * pattern that caused the October one (see content_overrides_all() in
+ * includes/data/pages.php). The settings now travel in the same CDN-cached
+ * document. A change made in the admin reaches the public pages within about
+ * an hour. Replying still uses chat_settings(), so switching the AI off takes
+ * effect at once.
+ *
+ * Never call db() from anything a public page prints.
+ */
+function chat_public_settings(): array
+{
+    $saved = function_exists('content_overrides_all') ? (content_overrides_all()['_settings']['chat'] ?? []) : [];
+    $saved = is_array($saved) ? $saved : [];
+    return chat_clean_settings(array_merge(chat_setting_defaults(), array_intersect_key($saved, chat_setting_defaults())));
+}
+
 function chat_clean_settings(array $s): array
 {
     $d = chat_setting_defaults();
@@ -1482,7 +1505,7 @@ function chat_widget_config(string $slug, array $page): array
     $kind = chat_page_kind($slug, $page);
     $topic = $kind === 'service' ? chat_kb_topic($slug, $page) : '';
     $line = (string) (($p['lines'][$kind] ?? null) ?? $p['lines']['default']);
-    $settings = chat_settings();
+    $settings = chat_public_settings();
     $teaser = (string) ($p['teasers'][$kind] ?? '');
     return [
         'api' => '/' . CHAT_ROUTE . '/',

@@ -58,6 +58,13 @@ if ($slug === 'content-overrides.json') {
         foreach ($rows as $r) {
             $out['rows'][$r['content_type']][$r['slug']] = json_decode($r['data'], true);
         }
+        /* The live chat's saved settings travel in the same document, because
+           the widget is printed into every public page. See
+           chat_public_settings() in includes/chat.php. */
+        $chat = db()->query("SELECT value FROM crm_settings WHERE key = 'chat'")->fetch();
+        if ($chat) {
+            $out['rows']['_settings']['chat'] = json_decode((string) $chat['value'], true) ?: [];
+        }
         header('Cache-Control: public, s-maxage=3600, stale-while-revalidate=86400');
         echo json_encode($out, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
     } catch (Throwable $e) {
