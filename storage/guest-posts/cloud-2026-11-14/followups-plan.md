@@ -215,3 +215,4 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 - Sat 2 Jan 2027 (second batch of listicle requests, 26 Dec): SEO Sandwitch, TrafficVitals, BloggersIdeas, XSquareSEO, KalaGrafix, RankUp Digitals, InamX, Surendar, Socials by Bhavna, ZeroAdo, Gramosoft, OSKI, NinjaPromo, AWISEE, Position Digital, Stratabeat, MADX, Marketing LTB, Blackthorn Vision, OneLittleWeb.
 - Sat 2 Jan 2027 (third batch, 26 Dec): Orange Owl, Modern Inbound, DerivateX, Biz Emporia, TechDevs, Rankex Digital, Cruzen Digital, upGrowth, RepIndia, Wildnet, WebVistaar, ROI Minds, AppLabx.
 - Sun 27 Dec 2026, 11:07 India time (owner approved): send the reserve listicle requests (about 12), check replies to the 26 Dec requests first. Scheduled task trig_01KFVxmZtL3vcQuBQ2V9iaSu.
+- Sun 3 Jan 2027: one follow-up to MADX (partners@madx.digital) and a check for Modern Inbound's link-back choice and Venture X India's bio-link answer.

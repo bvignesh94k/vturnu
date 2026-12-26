@@ -89,5 +89,15 @@
 - India-wide reserves: SEO Discovery (ceo@seodiscovery.com, sells links), SocioLabs (nayan@sociolabs.in, sales-labelled), Content Whale (business@content-whale.com), UnFoldMart (connect@unfoldmart.com), Envigo, Digitalryze, Amura Tech, Writerzden, Excelebiz, Ranksense AI (contact pages not read yet)
 - Gleam Studio, Comet Lab, KLYX (AI automation lists, addresses from article footers, not yet confirmed on contact pages)
 
+## Replies received and answers sent (26 Dec 2026, evening)
+- **Modern Inbound (rish@moderninbound.com, cc operations@):** quoted paid placements (USD 250 single, 450 for two, 500 for three, 1250 for ten, 2000 for twenty; number one spot 20 percent extra). Declined payment. Replied (owner instruction, 26 Dec) offering a link back from any one of the five sites, with VTurnU-link-back-sites.docx attached. Awaiting their choice. If they pick a site, record it in return-links-to-place.md and alert the owner.
+- **AppLabx:** "No thanks". Closed, no reply needed.
+- **Cruzen Digital:** automatic ticket reply (CRZ-1973) asking for a registered address. Closed as no real reply.
+- **MADX:** first request to hello@madx.digital bounced. Re-sent to partners@madx.digital (printed on its contact page) the same day.
+- **Venture X India (guest post, not a listicle):** accepted the topic as a free article with conditions (no links, no company name in the bio). Asked politely whether a plain nofollow bio link to vturnu.com is possible. If they say no, step aside.
+
+## Standing reply when a publisher quotes a price (owner instruction, 26 Dec 2026)
+Never pay and never negotiate a fee. Decline the fee in one line and offer a link back from any one of the five sites (vturnu.com, floweazy.com, saiimpression.com, groviya.com, firstchoiceautopart.com; never pemotech.in). Attach VTurnU-link-back-sites.docx (base64 in VTurnU-link-back-sites.docx.b64.txt, 2168 characters, paste it as the attachment content). Use the same terms as the ABC rules: the partner sends URL and anchor, we place it within 3 days as one small edit to an existing sentence, never in the first 3 paragraphs, and they add our listing once ours is live. Record any acceptance in return-links-to-place.md and alert the owner.
+
 ## Listed (confirmed live, with position)
 (none yet)

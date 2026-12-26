@@ -58,3 +58,6 @@ The owner allows three-way (ABC) exchanges only, never same-site reciprocal and 
 
 ## Return links in ABC exchanges (owner update, 19 Dec 2026)
 The owner places return links himself within 3 days of a partner's request. Offers promise only a one-line minimal change (the link added to one existing sentence), never new paragraphs or other edits, and never a link in the first 3 paragraphs. Every agreed deal is flagged to the owner in the same run.
+
+## Price quotes from publishers (owner update, 26 Dec 2026)
+When a publisher replies with a price for a listing or placement, do not pay and do not negotiate. Decline the fee in one line, offer a link back from any one of the five sites (vturnu.com, floweazy.com, saiimpression.com, groviya.com, firstchoiceautopart.com; never pemotech.in) and attach VTurnU-link-back-sites.docx (base64 in VTurnU-link-back-sites.docx.b64.txt). Same placement terms as the ABC rules. Record any acceptance in return-links-to-place.md and alert the owner.
