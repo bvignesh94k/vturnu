@@ -211,3 +211,4 @@ Reply check first. Then close, with a one-line note in tracker-rows.csv and _do-
 - Fri 1 Jan 2027 (link-building 25 Dec): Kanakkupillai, CostBench, Press Gazette (Charlotte Tobitt).
 - Fri 1 Jan 2027 (Indian push 25 Dec): Delhi Greens, Recyclekaro, ET Edge Insights, India GCC Wire, Cargo Talk, Autocar Professional, Businesswise, Venture X India.
 - Fri 1 Jan 2027 (Indian editor queries 25 Dec): BusinessLine, New Indian Express, Telangana Today, The Pioneer, Free Press Journal, Millennium Post, Deccan Chronicle, Fortune India, FNB News.
+- Sat 2 Jan 2027 (listicle requests of 26 Dec): one follow-up each to Tectra, SERP WIZARD, Relgrow, Digital BizStar, Traffic Tail, Pioneer Ecorp, Photowant, SEO Sadhu, Fruitbowl, NaviGo, Sorav Jain, Kaashiv, Codos, 7k Network, Notion Graffiti, Hexagon Digital. See listicle-outreach-2026-12-26.md.
