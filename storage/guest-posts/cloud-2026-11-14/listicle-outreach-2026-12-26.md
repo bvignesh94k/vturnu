@@ -53,6 +53,19 @@
 | 2026-12-26 | Marketing LTB | 10 Best SEO Agencies in 2026, https://marketingltb.com/blog/agency/best-seo-agencies/ | 31 May 2026 | info@marketingltb.com (/contact) | US-only list, email says so. Independent publisher. |
 | 2026-12-26 | Blackthorn Vision | Top 10 SEO Companies in the USA, https://blackthorn-vision.com/blog/top-10-seo-companies-in-the-usa/ | 11 Jun 2026 | hello@blackthorn-vision.com (/contact-us) | Owner's "SEO providers in USA" example. Low odds, US-only. |
 | 2026-12-26 | OneLittleWeb | Top 50 Digital Marketing Agencies in 2026 - Ranked, https://onelittleweb.com/top-agencies/top-digital-marketing-agencies/ | meta 16 Nov 2026 | hello@onelittleweb.com (printed on the list page) | Data-driven ranking; asked what data they need. |
+| 2026-12-26 | Orange Owl Marketing | Top B2B SEO Agencies in India, https://orangeowl.marketing/seo/top-b2b-seo-agencies ; B2B Lead Generation Agencies list | 23 Dec 2026 | growth@orangeowl.marketing (/contact) | Best B2B fit. Two lists, one email. Author Vivek Goel. |
+| 2026-12-26 | Modern Inbound | B2B lead generation Agencies in India to Compare, https://moderninbound.com/blog/best-b2b-lead-generation-agencies-in-india ; Best lead generation agencies in India | 16 Dec 2026, 3 Dec 2026 | rish@moderninbound.com (/contact) | Neutral (does not list itself), alphabetical, no top 3. |
+| 2026-12-26 | DerivateX | 9 Best AI SEO Agencies in India for B2B SaaS, https://derivatex.agency/blog/best-ai-seo-agencies-india-b2b-saas/ | 14 Nov 2026 | hello@derivatex.agency (/contact) | Rubric wants published AI-search results from a named client, which we cannot cite, so email asks what they would look for. |
+| 2026-12-26 | Biz Emporia | Top 10 B2B Digital Marketing Agencies in India 2026, https://bizemporia.in/top-10-b2b-digital-marketing-agencies-in-india-2026/ | 14 Aug 2026 | info@bizemporia.in (/contact) | B2B fit. |
+| 2026-12-26 | TechDevs | Best SEO Agencies in India (2026): 7 Compared, https://www.techdevs.in/best/seo-agencies-india | 28 Nov 2026 | prithvi@techdevs.in (/about) | Author's own address. |
+| 2026-12-26 | Rankex Digital | Top SEO Companies in India in 2026: 11 Agencies Compared, https://rankexdigital.com/top-seo-companies-in-india/ | 22 Nov 2026 | info@rankexdigital.com (/contact-us/) | Ranked, publisher 3rd. |
+| 2026-12-26 | Cruzen Digital | Top 10 Best SEO Companies in India in 2026, https://cruzendigital.com/blog/best-seo-companies-in-india | 20 Dec 2026 | info@cruzendigital.com (/contact) | Ranked. |
+| 2026-12-26 | upGrowth | Best SEO Agencies in India; Digital Marketing Agencies India 2026 Ranked, https://upgrowth.in/best-seo-agencies-india/ | Dec 2026 | contact@upgrowth.in (/contact-us/) | Says no pay-for-placement. Two lists, one email. |
+| 2026-12-26 | RepIndia | Best AI SEO Companies in India: Top 5, https://www.repindia.com/?p=8031 | 3 Jun 2026 | info@repindia.com (/contact-us/) | AI SEO angle. |
+| 2026-12-26 | Wildnet Technologies | Top 10 SEO Companies in India, https://www.wildnettechnologies.com/blogs/top-10-seo-companies-in-india | 29 Jul 2025 (meta Sep 2026) | info@wildnettechnologies.com (/contact-us) | Near the 18-month limit. Sells guest-post and link services, so a paid reply is possible. Email says withdraw if a fee. |
+| 2026-12-26 | WebVistaar | Top 8 Marketing Agencies for SaaS and IT Companies in India, https://webvistaar.com/blog/top-marketing-agencies-saas-it-india | 15 Dec 2026 | contact@webvistaar.com (/contact) | No SaaS experience claimed; asked if B2B tech is in scope. |
+| 2026-12-26 | ROI Minds | Top 10 Digital Marketing Agencies in India (2026), https://roiminds.com/top-digital-marketing-agencies-in-india/ | meta Jul 2026 | info@roiminds.com (footer) | Did not use sales@. |
+| 2026-12-26 | AppLabx (Singapore) | Top 10 Highly-Rated GEO Agencies in India in 2026, https://blog.applabx.com/top-10-highly-rated-geo-agencies-in-india-in-2026 | meta Oct 2026 | hello@applabx.com (/contact-us) | Ratings-based, email says ignore if we do not meet them. |
 
 ## FORM-ONLY or LinkedIn-only targets (for the owner)
 - Weboin Chennai lists (Weboin #1, 15 entries, dated 20 Dec 2026): https://weboin.com/top-seo-digital-marketing-agencies-chennai-2026/ and https://weboin.com/top-12-best-digital-marketing-agencies-in-chennai/ . Contact page https://weboin.com/contact-us/ prints only sales@weboin.com and hr.weboin@gmail.com. Editorial policy says rankings are not paid. Needs a form, or an author LinkedIn the owner can find.
@@ -60,6 +73,10 @@
 - HeyHems, Top 10 Digital Marketing Experts in Tamil Nadu (2026 Guide), https://heyhems.com/top-10-digital-marketing-experts-in-tamil-nadu-2026/ : form and WhatsApp only.
 - Unproposed (Bhavik Sarkhedi), Best SEO Experts and Consultants in India, https://unproposed.com/seo-experts-consultants-in-india/ : no email; author LinkedIn https://www.linkedin.com/in/bhaviksarkhedi
 - Clicks Geek white label SEO list (form only), Web Tonic B2B content and small business lists (form only).
+- Modern Marketing Partners (Asia SEO list, CAPTCHA form), Pepper Content (GEO agencies India, form, company LinkedIn https://www.linkedin.com/company/pepperinc), Stackmatix (GEO India, form).
+
+## Already contacted earlier, not re-sent
+- Zyppy List (list@zyppy.com), written to on 7 Nov and 8 Dec 2026 about a free profile, no reply. Not re-sent.
 
 ## Reserves, not yet sent (pass, weaker)
 - Orange Digital Marketing, Top 25 Best Digital Marketing Agencies in Chennai, info@orangedigitalmarketing.in
@@ -69,6 +86,7 @@
 - Blufig, B2B marketing agencies in India list (modified 7 Sep 2026), connect@blufig.digital (printed on /contact). List URL still to be found.
 - Nico Digital B2B lead generation companies India (aditya@nicodigital.com), Vervali Chennai web development (contact@vervali.com), Battersea Web Expert Top 20 Digital Marketing Influencers in India (contact@batterseawebexpert.com), NinjaPromo US SEO and small business lists, The Marketing Agency white label lists (only if we offer white label)
 - Skipped as poor fit: CommerceShop manufacturing SEO (no manufacturing claim), RZLT UK-only, PW Digital small business, Uvik enterprise AI, Hack'celeration white label (sells sponsored places, no date)
+- India-wide reserves: SEO Discovery (ceo@seodiscovery.com, sells links), SocioLabs (nayan@sociolabs.in, sales-labelled), Content Whale (business@content-whale.com), UnFoldMart (connect@unfoldmart.com), Envigo, Digitalryze, Amura Tech, Writerzden, Excelebiz, Ranksense AI (contact pages not read yet)
 - Gleam Studio, Comet Lab, KLYX (AI automation lists, addresses from article footers, not yet confirmed on contact pages)
 
 ## Listed (confirmed live, with position)
