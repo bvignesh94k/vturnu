@@ -15,6 +15,52 @@
 
 return [
 
+/* December 2026: explainer for the free audit tool, built from its own
+   code (includes/audit.php) so every check named here is real. */
+'what-the-free-seo-audit-checks' => [
+    'rich'  => 'what-the-free-seo-audit-checks',
+    'title' => 'What Our Free SEO Audit Actually Checks',
+    'meta'  => 'Every check our free SEO audit runs, grouped by indexability, on-page SEO and AI search readiness, with why each one matters and how the score is built.',
+    'h1'    => 'What the Free SEO Audit Actually Checks',
+    'lede'  => 'Our free SEO audit runs about twenty checks in seconds: indexability and speed (HTTP status, HTTPS, indexability, canonical, robots.txt, sitemap, response time), on-page SEO (title, meta description, headings, content depth, alt text, mobile viewport), and AI search readiness (structured data, an Organization entity, whether robots.txt blocks ChatGPT, Claude, Perplexity or Google AI crawlers, llms.txt as a note only, and social sharing tags). Passes count in full, warnings at half weight, fails at zero, giving a percentage and a grade.',
+    'kicker' => 'How our tools work',
+    'category' => 'AI Search', 'intent' => 'Explainer', 'date' => '2026-12-21', 'read' => '6 min',
+    'service' => ['/ai-seo/', 'AI SEO services'],
+    'sections' => [],
+    'takeaways' => [],
+    'faqs' => [
+        ['Is the free SEO audit really free?', 'Yes. It runs instantly with no charge and no sales call required.'],
+        ['What does the audit check?', 'About twenty checks across three groups: indexability and speed, on-page SEO, and AI search readiness, including whether ChatGPT, Claude and Perplexity can read the site.'],
+        ['Does the audit check the whole website?', 'It reads what the homepage serves right now, so it is a reliable snapshot of that page, not a full-site crawl.'],
+        ['Does having an llms.txt file improve the score?', 'No. llms.txt is a proposed convention, not a standard, so the audit notes it but never scores it.'],
+        ['Why does the audit check robots.txt for AI crawlers specifically?', 'A single disallow line against GPTBot, ClaudeBot or PerplexityBot blocks that assistant from citing the site at all, and it is one of the most common AI visibility mistakes the audit finds.'],
+    ],
+    'cta' => ['Run the Audit, Then Talk It Through', 'The report is free and instant. If anything in it needs explaining, send it to us and we will walk through what to fix first.', 'Run My Free Audit'],
+],
+
+/* December 2026: buyer-decision comparison page. Distinct from the
+   existing seo-vs-aeo-vs-geo explainer: that post defines the terms,
+   this one helps a buyer choose between two kinds of agency to hire. */
+'ai-seo-agency-vs-traditional-seo-agency' => [
+    'rich'  => 'ai-seo-agency-vs-traditional-seo-agency',
+    'title' => 'AI SEO Agency vs Traditional SEO Agency: What\'s Different',
+    'meta'  => 'AI SEO agencies and traditional SEO agencies optimise for different surfaces. See the real differences in a table, five questions to ask, and when you need both.',
+    'h1'    => 'AI SEO Agency vs Traditional SEO Agency: What Actually Differs',
+    'lede'  => 'A traditional SEO agency optimises a page to rank in search results. An AI SEO agency optimises the same page to rank and to be the sentence an assistant quotes or repeats. Most B2B buyers need both done by one team, since AI answers draw on the same ranking systems as regular search, per Google\'s own guidance. Five questions to ask any agency before you choose: can they show a page changed specifically for AI retrieval, how they measure citations separately from clicks, whether one fact sheet governs every page and listing, what schema they add and why, and what happens to existing rankings during the change.',
+    'kicker' => 'Choosing an agency',
+    'category' => 'AI Search', 'intent' => 'Comparison', 'date' => '2026-12-19', 'read' => '7 min',
+    'service' => ['/ai-seo/', 'AI SEO services'],
+    'sections' => [],
+    'takeaways' => [],
+    'faqs' => [
+        ['Is AI SEO different from regular SEO?', 'They share the same foundations, crawlability, structured data, authority, but AI SEO adds answer-first page structure, explicit entity consistency and separate measurement of AI citations, because an assistant may quote one sentence out of context rather than send a visitor to the page.'],
+        ['Do I need a separate agency for AI search?', 'Usually not. Running SEO and AI search as one programme on the same pages is more consistent and cheaper than splitting the work, since the two audiences overlap and inconsistent facts across two efforts hurt both.'],
+        ['What should I ask an agency that claims to do AI SEO?', 'Ask for one page they restructured specifically for AI retrieval, how they measure citations apart from clicks, and what schema they added and why, rather than taking "we do AI SEO too" on faith.'],
+        ['Does optimising for AI answers hurt normal search rankings?', 'Not when done well: answer-first structure and clear entities tend to help both surfaces, because Google\'s AI features draw on the same ranking systems as standard search results.'],
+    ],
+    'cta' => ['Evaluating Agencies for AI Search?', 'Tell us the pages you already have. We will show you which already read as answers and which need restructuring.', 'Get My AI SEO Audit'],
+],
+
 /* December 2026: the statistics page. Only figures already published on
    vturnu.com, re-checked on the live pages on 17 Dec 2026. Built to be
    quoted by writers and AI systems; superseded figures get replaced. */

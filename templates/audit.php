@@ -61,7 +61,7 @@ $labels = [
                 <div><strong>On-page SEO</strong><span>Title and description length, H1 structure, content depth, image alt text, mobile viewport</span></div>
                 <div><strong>AI search readiness</strong><span>Schema markup, Organization data, and whether ChatGPT, Claude, Perplexity or Google AI are blocked</span></div>
             </div>
-            <p class="audit-also">Need a crawler-by-crawler answer for one page? Try the free <a href="/ai-crawler-checker/">AI Crawler Checker</a>.</p>
+            <p class="audit-also">Need a crawler-by-crawler answer for one page? Try the free <a href="/ai-crawler-checker/">AI Crawler Checker</a>. Want the full list with why each check matters? Read <a href="/blog/what-the-free-seo-audit-checks/">what the audit actually checks</a>.</p>
         </div>
 
         <?php /* Shown before the audit runs too, because a share of visitors

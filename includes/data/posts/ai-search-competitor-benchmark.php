@@ -224,7 +224,7 @@ TXT, 'Arithmetic'); ?>
 'closing' => static function (): void { ?>
 <h2 id="final-thoughts">Read It Like the Small Survey It Is</h2>
 <p>A competitor benchmark in AI search is a small survey, and it should be read like one. The sample size comes first, the gap second and the conclusion last.</p>
-<p>Most of the value is in the second sheet. Knowing that a rival is named more often changes nothing by itself. Knowing which directories, reviews and articles sit beside their name gives you a list of work to do.</p>
+<p>Most of the value is in the second sheet. Knowing that a rival is named more often changes nothing by itself. Knowing which directories, reviews and articles sit beside their name gives you a list of work to do. We tested that work directly: see <a href="/blog/business-directory-test-98-sites/">what 98 business directories actually gave one B2B brand</a>.</p>
 
 <?php px_cta_main([
     'h' => 'See Who AI Assistants Name Instead of You',

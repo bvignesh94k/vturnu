@@ -362,7 +362,7 @@ return [
             'Bing Webmaster Tools now reports citations in Copilot and Bing AI answers, which gives you real first-party data. For one of our clients, a US used auto parts seller, it showed 10.7K citations in a single report.',
         ]],
         ['Where should the budget go?', [
-            'If your SEO foundations are weak, fix those first, because everything else depends on them. If they are sound, move part of your content budget to answer-first pages and part to earning mentions on trusted sites. Treat AI visibility as an extension of search, not as a separate line of work.',
+            'If your SEO foundations are weak, fix those first, because everything else depends on them. If they are sound, move part of your content budget to answer-first pages and part to earning mentions on trusted sites. Treat AI visibility as an extension of search, not as a separate line of work. If you are choosing who does this work, see <a href="/blog/ai-seo-agency-vs-traditional-seo-agency/">AI SEO agency vs traditional SEO agency</a>: what actually differs and the questions to ask before you hire.',
         ]],
     ],
     'takeaways' => [
