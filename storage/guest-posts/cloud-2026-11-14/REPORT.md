@@ -7,6 +7,60 @@ Two finished articles and four pitches. Full list in pitches-2026-12-19.md.
 
 # Update: Sat 19 Dec 2026 morning run (10:07 India time)
 
+# 7-day summary, 19 to 25 Dec 2026 (written Sat 26 Dec, 10:07 India time)
+
+## ABC link exchanges
+- Offers sent during the week: 6. Agreed: 0. return-links-to-place.md has no rows, so there are no return links to place, none open and none overdue. No partner link to us exists from an exchange.
+
+## Headline
+- New live article: Cybersecurity Insiders, 23 Dec, FlowEazy byline: https://www.cybersecurity-insiders.com/who-gave-the-bot-your-erp-login-five-access-checks-for-ai-automations/ (links to floweazy.com and https://vturnu.com/ , rel="noopener", so followed).
+- New approval: ASCM accepted the FlowEazy inventory accuracy article (live in about 2 to 3 months). ASCM does not link to company websites, so it will be a byline only.
+- The target of 10 new live articles in the week was not met: 1 went live and 1 was accepted.
+
+## Live links check (26 Dec)
+All campaign articles still carry their vturnu.com links:
+- GrowthFolks: https://growthfolks.io/business/how-to-improve-b2b-landing-page-with-low-traffic/ (1 link, no rel, followed)
+- SME Today: https://www.smetoday.co.uk/marketing/five-free-checks-that-tell-a-uk-small-business-whether-ai-assistants-can-find-it/ (3 links, followed)
+- Cybersecurity Insiders (vturnu.com): https://www.cybersecurity-insiders.com/subscription-bombing-the-sign-up-form-attack-security-teams-leave-to-marketing/ (3 links, followed)
+- Cybersecurity Insiders (FlowEazy): link above (vturnu.com link rel="noopener", followed)
+- MSDynamicsWorld: https://msdynamicsworld.com/story/first-thing-i-look-microsoft-dynamics-365-case-study blocks automated checks (403), so it could not be confirmed this week.
+
+## Guest pitches sent, 19 to 25 Dec (about 68 sends, plus 9 Indian editor queries on 25 Dec counted inside)
+- vturnu.com: about 22
+- floweazy.com: about 18
+- groviya.com: about 11
+- saiimpression.com: about 9
+- firstchoiceautopart.com: about 5
+- pemotech.in: about 4
+- 25 Dec alone: 24 new pitches and editor queries, 17 of them to Indian publications (owner request), including The Hindu BusinessLine, The New Indian Express, Fortune India, Telangana Today, The Pioneer, Free Press Journal, Millennium Post, Deccan Chronicle and FNB News.
+
+## Link-building emails, 19 to 25 Dec (29 logged)
+- AI crawler study pitches: 7 (vturnu.com)
+- Podcast guest pitches: 4 (vturnu.com)
+- Link insertion requests: 15 (vturnu.com 3, Sai Impression 4, Firstchoice 1, FlowEazy 3, Groviya 4), 6 of them with an ABC exchange offer
+- Broken link emails: 3 (Firstchoice 2, Groviya 1)
+- Listicle inclusion: 2 (vturnu.com 1, Firstchoice 1)
+- Unlinked mentions and resource lists: none qualified all week
+- Links won so far: 0 confirmed.
+
+## Replies, bounces and closures
+- Replies: GrowthFolks (calendar full to spring), ASCM (accepted; no company links), Simple + Smart SEO podcast (paid episode only, declined), work-management.org (paid only, closed), HealthManagement.org (guest post carries a fee, declined and closed), Cybersecurity Insiders (published). Many auto-replies: editors away until early January (Press Gazette back 4 Jan, ASCM back 12 Jan).
+- Bounces: Franchise Direct and BeautyMatter resent to other printed addresses on 25 Dec; The Food Institute, TechEarl and Mad Robot closed (no other address).
+- Podcast replies needing your confirmation: none.
+
+## Domain Rating (Ahrefs free), 19 Dec to 26 Dec
+- vturnu.com 22 to 22; saiimpression.com 16 to 16; firstchoiceautopart.com 14 to 14; floweazy.com 13 to 14 (+1); groviya.com 11 to 11; pemotech.in 0 to 0.
+
+## Needs you
+- Inbox items left unanswered: a website enquiry flagged likely junk with the "NOT SAVED TO THE ADMIN PANEL" database warning (the contact form database is failing), a Graphic Designer job application, and a Search Console note that page indexing fixes on firstchoiceautopart.com were validated.
+- Sites that require the author's own writing are listed in owner-to-write.md (Rezolve.ai for a Groviya ServiceNow lead).
+
+## Scheduled next
+- Mon 28 Dec: close-out of the 7 Dec pitches.
+- Thu 31 Dec and Fri 1 Jan: follow-ups to this week's pitches (followups-plan.md).
+- Mon 18 Jan: Sales & Marketing Management check.
+- The daily away-week runs end today.
+
 ## 25 Dec 2026, Indian editor queries (owner approved)
 - 9 queries to Indian publications that run outside opinion pieces but have no written contributor policy: The Hindu BusinessLine and Millennium Post (FlowEazy), The New Indian Express and Free Press Journal (vturnu.com), Telangana Today and Fortune India (Groviya), The Pioneer and FNB News (Sai Impression), Deccan Chronicle (Pemotech).
 - Indian total today: 17 (8 guest-post pitches plus 9 editor queries). Day total 25 Dec: 24 new pitches and queries.
